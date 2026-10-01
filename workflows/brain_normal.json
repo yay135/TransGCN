@@ -1,0 +1,10 @@
+{
+  "name": "brain_normal",
+  "original_data_dir": "../data/original/brain_normal",
+  "prepared_inputs": {
+    "scrna": "../data/prepared_tangram/brain_normal/brain_scrna_tangram_coords.trim_50000_2000.h5ad",
+    "xenium": "../data/prepared_tangram/brain_normal/brain_xenium.h5ad",
+    "visium": "../data/prepared_tangram/brain_normal/brain_visium.h5ad"
+  },
+  "manuscript_catalogue": ["Human brain scRNA-seq (SCimilarity)", "Human brain Xenium (XE1)", "V1_Human_Brain_Section_1"]
+}

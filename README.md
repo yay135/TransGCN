@@ -1,4 +1,4 @@
-# TransGCN pipeline upload
+# TransGCN 
 
 This repository contains the reusable TransGCN graph, sample-generation, training, and inference code; input-preparation tools; six baseline benchmark workflows; and the manuscript analysis/plotting export in `analyses/`. Original and prepared study data, shared edge matrices, and large analysis/intermediate files are distributed in the companion Zenodo data archive and restored at their repository-relative paths; see [Data package setup](#data-package-setup) before running data-dependent workflows. The exact manuscript PDF and Supplementary Table 1 source workbook are in `reference/`; trained model checkpoints are not included. The limited frozen prediction and summary files in `analyses/` support figure reproduction but are not substitutes for rerunning training, inference, metric calculation, or biological analyses. See [`reproducibility/`](reproducibility/README.md) and its per-panel map for the reproducibility boundary and outstanding requirements.
 
@@ -268,4 +268,8 @@ The crosswalk preserves the catalogue wording, including “CoxMx” for the HGS
 - `--seed` is propagated through sample generation, training, and inference. Training requests deterministic PyTorch algorithms where available; some CUDA graph operations may still be nondeterministic, so exact numerical identity is only expected on the same software and hardware stack.
 - The prepared h5ad files make the listed workflows runnable without repeating data conversion. Original source files are included where locally available; use the Supplementary Table 1 accession/source links and `data/S1_CROSSWALK.tsv` to obtain raw sources that are absent.
 - Generated h5ad predictions, checkpoints, sample folders, logs, and benchmark directories are outputs and are not part of this clean upload.
+
+## Contact
+- Steven Yan: fxy134@miami.edu; yanfy135@gmail.com
+
 # TransGCN

@@ -1,0 +1,7 @@
+platform,input_csv
+Xenium,E:/steven/transgcn/plot/xenium_bat_results/per_gene_correlation_values.csv
+Visium,E:/steven/transgcn/plot/visium_results/per_gene_correlation_values.csv
+Xenium,E:/steven/transgcn/plot/xenium_recall_interval_results/recall_percentile_summary.csv
+Visium,E:/steven/transgcn/plot/visium_recall_interval_results/recall_percentile_summary.csv
+Xenium,E:/steven/transgcn/plot/xenium_rmse_results/rmse_summary.csv
+Visium,E:/steven/transgcn/plot/visium_rmse_results/rmse_summary.csv

@@ -1,0 +1,72 @@
+cluster,original_genes,imputed_genes,combined_genes,percent_increase_from_original_to_combined
+Endothelial,75,71,146,94.6666666666667
+CAF,52,80,132,153.846153846154
+CMS1,30,69,99,230
+Non-malignant,90,5,95,5.55555555555556
+Malignant,35,53,88,151.428571428571
+Unresolved,15,65,80,433.333333333333
+Macrophages,50,23,73,46
+CD19+CD20+ B,35,32,67,91.4285714285714
+CMS2,25,42,67,168
+Unknown,46,15,61,32.6086956521739
+Stromal 3,20,40,60,200
+T cell,58,0,58,0
+CMS3,13,43,56,330.769230769231
+Stromal 1,14,35,49,250
+DC-1,31,17,48,54.8387096774194
+CAF-3,41,4,45,9.75609756097561
+Macrophage,45,0,45,0
+SPP1+,20,23,43,115
+Proliferating,16,21,37,131.25
+CAF-1,30,5,35,16.6666666666667
+NK cells,34,0,34,0
+Pericytes,9,25,34,277.777777777778
+Pro-inflammatory,15,19,34,126.666666666667
+CD8+ T cells,33,0,33,0
+Regulatory T cells,33,0,33,0
+DC-2,23,8,31,34.7826086956522
+CAF-2,27,3,30,11.1111111111111
+T helper 17 cells,30,0,30,0
+T follicular helper cells,26,0,26,0
+cDC,24,0,24,0
+Stromal 2,22,0,22,0
+Mesothelial,12,9,21,75
+NK,4,17,21,425
+Smooth muscle cells,21,0,21,0
+EOC_C4,16,4,20,25
+IgG+ Plasma,9,9,18,100
+Mast cells,18,0,18,0
+gamma delta T cells,18,0,18,0
+Lymphatic ECs,17,0,17,0
+CD4+ T cells,16,0,16,0
+Stalk-like ECs,16,0,16,0
+EOC_C5,8,7,15,87.5
+Enteric glial cells,15,0,15,0
+Stem-like/TA,15,0,15,0
+B cell,14,0,14,0
+Myofibroblasts,13,1,14,7.69230769230769
+Tip-like ECs,14,0,14,0
+CMS4,13,0,13,0
+EOC_C6,2,10,12,500
+Plasma-cells,7,4,11,57.1428571428572
+pDC,11,0,11,0
+EOC_C7,6,4,10,66.6666666666667
+B-cells,6,3,9,50
+IgA+ Plasma,9,0,9,0
+NK cell,9,0,9,0
+EOC_C1,5,3,8,60
+EOC_C10,2,6,8,300
+EOC_C9,8,0,8,0
+Proliferative ECs,7,0,7,0
+Mature Enterocytes type 2,6,0,6,0
+EOC_C3,5,0,5,0
+Mast-cells,3,2,5,66.6666666666667
+EOC_C8,2,2,4,100
+Goblet cells,4,0,4,0
+Intermediate,4,0,4,0
+Mature Enterocytes type 1,4,0,4,0
+T-cells,0,3,3,
+EOC_C11,2,0,2,0
+EOC_C2,2,0,2,0
+ILC,1,0,1,0
+EOC_C12,0,1,1,

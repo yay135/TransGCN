@@ -1,0 +1,9 @@
+# Required by tools/benchmark_seurat_transfer_memory_efficient.R
+Seurat
+zellkonverter
+SingleCellExperiment
+SummarizedExperiment
+Matrix
+HDF5Array
+rhdf5
+jsonlite

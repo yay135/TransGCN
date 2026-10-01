@@ -1,0 +1,15 @@
+workflow,tissue,platform,s1_row,model,feature_type,true_csv,pred_csv
+brain_normal,brain normal,Xenium,21,PASTA,pathway,analyses/data/manuscript_predictions/brain_normal/xenium/pasta_pathway/truth.csv,analyses/data/manuscript_predictions/brain_normal/xenium/pasta_pathway/prediction.csv
+brain_normal,brain normal,Visium HD,20,PASTA,pathway,analyses/data/manuscript_predictions/brain_normal/visium/pasta_pathway/truth.csv,analyses/data/manuscript_predictions/brain_normal/visium/pasta_pathway/prediction.csv
+breast_cancer,breast cancer,Xenium,11,PASTA,pathway,analyses/data/manuscript_predictions/breast_cancer/xenium/pasta_pathway/truth.csv,analyses/data/manuscript_predictions/breast_cancer/xenium/pasta_pathway/prediction.csv
+breast_cancer,breast cancer,Visium HD,12,PASTA,pathway,analyses/data/manuscript_predictions/breast_cancer/visium/pasta_pathway/truth.csv,analyses/data/manuscript_predictions/breast_cancer/visium/pasta_pathway/prediction.csv
+colon_cancer,colon cancer,Xenium,9,PASTA,pathway,analyses/data/manuscript_predictions/colon_cancer/xenium/pasta_pathway/truth.csv,analyses/data/manuscript_predictions/colon_cancer/xenium/pasta_pathway/prediction.csv
+colon_cancer,colon cancer,Visium HD,8,PASTA,pathway,analyses/data/manuscript_predictions/colon_cancer/visium/pasta_pathway/truth.csv,analyses/data/manuscript_predictions/colon_cancer/visium/pasta_pathway/prediction.csv
+lung_normal,lung normal,Xenium,5,PASTA,pathway,analyses/data/manuscript_predictions/lung_normal/xenium/pasta_pathway/truth.csv,analyses/data/manuscript_predictions/lung_normal/xenium/pasta_pathway/prediction.csv
+lung_normal,lung normal,Visium HD,6,PASTA,pathway,analyses/data/manuscript_predictions/lung_normal/visium/pasta_pathway/truth.csv,analyses/data/manuscript_predictions/lung_normal/visium/pasta_pathway/prediction.csv
+ovarian_cancer,ovarian cancer,Xenium,17,PASTA,pathway,analyses/data/manuscript_predictions/ovarian_cancer/xenium/pasta_pathway/truth.csv,analyses/data/manuscript_predictions/ovarian_cancer/xenium/pasta_pathway/prediction.csv
+ovarian_cancer,ovarian cancer,Visium HD,18,PASTA,pathway,analyses/data/manuscript_predictions/ovarian_cancer/visium/pasta_pathway/truth.csv,analyses/data/manuscript_predictions/ovarian_cancer/visium/pasta_pathway/prediction.csv
+prostate_normal,prostate normal,Xenium,23,PASTA,pathway,analyses/data/manuscript_predictions/prostate_normal/xenium/pasta_pathway/truth.csv,analyses/data/manuscript_predictions/prostate_normal/xenium/pasta_pathway/prediction.csv
+prostate_normal,prostate normal,Visium HD,24,PASTA,pathway,analyses/data/manuscript_predictions/prostate_normal/visium/pasta_pathway/truth.csv,analyses/data/manuscript_predictions/prostate_normal/visium/pasta_pathway/prediction.csv
+skin_cancer,skin cancer,Xenium,14,PASTA,pathway,analyses/data/manuscript_predictions/skin_cancer/xenium/pasta_pathway/truth.csv,analyses/data/manuscript_predictions/skin_cancer/xenium/pasta_pathway/prediction.csv
+skin_cancer,skin cancer,Visium HD,15,PASTA,pathway,analyses/data/manuscript_predictions/skin_cancer/visium/pasta_pathway/truth.csv,analyses/data/manuscript_predictions/skin_cancer/visium/pasta_pathway/prediction.csv

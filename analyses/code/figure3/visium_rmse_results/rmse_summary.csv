@@ -1,0 +1,57 @@
+tissue,model,feature_type,n_features,n_normalized_features,median_rmse,median_normalized_rmse,aggregation
+Brain Normal,Graph ST,gene,555,555,1.0400355422229537,1.2132513782633845,median across features
+Brain Normal,PASTA,pathway,36,36,2.635529878753167,1.0606328752524106,median across features
+Brain Normal,Seurat,gene,357,356,0.7863289504823016,1.0374221217158974,median across features
+Brain Normal,SpaGE,gene,357,356,0.8610465357202605,1.1507514496642628,median across features
+Brain Normal,Tangram,gene,357,357,1.0505177074104723,1.2231353788375008,median across features
+Brain Normal,TransGCN,gene,355,355,0.9852554192237668,0.9823435608554012,median across features
+Brain Normal,stPlus,gene,1671,1669,0.7108313442757274,1.2314764684481097,median across features
+Breast Cancer,Graph ST,gene,468,468,0.41016645679289887,1.4939996810882366,median across features
+Breast Cancer,PASTA,pathway,39,39,1.292141257638146,1.3580533587056232,median across features
+Breast Cancer,Seurat,gene,340,322,0.17594076233389982,1.0133744406362388,median across features
+Breast Cancer,SpaGE,gene,340,325,0.19662727849334183,1.0851710985094822,median across features
+Breast Cancer,Tangram,gene,340,315,0.1833123229980555,1.028627407369526,median across features
+Breast Cancer,TransGCN,gene,318,317,0.9982622231621943,1.000046732464188,median across features
+Breast Cancer,stPlus,gene,1584,1487,0.3448661957568444,1.2851235036963429,median across features
+Colon Cancer,Graph ST,gene,485,485,0.6973694833206792,1.091875341797346,median across features
+Colon Cancer,PASTA,pathway,35,35,6.244326576516129,2.2967530688287288,median across features
+Colon Cancer,Seurat,gene,315,315,0.6122213019112644,1.0893482570515285,median across features
+Colon Cancer,SpaGE,gene,315,315,0.6318651104945497,1.1480206823164727,median across features
+Colon Cancer,Tangram,gene,315,315,0.5698531123357813,1.097320186109505,median across features
+Colon Cancer,TransGCN,gene,314,314,0.9913502571416135,0.9829668398406234,median across features
+Colon Cancer,stPlus,gene,1473,1473,0.39158729357859257,1.1955128095000154,median across features
+Lung Normal,Graph ST,gene,448,448,1.2846540567886655,5.824098997914284,median across features
+Lung Normal,PASTA,pathway,40,40,1.783256377550137,1.82506703920928,median across features
+Lung Normal,Seurat,gene,345,316,0.16737738248023637,1.0127208120562172,median across features
+Lung Normal,SpaGE,gene,345,310,0.2066428794579745,1.1020313443907739,median across features
+Lung Normal,Tangram,gene,345,313,0.35158130469515553,1.631596621309349,median across features
+Lung Normal,TransGCN,gene,312,312,0.9974749662707836,0.998972897707719,median across features
+Lung Normal,stPlus,gene,1610,1467,0.4145372408456905,1.0727974793338495,median across features
+Ovarian Cancer,Graph ST,gene,210,210,0.7446795753411224,1.9353509485035316,median across features
+Ovarian Cancer,PASTA,pathway,34,34,4.4722612859620385,3.457337619220448,median across features
+Ovarian Cancer,Seurat,gene,140,138,0.6447336821070184,1.2752910362053447,median across features
+Ovarian Cancer,SpaGE,gene,140,139,0.7047329869195337,1.3324359897383085,median across features
+Ovarian Cancer,Tangram,gene,140,139,0.5740887281419736,1.2713396137720991,median across features
+Ovarian Cancer,TransGCN,gene,137,137,1.0076860501581322,1.0028413088335943,median across features
+Ovarian Cancer,stPlus,gene,645,642,0.6071337764397857,2.1498096979227004,median across features
+Prostate Normal,Graph ST,gene,458,458,1.6995075469367242,2.8818707127505583,median across features
+Prostate Normal,PASTA,pathway,38,38,5.1436865386638395,1.1728596266496751,median across features
+Prostate Normal,Seurat,gene,295,294,0.7733021934005966,1.046744540974823,median across features
+Prostate Normal,SpaGE,gene,296,296,0.8646301321025296,1.1803633195042131,median across features
+Prostate Normal,Tangram,gene,297,295,1.0052183135378925,1.460381879563266,median across features
+Prostate Normal,TransGCN,gene,294,294,0.9928659482384983,0.9895578677029038,median across features
+Prostate Normal,stPlus,gene,1384,1374,0.6822331603423264,1.1381296136313428,median across features
+Skin Cancer,Graph ST,gene,480,480,0.44119406103622905,1.032635336456947,median across features
+Skin Cancer,PASTA,pathway,36,36,2.805100491598347,1.253122005473462,median across features
+Skin Cancer,Seurat,gene,305,305,0.42658334571433865,1.0193749132190244,median across features
+Skin Cancer,SpaGE,gene,305,305,0.4456989775288322,1.0581184053204618,median across features
+Skin Cancer,Tangram,gene,305,305,0.4179225483675688,1.0244927297751574,median across features
+Skin Cancer,TransGCN,gene,307,307,0.9883328804094584,1.0030797322643783,median across features
+Skin Cancer,stPlus,gene,1440,1440,0.38944056705267555,1.0947109632885876,median across features
+Mean across tissues,Graph ST,gene,3104,3104,0.9025152460627532,2.2104403423963266,mean of tissue medians
+Mean across tissues,PASTA,pathway,258,258,3.4823289152402577,1.7748322276199469,mean of tissue medians
+Mean across tissues,Seurat,gene,2097,2046,0.5123553740613794,1.0706108745512963,mean of tissue medians
+Mean across tissues,SpaGE,gene,2098,2046,0.5587491286738603,1.1509846127777108,mean of tissue medians
+Mean across tissues,Tangram,gene,2099,2039,0.5932134339266999,1.2481276881052004,mean of tissue medians
+Mean across tissues,TransGCN,gene,2037,2036,0.9944611063720639,0.9942584199526868,mean of tissue medians
+Mean across tissues,stPlus,gene,9807,9552,0.5058042254702346,1.3096515051172783,mean of tissue medians

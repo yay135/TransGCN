@@ -1,0 +1,16 @@
+tidyverse
+pbapply
+patchwork
+igraph
+ggraph
+pheatmap
+VennDiagram
+arrow
+SingleCellExperiment
+zellkonverter
+Matrix
+reshape2
+data.table
+clusterProfiler
+org.Hs.eg.db
+

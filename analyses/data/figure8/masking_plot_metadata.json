@@ -1,0 +1,16 @@
+{
+  "input_dir": "/home/yguo/Steven_yan/transgcn/inference_masking_results",
+  "correlation_definition": "mean per-gene Pearson r after retaining the lowest-error 75% of cell pairs",
+  "recall_definition": "mean per-gene rank recall from the true-gene/predicted-gene Pearson similarity matrix, excluding the diagonal",
+  "additional_recall_columns": [
+    "recall_r_gt_0_3",
+    "recall_r_gt_0_5",
+    "recall_r_gt_0_95"
+  ],
+  "normalized_rmse_definition": "median per-gene RMSE divided by ground-truth std",
+  "metrics": [
+    "per_gene_correlation",
+    "normalized_rmse",
+    "per_gene_recall"
+  ]
+}

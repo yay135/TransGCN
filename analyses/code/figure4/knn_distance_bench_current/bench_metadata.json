@@ -1,0 +1,147 @@
+{
+  "project_root": null,
+  "project_root_note": "The source run used an external Windows workspace; its absolute path is intentionally not embedded in this package.",
+  "k": 10,
+  "distance_metric": "euclidean",
+  "distance_summary": "median distance to the k nearest non-self spatial cells",
+  "methods": [
+    "GraphST",
+    "PASTA",
+    "Seurat",
+    "SpaGE",
+    "Tangram",
+    "TransGCN",
+    "stPlus"
+  ],
+  "datasets": [
+    {
+      "tissue": "brain normal",
+      "platform": "Xenium",
+      "k": 10,
+      "coordinate_source": "obsm[\"spatial\"]",
+      "n_prediction_cells_with_distances": 89590,
+      "n_spatial_cells_excluded_for_invalid_coordinates": 0,
+      "knn_csv": "plot/knn_distance_bench_current/knn_distances/brain_xenium.csv"
+    },
+    {
+      "tissue": "brain normal",
+      "platform": "Visium HD",
+      "k": 10,
+      "coordinate_source": "obsm[\"spatial\"]",
+      "n_prediction_cells_with_distances": 4910,
+      "n_spatial_cells_excluded_for_invalid_coordinates": 0,
+      "knn_csv": "plot/knn_distance_bench_current/knn_distances/brain_visium_hd.csv"
+    },
+    {
+      "tissue": "prostate normal",
+      "platform": "Xenium",
+      "k": 10,
+      "coordinate_source": "obsm[\"spatial\"]",
+      "n_prediction_cells_with_distances": 18257,
+      "n_spatial_cells_excluded_for_invalid_coordinates": 3,
+      "knn_csv": "plot/knn_distance_bench_current/knn_distances/prostate_xenium.csv"
+    },
+    {
+      "tissue": "prostate normal",
+      "platform": "Visium HD",
+      "k": 10,
+      "coordinate_source": "obsm[\"spatial\"]",
+      "n_prediction_cells_with_distances": 2543,
+      "n_spatial_cells_excluded_for_invalid_coordinates": 0,
+      "knn_csv": "plot/knn_distance_bench_current/knn_distances/prostate_visium_hd.csv"
+    },
+    {
+      "tissue": "skin cancer",
+      "platform": "Xenium",
+      "k": 10,
+      "coordinate_source": "obs[\"spatial_x\", \"spatial_y\"]",
+      "n_prediction_cells_with_distances": 102978,
+      "n_spatial_cells_excluded_for_invalid_coordinates": 0,
+      "knn_csv": "plot/knn_distance_bench_current/knn_distances/skin_xenium.csv"
+    },
+    {
+      "tissue": "skin cancer",
+      "platform": "Visium HD",
+      "k": 10,
+      "coordinate_source": "obs[\"spatial_x\", \"spatial_y\"]",
+      "n_prediction_cells_with_distances": 3458,
+      "n_spatial_cells_excluded_for_invalid_coordinates": 0,
+      "knn_csv": "plot/knn_distance_bench_current/knn_distances/skin_visium_hd.csv"
+    },
+    {
+      "tissue": "lung normal",
+      "platform": "Xenium",
+      "k": 10,
+      "coordinate_source": "obs[\"spatial_x\", \"spatial_y\"]",
+      "n_prediction_cells_with_distances": 281254,
+      "n_spatial_cells_excluded_for_invalid_coordinates": 0,
+      "knn_csv": "plot/knn_distance_bench_current/knn_distances/lung_xenium.csv"
+    },
+    {
+      "tissue": "lung normal",
+      "platform": "Visium HD",
+      "k": 10,
+      "coordinate_source": "obs[\"spatial_x\", \"spatial_y\"]",
+      "n_prediction_cells_with_distances": 1175,
+      "n_spatial_cells_excluded_for_invalid_coordinates": 0,
+      "knn_csv": "plot/knn_distance_bench_current/knn_distances/lung_visium_hd.csv"
+    },
+    {
+      "tissue": "breast cancer",
+      "platform": "Xenium",
+      "k": 10,
+      "coordinate_source": "obs[\"spatial_x\", \"spatial_y\"]",
+      "n_prediction_cells_with_distances": 548381,
+      "n_spatial_cells_excluded_for_invalid_coordinates": 0,
+      "knn_csv": "plot/knn_distance_bench_current/knn_distances/breast_xenium.csv"
+    },
+    {
+      "tissue": "breast cancer",
+      "platform": "Visium HD",
+      "k": 10,
+      "coordinate_source": "obs[\"spatial_x\", \"spatial_y\"]",
+      "n_prediction_cells_with_distances": 4898,
+      "n_spatial_cells_excluded_for_invalid_coordinates": 0,
+      "knn_csv": "plot/knn_distance_bench_current/knn_distances/breast_visium_hd.csv"
+    },
+    {
+      "tissue": "ovarian cancer",
+      "platform": "Xenium",
+      "k": 10,
+      "coordinate_source": "obs[\"spatial_x\", \"spatial_y\"]",
+      "n_prediction_cells_with_distances": 235603,
+      "n_spatial_cells_excluded_for_invalid_coordinates": 0,
+      "knn_csv": "plot/knn_distance_bench_current/knn_distances/ovarian_xenium.csv"
+    },
+    {
+      "tissue": "ovarian cancer",
+      "platform": "Visium HD",
+      "k": 10,
+      "coordinate_source": "obs[\"spatial_x\", \"spatial_y\"]",
+      "n_prediction_cells_with_distances": 3455,
+      "n_spatial_cells_excluded_for_invalid_coordinates": 0,
+      "knn_csv": "plot/knn_distance_bench_current/knn_distances/ovarian_visium_hd.csv"
+    },
+    {
+      "tissue": "colon cancer",
+      "platform": "Xenium",
+      "k": 10,
+      "coordinate_source": "obs[\"spatial_x\", \"spatial_y\"]",
+      "n_prediction_cells_with_distances": 616923,
+      "n_spatial_cells_excluded_for_invalid_coordinates": 0,
+      "knn_csv": "plot/knn_distance_bench_current/knn_distances/colon_xenium.csv"
+    },
+    {
+      "tissue": "colon cancer",
+      "platform": "Visium HD",
+      "k": 10,
+      "coordinate_source": "obs[\"spatial_x\", \"spatial_y\"]",
+      "n_prediction_cells_with_distances": 9080,
+      "n_spatial_cells_excluded_for_invalid_coordinates": 0,
+      "knn_csv": "plot/knn_distance_bench_current/knn_distances/colon_visium_hd.csv"
+    }
+  ],
+  "skipped": [],
+  "path_note": "Manifest file paths are relative to the external source workspace and are archival provenance only; prediction outputs and kNN CSVs are not bundled. Use analyses/data/manuscript_predictions/figure4g_manifest.csv for the runnable package workflow.",
+  "per_cell_output": "plot/knn_distance_bench_current/per_cell_knn_performance.csv"
+}

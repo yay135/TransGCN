@@ -1,0 +1,21 @@
+{
+  "prostate_visium": {
+    "output": "E:\\steven\\transgcn\\prostate normal\\prepared_tangram\\prostate_visium.h5ad",
+    "spots": 2543,
+    "genes": 17943,
+    "missing_spatial": 0
+  },
+  "prostate_xenium": {
+    "output": "E:\\steven\\transgcn\\prostate normal\\prepared_tangram\\prostate_xenium.h5ad",
+    "cells": 18279,
+    "genes": 5001,
+    "missing_spatial": 3
+  },
+  "prostate_cosmx": {
+    "output": "E:\\steven\\transgcn\\prostate normal\\prepared_tangram\\prostate_cosmx_counts_only.h5ad",
+    "cells": 21627,
+    "genes": 6175,
+    "missing_spatial": null,
+    "note": "Counts prepared without spatial coordinates; install R package qs/read GSM8814980_Stamp_C_15_M.qs.gz to extract cell metadata."
+  }
+}

@@ -1,0 +1,2 @@
+file,n_obs,n_vars,use_rep,metric,n_neighbors,resolution,seed,cluster_key,n_clusters,spatial_agreement,spatial_png
+pred_hvgs_pasta.csv.conformed.h5ad,5000,18,X_pca,cosine,50,0.8,0,leiden_tissue,14,0.1344,E:\steven\transgcn\plot\figs_tissue\pred_hvgs_pasta.csv.conformed__tissue_leiden_spatial_imputed_xe.png

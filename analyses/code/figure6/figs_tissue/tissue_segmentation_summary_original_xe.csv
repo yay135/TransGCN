@@ -1,0 +1,2 @@
+file,n_obs,n_vars,use_rep,metric,n_neighbors,resolution,seed,cluster_key,n_clusters,spatial_agreement,spatial_png
+Xenium_V1_hColon_Cancer_Base_FFPE_outs.h5ad,10000,541,X_pca,cosine,30,0.8,0,leiden_tissue,29,0.1464,E:\steven\transgcn\plot\figs_tissue\Xenium_V1_hColon_Cancer_Base_FFPE_outs__tissue_leiden_spatial_original_xe.png

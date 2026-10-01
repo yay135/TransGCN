@@ -1,0 +1,8 @@
+file,n_obs,n_vars,use_rep,metric,n_neighbors,resolution,seed,cluster_key,n_clusters,spatial_agreement,spatial_png,ARI
+pred_hvgs_graphst.csv.conformed.h5ad,10000,583,X_pca,cosine,50,0.8,0,leiden_tissue,10,0.68318,E:\steven\transgcn\plot\figs_tissue\pred_hvgs_graphst.csv.conformed__tissue_leiden_spatial_imputed_xe.png,0.06197929037351086
+pred_hvgs_seurat.csv.conformed.h5ad,10000,583,X_pca,cosine,50,0.8,0,leiden_tissue,18,0.14121,E:\steven\transgcn\plot\figs_tissue\pred_hvgs_seurat.csv.conformed__tissue_leiden_spatial_imputed_xe.png,0.1541795206147085
+pred_hvgs_mnn.csv.conformed.h5ad,10000,583,X_pca,cosine,50,0.8,0,leiden_tissue,17,0.16208,E:\steven\transgcn\plot\figs_tissue\pred_hvgs_mnn.csv.conformed__tissue_leiden_spatial_imputed_xe.png,0.1874506852179169
+pred_hvgs_stplus.csv.conformed.h5ad,10000,583,X_pca,cosine,50,0.8,0,leiden_tissue,13,0.17584,E:\steven\transgcn\plot\figs_tissue\pred_hvgs_stplus.csv.conformed__tissue_leiden_spatial_imputed_xe.png,0.15181725310397848
+pred_hvgs_tangram.csv.conformed.h5ad,10000,583,X_pca,cosine,50,0.8,0,leiden_tissue,14,0.15291,E:\steven\transgcn\plot\figs_tissue\pred_hvgs_tangram.csv.conformed__tissue_leiden_spatial_imputed_xe.png,0.10059104757026158
+pred_selected_genes_transgcn_extend_.._GSE205506_Xenium_V1_hColon_Cancer_Base_FFPE_outs.h5ad.h5ad,10000,583,X_pca,cosine,50,0.8,0,leiden_tissue,15,0.1838,E:\steven\transgcn\plot\figs_tissue\pred_selected_genes_transgcn_extend_.._GSE205506_Xenium_V1_hColon_Cancer_Base_FFPE_outs.h5ad__tissue_leiden_spatial_imputed_xe.png,0.243469494848323
+pred_hvgs_pasta.csv.conformed.h5ad,5000,18,X_pca,cosine,50,0.8,0,leiden_tissue,14,0.1344,E:\steven\transgcn\plot\figs_tissue\pred_hvgs_pasta.csv.conformed__tissue_leiden_spatial_imputed_xe.png,0.08313247244426894

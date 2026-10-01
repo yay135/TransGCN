@@ -1,0 +1,16 @@
+{
+  "brain_scrna": {
+    "output": "E:\\steven\\transgcn\\brain normal\\prepared_tangram\\brain_scrna.h5ad",
+    "source": "E:\\steven\\transgcn\\brain normal\\scRNA-seq\\brain.h5ad.xz"
+  },
+  "brain_visium": {
+    "output": "E:\\steven\\transgcn\\brain normal\\prepared_tangram\\brain_visium.h5ad",
+    "status": "exists"
+  },
+  "brain_xenium": {
+    "output": "E:\\steven\\transgcn\\brain normal\\prepared_tangram\\brain_xenium.h5ad",
+    "cells": 92526,
+    "genes": 266,
+    "missing_spatial": 0
+  }
+}

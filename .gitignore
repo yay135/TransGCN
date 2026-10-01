@@ -1,0 +1,79 @@
+# Conda environment and generated benchmark outputs
+.conda/
+.venv/
+.runtime/
+__pycache__/
+*.py[cod]
+.numba_cache/
+benchmark_*/
+train_knn_samples/
+runs/
+/outputs/
+/tmp/
+/Rplots.pdf
+*.pt
+*.h5ad
+*.predictor.h5ad
+*.predicted.h5ad
+*.csv
+*.log
+tensorboard/
+
+# Keep bundled source and prepared inputs despite the generated-file patterns above.
+!data/
+!data/**
+
+# Keep the figure-reproduction code and frozen inputs/results; ignore generated outputs/caches.
+!analyses/
+!analyses/**
+analyses/outputs/
+analyses/.numba_cache/
+
+# Large data assets supplied by the companion Zenodo archive (>100 MiB).
+# Extract the archive at the repository root to restore the original paths.
+/data/original/brain_normal/scRNA-seq/brain.h5ad.xz
+/data/original/brain_normal/Xenium/XE1.zip
+/data/original/breast_cancer/Xenium/Xenium_V1_FFPE_Human_Breast_IDC_With_Addon_outs_xenium_output.h5ad
+/data/original/colon_cancer/Xenium/Xenium_V1_hColon_Cancer_Base_FFPE_outs.h5ad
+/data/original/lung_normal/Xenium/Xenium_Preview_Human_Non_diseased_Lung_With_Add_on_FFPE_outs.h5ad
+/data/original/marker_references/GSE132465/GSE132465_GEO_processed_CRC_10X_raw_UMI_count_matrix.txt
+/data/original/marker_references/GSE165897/GSE165897_UMIcounts_HGSOC.tsv
+/data/original/marker_references/GSE72056/GSE72056_melanoma_single_cell_revised_v2.txt
+/data/original/ovarian_cancer/Xenium/Xenium_V1_Human_Ovarian_Cancer_Addon_FFPE_outs.h5ad
+/data/original/prostate_normal/Xenium/GSM9075579_Stamp_X_17_C_transcripts.parquet.gz
+/data/original/skin_cancer/Xenium/Xenium_V1_hSkin_Melanoma_Base_FFPE_outs.h5ad
+/data/prepared_tangram/brain_normal/brain_scrna_tangram_coords.trim_50000_2000.h5ad
+/data/prepared_tangram/breast_cancer/breast_visium.h5ad
+/data/prepared_tangram/breast_cancer/breast_xenium.h5ad
+/data/prepared_tangram/colon_cancer/colon_visium.h5ad
+/data/prepared_tangram/colon_cancer/colon_xenium.h5ad
+/data/prepared_tangram/lung_normal/lung_xenium.h5ad
+/data/prepared_tangram/ovarian_cancer/ovarian_scrna_tangram_coords.trim_50000_2000.h5ad
+/data/prepared_tangram/ovarian_cancer/ovarian_visium.h5ad
+/data/prepared_tangram/ovarian_cancer/ovarian_xenium.h5ad
+/data/prepared_tangram/prostate_normal/prostate_cosmx.trim_50000_2000.h5ad
+/data/prepared_tangram/skin_cancer/skin_visium.h5ad
+/data/prepared_tangram/skin_cancer/skin_xenium.h5ad
+/edges/HOMO_SAPIENS.tsv_cor.npy.gz
+/edges/HOMO_SAPIENS.tsv_cov.npy.gz
+/edges/HOMO_SAPIENS.tsv_ratio_MAD_inv.npy.gz
+/edges/human_logcounts.csv_cor.npy.gz
+/edges/human_logcounts.csv_cov.npy.gz
+/edges/human_logcounts.csv_ratio_MAD_inv.npy.gz
+
+# Large analysis inputs/intermediates supplied by the same archive (>100 MiB).
+/analyses/code/figure4/figure4_gene_subset_experiment/figure4_gene_subset_cell_scores.csv
+/analyses/code/figure4/knn_distance_bench_current/per_cell_knn_performance.csv
+/analyses/colon cancer/prepared_tangram/colon_visium.h5ad
+/analyses/colon cancer/results_visium_stplus/X_pred_stplus.csv
+/analyses/data/figure4/figure4_gene_subset_cell_scores.csv
+/analyses/data/manuscript_predictions/brain_normal/visium/stplus/prediction.csv
+/analyses/data/manuscript_predictions/breast_cancer/xenium/transgcn/prediction.csv
+/analyses/data/manuscript_predictions/breast_cancer/xenium/transgcn/truth.csv
+/analyses/data/manuscript_predictions/colon_cancer/visium/stplus/prediction.csv
+/analyses/data/manuscript_predictions/colon_cancer/xenium/transgcn/prediction.csv
+/analyses/data/manuscript_predictions/colon_cancer/xenium/transgcn/truth.csv
+/analyses/data/manuscript_predictions/lung_normal/xenium/transgcn/prediction.csv
+/analyses/data/manuscript_predictions/lung_normal/xenium/transgcn/truth.csv
+/analyses/data/manuscript_predictions/ovarian_cancer/xenium/transgcn/truth.csv
+/analyses/skin cancer/Xenium/Xenium_V1_hSkin_Melanoma_Base_FFPE_outs.h5ad

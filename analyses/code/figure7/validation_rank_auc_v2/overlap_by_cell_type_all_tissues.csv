@@ -1,0 +1,73 @@
+tissue,cell_type,n_scRNA_markers_tested,n_scRNA_markers,n_original_spatial_markers,n_imputed_spatial_markers,n_new_spatial_markers,n_new_markers_testable,n_new_markers_overlapping_scRNA,overlap_percent_of_new_markers,overlap_percent_of_scRNA_markers,n_cells_labeled
+skin_melanoma,B cell,584,34,9,152,152,127,32,21.05263157894737,94.11764705882354,27
+skin_melanoma,CAF,584,119,28,293,293,239,99,33.78839590443686,83.19327731092437,629
+skin_melanoma,Endothelial,584,76,34,247,247,202,68,27.530364372469634,89.47368421052632,172
+skin_melanoma,Macrophage,584,162,28,305,305,258,154,50.49180327868852,95.06172839506172,159
+skin_melanoma,Malignant,584,81,35,89,89,79,39,43.82022471910113,48.14814814814815,8026
+skin_melanoma,NK cell,584,66,0,0,0,0,0,,0.0,0
+skin_melanoma,Non-malignant,584,8,0,214,214,195,4,1.8691588785046729,50.0,292
+skin_melanoma,T cell,584,98,0,218,218,198,78,35.77981651376147,79.59183673469387,79
+skin_melanoma,Unresolved,584,20,24,109,109,95,0,0.0,0.0,38
+ovarian_cancer,B-cells,269,15,2,19,19,19,3,15.789473684210526,20.0,28
+ovarian_cancer,CAF-1,269,83,4,60,60,60,37,61.666666666666664,44.57831325301205,339
+ovarian_cancer,CAF-2,269,77,11,76,76,76,49,64.47368421052632,63.63636363636363,304
+ovarian_cancer,CAF-3,269,75,6,70,70,70,48,68.57142857142857,64.0,480
+ovarian_cancer,DC-1,269,38,6,41,41,41,20,48.78048780487805,52.63157894736842,32
+ovarian_cancer,DC-2,269,36,0,0,0,0,0,,0.0,6
+ovarian_cancer,EOC_C1,269,72,1,0,0,0,0,,0.0,216
+ovarian_cancer,EOC_C10,269,80,8,78,78,78,52,66.66666666666667,65.0,1488
+ovarian_cancer,EOC_C11,269,70,5,86,86,86,56,65.11627906976744,80.0,2548
+ovarian_cancer,EOC_C12,269,54,0,27,27,26,1,3.7037037037037037,1.8518518518518519,213
+ovarian_cancer,EOC_C2,269,77,3,0,0,0,0,,0.0,68
+ovarian_cancer,EOC_C3,269,71,2,0,0,0,0,,0.0,29
+ovarian_cancer,EOC_C4,269,85,5,32,32,32,28,87.5,32.94117647058823,155
+ovarian_cancer,EOC_C5,269,73,4,52,52,52,39,75.0,53.42465753424658,1792
+ovarian_cancer,EOC_C6,269,52,5,7,7,7,4,57.142857142857146,7.6923076923076925,323
+ovarian_cancer,EOC_C7,269,86,0,0,0,0,0,,0.0,9
+ovarian_cancer,EOC_C8,269,66,1,1,1,1,1,100.0,1.5151515151515151,160
+ovarian_cancer,EOC_C9,269,77,0,0,0,0,0,,0.0,3
+ovarian_cancer,Endothelial,269,63,6,52,52,52,28,53.84615384615385,44.44444444444444,15
+ovarian_cancer,ILC,269,7,0,0,0,0,0,,0.0,2
+ovarian_cancer,Macrophages,269,50,14,76,76,76,40,52.63157894736842,80.0,687
+ovarian_cancer,Mast-cells,269,17,2,0,0,0,0,,0.0,21
+ovarian_cancer,Mesothelial,269,88,3,59,59,59,41,69.49152542372882,46.59090909090909,264
+ovarian_cancer,NK,269,10,0,0,0,0,0,,0.0,3
+ovarian_cancer,Plasma-cells,269,5,2,34,34,34,2,5.882352941176471,40.0,24
+ovarian_cancer,T-cells,269,20,1,43,43,43,14,32.55813953488372,70.0,324
+ovarian_cancer,pDC,269,19,0,0,0,0,0,,0.0,8
+colorectal_cancer,CD19+CD20+ B,505,26,13,119,119,78,25,21.008403361344538,96.15384615384616,132
+colorectal_cancer,CD4+ T cells,505,21,9,79,79,45,15,18.9873417721519,71.42857142857143,117
+colorectal_cancer,CD8+ T cells,505,23,20,133,133,89,23,17.293233082706767,100.0,276
+colorectal_cancer,CMS1,505,99,30,140,140,96,46,32.857142857142854,46.464646464646464,1504
+colorectal_cancer,CMS2,505,86,33,157,157,106,58,36.94267515923567,67.44186046511628,2329
+colorectal_cancer,CMS3,505,80,13,42,42,35,26,61.904761904761905,32.5,589
+colorectal_cancer,CMS4,505,2,0,0,0,0,0,,0.0,0
+colorectal_cancer,Enteric glial cells,505,94,2,3,3,1,0,0.0,0.0,65
+colorectal_cancer,Goblet cells,505,51,0,0,0,0,0,,0.0,0
+colorectal_cancer,IgA+ Plasma,505,16,0,0,0,0,0,,0.0,31
+colorectal_cancer,IgG+ Plasma,505,20,3,40,40,28,18,45.0,90.0,169
+colorectal_cancer,Intermediate,505,20,0,0,0,0,0,,0.0,0
+colorectal_cancer,Lymphatic ECs,505,124,0,0,0,0,0,,0.0,5
+colorectal_cancer,Mast cells,505,37,7,57,57,33,15,26.31578947368421,40.54054054054054,12
+colorectal_cancer,Mature Enterocytes type 1,505,41,0,0,0,0,0,,0.0,0
+colorectal_cancer,Mature Enterocytes type 2,505,40,0,0,0,0,0,,0.0,0
+colorectal_cancer,Myofibroblasts,505,196,9,289,289,260,158,54.67128027681661,80.61224489795919,1458
+colorectal_cancer,NK cells,505,25,0,0,0,0,0,,0.0,3
+colorectal_cancer,Pericytes,505,164,4,49,49,45,26,53.06122448979592,15.853658536585366,93
+colorectal_cancer,Pro-inflammatory,505,65,2,11,11,10,8,72.72727272727273,12.307692307692308,27
+colorectal_cancer,Proliferating,505,138,15,242,242,199,123,50.82644628099174,89.1304347826087,333
+colorectal_cancer,Proliferative ECs,505,161,8,138,138,126,100,72.46376811594203,62.11180124223603,201
+colorectal_cancer,Regulatory T cells,505,21,18,155,155,95,20,12.903225806451612,95.23809523809524,90
+colorectal_cancer,SPP1+,505,130,15,239,239,191,121,50.62761506276151,93.07692307692308,646
+colorectal_cancer,Smooth muscle cells,505,114,0,0,0,0,0,,0.0,9
+colorectal_cancer,Stalk-like ECs,505,144,7,160,160,149,100,62.5,69.44444444444444,189
+colorectal_cancer,Stem-like/TA,505,83,0,0,0,0,0,,0.0,2
+colorectal_cancer,Stromal 1,505,178,3,42,42,26,12,28.571428571428573,6.741573033707865,273
+colorectal_cancer,Stromal 2,505,161,0,0,0,0,0,,0.0,3
+colorectal_cancer,Stromal 3,505,189,9,206,206,190,134,65.04854368932038,70.8994708994709,159
+colorectal_cancer,T follicular helper cells,505,17,0,0,0,0,0,,0.0,3
+colorectal_cancer,T helper 17 cells,505,20,23,124,124,74,17,13.709677419354838,85.0,48
+colorectal_cancer,Tip-like ECs,505,157,7,115,115,104,76,66.08695652173913,48.40764331210191,385
+colorectal_cancer,Unknown,505,10,29,221,221,151,10,4.524886877828054,100.0,100
+colorectal_cancer,cDC,505,109,0,0,0,0,0,,0.0,7
+colorectal_cancer,gamma delta T cells,505,28,0,0,0,0,0,,0.0,0

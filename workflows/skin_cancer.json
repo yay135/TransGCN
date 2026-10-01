@@ -1,0 +1,10 @@
+{
+  "name": "skin_cancer",
+  "original_data_dir": "../data/original/skin_cancer",
+  "prepared_inputs": {
+    "scrna": "../data/prepared_tangram/skin_cancer/skin_scrna_tangram_coords.trim_50000_2000.h5ad",
+    "xenium": "../data/prepared_tangram/skin_cancer/skin_xenium.h5ad",
+    "visium": "../data/prepared_tangram/skin_cancer/skin_visium.h5ad"
+  },
+  "manuscript_catalogue": ["Skin Cancer scRNA-seq", "Human Skin Preview Data", "Human Melanoma"]
+}

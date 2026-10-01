@@ -1,0 +1,10 @@
+{
+  "name": "breast_cancer",
+  "original_data_dir": "../data/original/breast_cancer",
+  "prepared_inputs": {
+    "scrna": "../data/prepared_tangram/breast_cancer/breast_scrna_tangram_coords.trim_50000_2000.h5ad",
+    "xenium": "../data/prepared_tangram/breast_cancer/breast_xenium.h5ad",
+    "visium": "../data/prepared_tangram/breast_cancer/breast_visium.h5ad"
+  },
+  "manuscript_catalogue": ["Breast Cancer scRNA-seq", "Xenium Prime FFPE Human Breast Cancer", "Breast Cancer Visium HD"]
+}

@@ -1,0 +1,291 @@
+tissue,cell_type,ontology,spatial_source,n_scRNA_significant_terms,n_spatial_significant_terms,n_shared_significant_terms,scRNA_term_recall,term_jaccard,shared_go_ids
+colorectal_cancer,CD19+CD20+ B,BP,Original_Xenium,35,0,0,0,0,""
+colorectal_cancer,CD19+CD20+ B,CC,Original_Xenium,30,0,0,0,0,""
+colorectal_cancer,CD19+CD20+ B,MF,Original_Xenium,4,0,0,0,0,""
+colorectal_cancer,CD4+ T cells,CC,Original_Xenium,1,0,0,0,0,""
+colorectal_cancer,CD4+ T cells,MF,Original_Xenium,1,0,0,0,0,""
+colorectal_cancer,CMS1,CC,Original_Xenium,1,2,0,0,0,""
+colorectal_cancer,CMS2,CC,Original_Xenium,1,1,0,0,0,""
+colorectal_cancer,CMS2,MF,Original_Xenium,4,0,0,0,0,""
+colorectal_cancer,CMS3,MF,Original_Xenium,1,0,0,0,0,""
+colorectal_cancer,Enteric glial cells,CC,Original_Xenium,13,0,0,0,0,""
+colorectal_cancer,Enteric glial cells,MF,Original_Xenium,1,0,0,0,0,""
+colorectal_cancer,IgA+ Plasma,BP,Original_Xenium,2,0,0,0,0,""
+colorectal_cancer,IgA+ Plasma,CC,Original_Xenium,1,0,0,0,0,""
+colorectal_cancer,IgG+ Plasma,BP,Original_Xenium,3,0,0,0,0,""
+colorectal_cancer,IgG+ Plasma,CC,Original_Xenium,1,0,0,0,0,""
+colorectal_cancer,IgG+ Plasma,MF,Original_Xenium,2,0,0,0,0,""
+colorectal_cancer,Intermediate,BP,Original_Xenium,13,0,0,0,0,""
+colorectal_cancer,Intermediate,MF,Original_Xenium,1,0,0,0,0,""
+colorectal_cancer,Mast cells,CC,Original_Xenium,4,0,0,0,0,""
+colorectal_cancer,Mast cells,MF,Original_Xenium,1,0,0,0,0,""
+colorectal_cancer,Mature Enterocytes type 1,BP,Original_Xenium,11,0,0,0,0,""
+colorectal_cancer,Mature Enterocytes type 2,CC,Original_Xenium,4,0,0,0,0,""
+colorectal_cancer,Myofibroblasts,BP,Original_Xenium,84,0,0,0,0,""
+colorectal_cancer,Myofibroblasts,CC,Original_Xenium,28,1,1,0.0357142857142857,0.0357142857142857,GO:0005788
+colorectal_cancer,Myofibroblasts,MF,Original_Xenium,15,2,1,0.0666666666666667,0.0625,GO:0005201
+colorectal_cancer,NK cells,BP,Original_Xenium,2,0,0,0,0,""
+colorectal_cancer,Pericytes,BP,Original_Xenium,9,0,0,0,0,""
+colorectal_cancer,Pericytes,CC,Original_Xenium,16,0,0,0,0,""
+colorectal_cancer,Pericytes,MF,Original_Xenium,3,0,0,0,0,""
+colorectal_cancer,Pro-inflammatory,CC,Original_Xenium,44,0,0,0,0,""
+colorectal_cancer,Proliferating,BP,Original_Xenium,14,0,0,0,0,""
+colorectal_cancer,Proliferating,CC,Original_Xenium,39,4,0,0,0,""
+colorectal_cancer,Proliferative ECs,BP,Original_Xenium,22,0,0,0,0,""
+colorectal_cancer,Proliferative ECs,CC,Original_Xenium,6,0,0,0,0,""
+colorectal_cancer,SPP1+,BP,Original_Xenium,53,0,0,0,0,""
+colorectal_cancer,SPP1+,CC,Original_Xenium,50,4,0,0,0,""
+colorectal_cancer,SPP1+,MF,Original_Xenium,2,0,0,0,0,""
+colorectal_cancer,Smooth muscle cells,BP,Original_Xenium,7,0,0,0,0,""
+colorectal_cancer,Smooth muscle cells,CC,Original_Xenium,20,0,0,0,0,""
+colorectal_cancer,Stalk-like ECs,BP,Original_Xenium,9,4,0,0,0,""
+colorectal_cancer,Stalk-like ECs,CC,Original_Xenium,2,0,0,0,0,""
+colorectal_cancer,Stem-like/TA,BP,Original_Xenium,14,0,0,0,0,""
+colorectal_cancer,Stromal 1,BP,Original_Xenium,4,0,0,0,0,""
+colorectal_cancer,Stromal 1,CC,Original_Xenium,15,0,0,0,0,""
+colorectal_cancer,Stromal 1,MF,Original_Xenium,5,0,0,0,0,""
+colorectal_cancer,Stromal 2,BP,Original_Xenium,15,0,0,0,0,""
+colorectal_cancer,Stromal 2,CC,Original_Xenium,21,0,0,0,0,""
+colorectal_cancer,Stromal 2,MF,Original_Xenium,4,0,0,0,0,""
+colorectal_cancer,Stromal 3,BP,Original_Xenium,9,0,0,0,0,""
+colorectal_cancer,Stromal 3,CC,Original_Xenium,21,0,0,0,0,""
+colorectal_cancer,Stromal 3,MF,Original_Xenium,10,2,1,0.1,0.0909090909090909,GO:0005201
+colorectal_cancer,T follicular helper cells,BP,Original_Xenium,19,0,0,0,0,""
+colorectal_cancer,Tip-like ECs,BP,Original_Xenium,6,4,0,0,0,""
+colorectal_cancer,Tip-like ECs,CC,Original_Xenium,2,0,0,0,0,""
+colorectal_cancer,cDC,BP,Original_Xenium,3,0,0,0,0,""
+colorectal_cancer,cDC,CC,Original_Xenium,34,0,0,0,0,""
+colorectal_cancer,gamma delta T cells,BP,Original_Xenium,13,0,0,0,0,""
+ovarian_cancer,B-cells,BP,Original_Xenium,64,0,0,0,0,""
+ovarian_cancer,B-cells,CC,Original_Xenium,42,0,0,0,0,""
+ovarian_cancer,B-cells,MF,Original_Xenium,7,0,0,0,0,""
+ovarian_cancer,CAF-1,BP,Original_Xenium,6,0,0,0,0,""
+ovarian_cancer,CAF-1,CC,Original_Xenium,11,0,0,0,0,""
+ovarian_cancer,CAF-1,MF,Original_Xenium,2,2,1,0.5,0.333333333333333,GO:0005201
+ovarian_cancer,CAF-2,CC,Original_Xenium,1,5,1,1,0.2,GO:0062023
+ovarian_cancer,CAF-3,BP,Original_Xenium,2,0,0,0,0,""
+ovarian_cancer,CAF-3,CC,Original_Xenium,15,4,4,0.266666666666667,0.266666666666667,GO:0005788;GO:0030312;GO:0031012;GO:0062023
+ovarian_cancer,CAF-3,MF,Original_Xenium,3,3,2,0.666666666666667,0.5,GO:0005198;GO:0005201
+ovarian_cancer,DC-1,BP,Original_Xenium,11,0,0,0,0,""
+ovarian_cancer,DC-1,CC,Original_Xenium,35,0,0,0,0,""
+ovarian_cancer,DC-1,MF,Original_Xenium,5,0,0,0,0,""
+ovarian_cancer,DC-2,BP,Original_Xenium,48,0,0,0,0,""
+ovarian_cancer,DC-2,CC,Original_Xenium,44,0,0,0,0,""
+ovarian_cancer,DC-2,MF,Original_Xenium,7,0,0,0,0,""
+ovarian_cancer,EOC_C1,BP,Original_Xenium,18,0,0,0,0,""
+ovarian_cancer,EOC_C1,CC,Original_Xenium,22,0,0,0,0,""
+ovarian_cancer,EOC_C10,CC,Original_Xenium,14,0,0,0,0,""
+ovarian_cancer,EOC_C11,BP,Original_Xenium,1,0,0,0,0,""
+ovarian_cancer,EOC_C11,CC,Original_Xenium,27,0,0,0,0,""
+ovarian_cancer,EOC_C12,CC,Original_Xenium,8,0,0,0,0,""
+ovarian_cancer,EOC_C2,CC,Original_Xenium,11,0,0,0,0,""
+ovarian_cancer,EOC_C4,CC,Original_Xenium,15,0,0,0,0,""
+ovarian_cancer,EOC_C7,BP,Original_Xenium,24,0,0,0,0,""
+ovarian_cancer,EOC_C7,CC,Original_Xenium,27,0,0,0,0,""
+ovarian_cancer,EOC_C7,MF,Original_Xenium,1,0,0,0,0,""
+ovarian_cancer,EOC_C8,BP,Original_Xenium,3,0,0,0,0,""
+ovarian_cancer,EOC_C8,CC,Original_Xenium,23,0,0,0,0,""
+ovarian_cancer,EOC_C8,MF,Original_Xenium,4,0,0,0,0,""
+ovarian_cancer,Endothelial,BP,Original_Xenium,7,0,0,0,0,""
+ovarian_cancer,Macrophages,BP,Original_Xenium,39,0,0,0,0,""
+ovarian_cancer,Macrophages,CC,Original_Xenium,46,10,10,0.217391304347826,0.217391304347826,GO:0012506;GO:0030141;GO:0030659;GO:0030666;GO:0030667;GO:0031090;GO:0031410;GO:0097708;GO:0098588;GO:0099503
+ovarian_cancer,Macrophages,MF,Original_Xenium,6,0,0,0,0,""
+ovarian_cancer,Mesothelial,CC,Original_Xenium,3,8,2,0.666666666666667,0.222222222222222,GO:0005788;GO:0062023
+ovarian_cancer,T-cells,BP,Original_Xenium,8,0,0,0,0,""
+ovarian_cancer,T-cells,CC,Original_Xenium,12,0,0,0,0,""
+ovarian_cancer,pDC,BP,Original_Xenium,38,0,0,0,0,""
+ovarian_cancer,pDC,CC,Original_Xenium,42,0,0,0,0,""
+ovarian_cancer,pDC,MF,Original_Xenium,7,0,0,0,0,""
+skin_melanoma,B cell,BP,Original_Xenium,58,0,0,0,0,""
+skin_melanoma,B cell,CC,Original_Xenium,62,0,0,0,0,""
+skin_melanoma,B cell,MF,Original_Xenium,8,0,0,0,0,""
+skin_melanoma,CAF,BP,Original_Xenium,35,26,8,0.228571428571429,0.150943396226415,GO:0007507;GO:0009653;GO:0009719;GO:0009887;GO:0030198;GO:0043062;GO:0045229;GO:0072359
+skin_melanoma,CAF,CC,Original_Xenium,18,14,11,0.611111111111111,0.523809523809524,GO:0005576;GO:0005615;GO:0005788;GO:0012505;GO:0030312;GO:0031012;GO:0043230;GO:0062023;GO:0065010;GO:0070062;GO:1903561
+skin_melanoma,CAF,MF,Original_Xenium,6,4,1,0.166666666666667,0.111111111111111,GO:0005201
+skin_melanoma,Endothelial,BP,Original_Xenium,21,0,0,0,0,""
+skin_melanoma,Macrophage,BP,Original_Xenium,177,8,8,0.0451977401129944,0.0451977401129944,GO:0006950;GO:0006952;GO:0009605;GO:0009607;GO:0043207;GO:0044419;GO:0051707;GO:0098542
+skin_melanoma,Macrophage,CC,Original_Xenium,86,6,6,0.0697674418604651,0.0697674418604651,GO:0000323;GO:0005764;GO:0005773;GO:0031410;GO:0031982;GO:0097708
+skin_melanoma,Macrophage,MF,Original_Xenium,8,0,0,0,0,""
+skin_melanoma,Malignant,BP,Original_Xenium,46,0,0,0,0,""
+skin_melanoma,Malignant,CC,Original_Xenium,46,0,0,0,0,""
+skin_melanoma,Malignant,MF,Original_Xenium,17,0,0,0,0,""
+skin_melanoma,NK cell,BP,Original_Xenium,45,0,0,0,0,""
+skin_melanoma,NK cell,CC,Original_Xenium,3,0,0,0,0,""
+skin_melanoma,Non-malignant,BP,Original_Xenium,51,0,0,0,0,""
+skin_melanoma,Non-malignant,CC,Original_Xenium,47,0,0,0,0,""
+skin_melanoma,Non-malignant,MF,Original_Xenium,9,0,0,0,0,""
+skin_melanoma,T cell,BP,Original_Xenium,34,0,0,0,0,""
+skin_melanoma,T cell,MF,Original_Xenium,1,0,0,0,0,""
+skin_melanoma,Unresolved,BP,Original_Xenium,77,0,0,0,0,""
+skin_melanoma,Unresolved,CC,Original_Xenium,34,1,0,0,0,""
+skin_melanoma,Unresolved,MF,Original_Xenium,17,0,0,0,0,""
+skin_melanoma,Endothelial,CC,Original_Xenium,0,1,0,,0,""
+ovarian_cancer,CAF-2,MF,Original_Xenium,0,2,0,,0,""
+ovarian_cancer,EOC_C10,MF,Original_Xenium,0,9,0,,0,""
+ovarian_cancer,Mesothelial,MF,Original_Xenium,0,3,0,,0,""
+ovarian_cancer,Plasma-cells,MF,Original_Xenium,0,1,0,,0,""
+ovarian_cancer,Plasma-cells,CC,Original_Xenium,0,1,0,,0,""
+colorectal_cancer,CD8+ T cells,BP,Original_Xenium,0,14,0,,0,""
+colorectal_cancer,CD8+ T cells,MF,Original_Xenium,0,1,0,,0,""
+colorectal_cancer,CD8+ T cells,CC,Original_Xenium,0,6,0,,0,""
+colorectal_cancer,CMS1,BP,Original_Xenium,0,22,0,,0,""
+colorectal_cancer,CMS1,MF,Original_Xenium,0,8,0,,0,""
+colorectal_cancer,CMS2,BP,Original_Xenium,0,31,0,,0,""
+colorectal_cancer,Mast cells,BP,Original_Xenium,0,7,0,,0,""
+colorectal_cancer,Regulatory T cells,BP,Original_Xenium,0,67,0,,0,""
+colorectal_cancer,Regulatory T cells,CC,Original_Xenium,0,2,0,,0,""
+colorectal_cancer,T helper 17 cells,BP,Original_Xenium,0,39,0,,0,""
+colorectal_cancer,T helper 17 cells,CC,Original_Xenium,0,2,0,,0,""
+colorectal_cancer,Unknown,BP,Original_Xenium,0,100,0,,0,""
+colorectal_cancer,Unknown,CC,Original_Xenium,0,2,0,,0,""
+colorectal_cancer,CD19+CD20+ B,BP,Imputed_Xenium,35,16,12,0.342857142857143,0.307692307692308,GO:0002396;GO:0002399;GO:0002501;GO:0002503;GO:0019882;GO:0043933;GO:0046649;GO:0050853;GO:0051249;GO:0065003;GO:1903037;GO:1903039
+colorectal_cancer,CD19+CD20+ B,CC,Imputed_Xenium,30,12,12,0.4,0.4,GO:0005770;GO:0012507;GO:0019814;GO:0030133;GO:0030134;GO:0030658;GO:0031902;GO:0032588;GO:0042611;GO:0042613;GO:0098796;GO:0098797
+colorectal_cancer,CD19+CD20+ B,MF,Imputed_Xenium,4,4,4,1,1,GO:0003823;GO:0023023;GO:0023026;GO:0042605
+colorectal_cancer,CD4+ T cells,CC,Imputed_Xenium,1,0,0,0,0,""
+colorectal_cancer,CD4+ T cells,MF,Imputed_Xenium,1,0,0,0,0,""
+colorectal_cancer,CMS1,CC,Imputed_Xenium,1,11,0,0,0,""
+colorectal_cancer,CMS2,CC,Imputed_Xenium,1,6,1,1,0.166666666666667,GO:1990234
+colorectal_cancer,CMS2,MF,Imputed_Xenium,4,0,0,0,0,""
+colorectal_cancer,CMS3,MF,Imputed_Xenium,1,0,0,0,0,""
+colorectal_cancer,Enteric glial cells,CC,Imputed_Xenium,13,0,0,0,0,""
+colorectal_cancer,Enteric glial cells,MF,Imputed_Xenium,1,0,0,0,0,""
+colorectal_cancer,IgA+ Plasma,BP,Imputed_Xenium,2,0,0,0,0,""
+colorectal_cancer,IgA+ Plasma,CC,Imputed_Xenium,1,0,0,0,0,""
+colorectal_cancer,IgG+ Plasma,BP,Imputed_Xenium,3,2,2,0.666666666666667,0.666666666666667,GO:0030183;GO:0042113
+colorectal_cancer,IgG+ Plasma,CC,Imputed_Xenium,1,1,1,1,1,GO:0019814
+colorectal_cancer,IgG+ Plasma,MF,Imputed_Xenium,2,0,0,0,0,""
+colorectal_cancer,Intermediate,BP,Imputed_Xenium,13,0,0,0,0,""
+colorectal_cancer,Intermediate,MF,Imputed_Xenium,1,0,0,0,0,""
+colorectal_cancer,Mast cells,CC,Imputed_Xenium,4,0,0,0,0,""
+colorectal_cancer,Mast cells,MF,Imputed_Xenium,1,0,0,0,0,""
+colorectal_cancer,Mature Enterocytes type 1,BP,Imputed_Xenium,11,0,0,0,0,""
+colorectal_cancer,Mature Enterocytes type 2,CC,Imputed_Xenium,4,0,0,0,0,""
+colorectal_cancer,Myofibroblasts,BP,Imputed_Xenium,84,35,28,0.333333333333333,0.307692307692308,GO:0001525;GO:0001568;GO:0001944;GO:0007167;GO:0007275;GO:0009653;GO:0009790;GO:0009887;GO:0030198;GO:0030199;GO:0030336;GO:0030509;GO:0030510;GO:0035239;GO:0035295;GO:0040013;GO:0043062;GO:0045229;GO:0048513;GO:0048514;GO:0048646;GO:0048731;GO:0048856;GO:0071772;GO:0071773;GO:0072359;GO:0097435;GO:2000146
+colorectal_cancer,Myofibroblasts,CC,Imputed_Xenium,28,15,11,0.392857142857143,0.34375,GO:0005576;GO:0005581;GO:0005604;GO:0005615;GO:0005788;GO:0005925;GO:0030055;GO:0030312;GO:0031012;GO:0062023;GO:0098644
+colorectal_cancer,Myofibroblasts,MF,Imputed_Xenium,15,3,3,0.2,0.2,GO:0005198;GO:0005201;GO:0030020
+colorectal_cancer,NK cells,BP,Imputed_Xenium,2,0,0,0,0,""
+colorectal_cancer,Pericytes,BP,Imputed_Xenium,9,0,0,0,0,""
+colorectal_cancer,Pericytes,CC,Imputed_Xenium,16,1,0,0,0,""
+colorectal_cancer,Pericytes,MF,Imputed_Xenium,3,0,0,0,0,""
+colorectal_cancer,Pro-inflammatory,CC,Imputed_Xenium,44,3,3,0.0681818181818182,0.0681818181818182,GO:0030141;GO:0099503;GO:0101002
+colorectal_cancer,Proliferating,BP,Imputed_Xenium,14,15,11,0.785714285714286,0.611111111111111,GO:0002478;GO:0002495;GO:0002504;GO:0006909;GO:0006935;GO:0006954;GO:0019882;GO:0019884;GO:0019886;GO:0042330;GO:0048002
+colorectal_cancer,Proliferating,CC,Imputed_Xenium,39,34,27,0.692307692307692,0.586956521739131,GO:0000323;GO:0005764;GO:0005765;GO:0005768;GO:0005770;GO:0005773;GO:0005774;GO:0012506;GO:0016020;GO:0030139;GO:0030141;GO:0030659;GO:0030667;GO:0031090;GO:0031410;GO:0031902;GO:0042611;GO:0042613;GO:0070820;GO:0097708;GO:0098588;GO:0098852;GO:0099503;GO:0101002;GO:0101003;GO:1904724;GO:1904813
+colorectal_cancer,Proliferative ECs,BP,Imputed_Xenium,22,8,8,0.363636363636364,0.363636363636364,GO:0001525;GO:0001568;GO:0001944;GO:0035239;GO:0035295;GO:0048514;GO:0048646;GO:0072359
+colorectal_cancer,Proliferative ECs,CC,Imputed_Xenium,6,1,0,0,0,""
+colorectal_cancer,SPP1+,BP,Imputed_Xenium,53,12,10,0.188679245283019,0.181818181818182,GO:0002478;GO:0002495;GO:0002504;GO:0006909;GO:0006952;GO:0006955;GO:0019882;GO:0019884;GO:0019886;GO:0048002
+colorectal_cancer,SPP1+,CC,Imputed_Xenium,50,43,35,0.7,0.603448275862069,GO:0000323;GO:0005764;GO:0005765;GO:0005768;GO:0005770;GO:0005773;GO:0005774;GO:0005886;GO:0010008;GO:0012505;GO:0012506;GO:0016020;GO:0030139;GO:0030141;GO:0030659;GO:0030666;GO:0030667;GO:0031090;GO:0031410;GO:0031902;GO:0031982;GO:0031983;GO:0034774;GO:0042611;GO:0042613;GO:0060205;GO:0070820;GO:0097708;GO:0098588;GO:0098852;GO:0099503;GO:0101002;GO:0101003;GO:1904724;GO:1904813
+colorectal_cancer,SPP1+,MF,Imputed_Xenium,2,0,0,0,0,""
+colorectal_cancer,Smooth muscle cells,BP,Imputed_Xenium,7,0,0,0,0,""
+colorectal_cancer,Smooth muscle cells,CC,Imputed_Xenium,20,0,0,0,0,""
+colorectal_cancer,Stalk-like ECs,BP,Imputed_Xenium,9,7,7,0.777777777777778,0.777777777777778,GO:0001525;GO:0001568;GO:0001944;GO:0035239;GO:0035295;GO:0048514;GO:0048646
+colorectal_cancer,Stalk-like ECs,CC,Imputed_Xenium,2,3,1,0.5,0.25,GO:0071944
+colorectal_cancer,Stem-like/TA,BP,Imputed_Xenium,14,0,0,0,0,""
+colorectal_cancer,Stromal 1,BP,Imputed_Xenium,4,0,0,0,0,""
+colorectal_cancer,Stromal 1,CC,Imputed_Xenium,15,0,0,0,0,""
+colorectal_cancer,Stromal 1,MF,Imputed_Xenium,5,0,0,0,0,""
+colorectal_cancer,Stromal 2,BP,Imputed_Xenium,15,0,0,0,0,""
+colorectal_cancer,Stromal 2,CC,Imputed_Xenium,21,0,0,0,0,""
+colorectal_cancer,Stromal 2,MF,Imputed_Xenium,4,0,0,0,0,""
+colorectal_cancer,Stromal 3,BP,Imputed_Xenium,9,15,5,0.555555555555556,0.263157894736842,GO:0030198;GO:0030199;GO:0043062;GO:0045229;GO:0097435
+colorectal_cancer,Stromal 3,CC,Imputed_Xenium,21,32,14,0.666666666666667,0.358974358974359,GO:0005576;GO:0005581;GO:0005604;GO:0005615;GO:0005788;GO:0030312;GO:0031012;GO:0043230;GO:0062023;GO:0065010;GO:0072562;GO:0099081;GO:0099512;GO:1903561
+colorectal_cancer,Stromal 3,MF,Imputed_Xenium,10,9,8,0.8,0.727272727272727,GO:0001968;GO:0005198;GO:0005201;GO:0005539;GO:0008201;GO:0030020;GO:0048407;GO:1901681
+colorectal_cancer,T follicular helper cells,BP,Imputed_Xenium,19,0,0,0,0,""
+colorectal_cancer,Tip-like ECs,BP,Imputed_Xenium,6,6,5,0.833333333333333,0.714285714285714,GO:0001525;GO:0001568;GO:0001944;GO:0035239;GO:0048514
+colorectal_cancer,Tip-like ECs,CC,Imputed_Xenium,2,1,0,0,0,""
+colorectal_cancer,cDC,BP,Imputed_Xenium,3,0,0,0,0,""
+colorectal_cancer,cDC,CC,Imputed_Xenium,34,0,0,0,0,""
+colorectal_cancer,gamma delta T cells,BP,Imputed_Xenium,13,0,0,0,0,""
+ovarian_cancer,B-cells,BP,Imputed_Xenium,64,0,0,0,0,""
+ovarian_cancer,B-cells,CC,Imputed_Xenium,42,4,0,0,0,""
+ovarian_cancer,B-cells,MF,Imputed_Xenium,7,5,0,0,0,""
+ovarian_cancer,CAF-1,BP,Imputed_Xenium,6,36,4,0.666666666666667,0.105263157894737,GO:0030198;GO:0030199;GO:0043062;GO:0045229
+ovarian_cancer,CAF-1,CC,Imputed_Xenium,11,17,11,1,0.647058823529412,GO:0005581;GO:0005583;GO:0005783;GO:0005788;GO:0030312;GO:0031012;GO:0031974;GO:0043233;GO:0062023;GO:0070013;GO:0098643
+ovarian_cancer,CAF-1,MF,Imputed_Xenium,2,5,2,1,0.4,GO:0005201;GO:0030020
+ovarian_cancer,CAF-2,CC,Imputed_Xenium,1,16,1,1,0.0625,GO:0062023
+ovarian_cancer,CAF-3,BP,Imputed_Xenium,2,40,2,1,0.05,GO:0030199;GO:0097435
+ovarian_cancer,CAF-3,CC,Imputed_Xenium,15,16,11,0.733333333333333,0.55,GO:0005581;GO:0005583;GO:0005783;GO:0005788;GO:0030312;GO:0031012;GO:0031974;GO:0043233;GO:0062023;GO:0070013;GO:0098643
+ovarian_cancer,CAF-3,MF,Imputed_Xenium,3,5,3,1,0.6,GO:0005198;GO:0005201;GO:0030020
+ovarian_cancer,DC-1,BP,Imputed_Xenium,11,88,11,1,0.125,GO:0002396;GO:0002399;GO:0002478;GO:0002495;GO:0002501;GO:0002503;GO:0002504;GO:0019884;GO:0019886;GO:0042110;GO:0048002
+ovarian_cancer,DC-1,CC,Imputed_Xenium,35,54,33,0.942857142857143,0.589285714285714,GO:0000139;GO:0000323;GO:0005764;GO:0005765;GO:0005770;GO:0005773;GO:0005774;GO:0005802;GO:0010008;GO:0012506;GO:0012507;GO:0030134;GO:0030135;GO:0030136;GO:0030139;GO:0030658;GO:0030659;GO:0030662;GO:0030665;GO:0030669;GO:0031902;GO:0032588;GO:0042611;GO:0042613;GO:0045334;GO:0098552;GO:0098553;GO:0098576;GO:0098588;GO:0098791;GO:0098796;GO:0098797;GO:0098852
+ovarian_cancer,DC-1,MF,Imputed_Xenium,5,10,5,1,0.5,GO:0023023;GO:0023026;GO:0032395;GO:0042605;GO:0140375
+ovarian_cancer,DC-2,BP,Imputed_Xenium,48,0,0,0,0,""
+ovarian_cancer,DC-2,CC,Imputed_Xenium,44,0,0,0,0,""
+ovarian_cancer,DC-2,MF,Imputed_Xenium,7,0,0,0,0,""
+ovarian_cancer,EOC_C1,BP,Imputed_Xenium,18,0,0,0,0,""
+ovarian_cancer,EOC_C1,CC,Imputed_Xenium,22,0,0,0,0,""
+ovarian_cancer,EOC_C10,CC,Imputed_Xenium,14,24,5,0.357142857142857,0.151515151515152,GO:0031982;GO:0043230;GO:0065010;GO:0070062;GO:1903561
+ovarian_cancer,EOC_C11,BP,Imputed_Xenium,1,33,0,0,0,""
+ovarian_cancer,EOC_C11,CC,Imputed_Xenium,27,22,12,0.444444444444444,0.324324324324324,GO:0005856;GO:0009925;GO:0016324;GO:0031982;GO:0043230;GO:0045177;GO:0045178;GO:0065010;GO:0070062;GO:0098590;GO:0150034;GO:1903561
+ovarian_cancer,EOC_C12,CC,Imputed_Xenium,8,11,0,0,0,""
+ovarian_cancer,EOC_C2,CC,Imputed_Xenium,11,0,0,0,0,""
+ovarian_cancer,EOC_C4,CC,Imputed_Xenium,15,7,7,0.466666666666667,0.466666666666667,GO:0005882;GO:0043230;GO:0045095;GO:0045111;GO:0065010;GO:0070062;GO:1903561
+ovarian_cancer,EOC_C7,BP,Imputed_Xenium,24,0,0,0,0,""
+ovarian_cancer,EOC_C7,CC,Imputed_Xenium,27,0,0,0,0,""
+ovarian_cancer,EOC_C7,MF,Imputed_Xenium,1,0,0,0,0,""
+ovarian_cancer,EOC_C8,BP,Imputed_Xenium,3,0,0,0,0,""
+ovarian_cancer,EOC_C8,CC,Imputed_Xenium,23,0,0,0,0,""
+ovarian_cancer,EOC_C8,MF,Imputed_Xenium,4,0,0,0,0,""
+ovarian_cancer,Endothelial,BP,Imputed_Xenium,7,3,3,0.428571428571429,0.428571428571429,GO:0001568;GO:0001944;GO:0072359
+ovarian_cancer,Macrophages,BP,Imputed_Xenium,39,73,30,0.769230769230769,0.365853658536585,GO:0002250;GO:0002253;GO:0002396;GO:0002399;GO:0002478;GO:0002495;GO:0002501;GO:0002503;GO:0002504;GO:0002682;GO:0002684;GO:0002696;GO:0007159;GO:0019882;GO:0019884;GO:0019886;GO:0022407;GO:0022409;GO:0042110;GO:0045321;GO:0046649;GO:0048002;GO:0050776;GO:0050778;GO:0050863;GO:0050870;GO:0051249;GO:0051251;GO:1903037;GO:1903039
+ovarian_cancer,Macrophages,CC,Imputed_Xenium,46,46,32,0.695652173913044,0.533333333333333,GO:0000139;GO:0005768;GO:0005794;GO:0005802;GO:0005886;GO:0010008;GO:0012506;GO:0012507;GO:0030134;GO:0030135;GO:0030139;GO:0030658;GO:0030659;GO:0030662;GO:0030665;GO:0030666;GO:0030667;GO:0030669;GO:0031090;GO:0031410;GO:0031902;GO:0032588;GO:0042611;GO:0042613;GO:0045334;GO:0070820;GO:0070821;GO:0097708;GO:0098553;GO:0098576;GO:0098588;GO:0098791
+ovarian_cancer,Macrophages,MF,Imputed_Xenium,6,4,3,0.5,0.428571428571429,GO:0042277;GO:0042605;GO:0140375
+ovarian_cancer,Mesothelial,CC,Imputed_Xenium,3,15,2,0.666666666666667,0.125,GO:0005788;GO:0062023
+ovarian_cancer,T-cells,BP,Imputed_Xenium,8,0,0,0,0,""
+ovarian_cancer,T-cells,CC,Imputed_Xenium,12,0,0,0,0,""
+ovarian_cancer,pDC,BP,Imputed_Xenium,38,0,0,0,0,""
+ovarian_cancer,pDC,CC,Imputed_Xenium,42,0,0,0,0,""
+ovarian_cancer,pDC,MF,Imputed_Xenium,7,0,0,0,0,""
+skin_melanoma,B cell,BP,Imputed_Xenium,58,50,43,0.741379310344828,0.661538461538462,GO:0001775;GO:0002250;GO:0002263;GO:0002285;GO:0002366;GO:0002376;GO:0002396;GO:0002399;GO:0002478;GO:0002495;GO:0002501;GO:0002503;GO:0002504;GO:0002682;GO:0002684;GO:0002694;GO:0002696;GO:0006955;GO:0007159;GO:0019882;GO:0019884;GO:0019886;GO:0022407;GO:0022409;GO:0030155;GO:0032944;GO:0042110;GO:0043933;GO:0045321;GO:0045785;GO:0046649;GO:0048002;GO:0050670;GO:0050863;GO:0050865;GO:0050867;GO:0050870;GO:0051249;GO:0051251;GO:0065003;GO:0098609;GO:1903037;GO:1903039
+skin_melanoma,B cell,CC,Imputed_Xenium,62,32,31,0.5,0.492063492063492,GO:0000139;GO:0005765;GO:0005774;GO:0005789;GO:0005802;GO:0005886;GO:0012506;GO:0012507;GO:0030133;GO:0030134;GO:0030135;GO:0030139;GO:0030658;GO:0030659;GO:0030662;GO:0030666;GO:0031902;GO:0031984;GO:0032588;GO:0042175;GO:0042611;GO:0042613;GO:0098552;GO:0098553;GO:0098576;GO:0098588;GO:0098791;GO:0098796;GO:0098797;GO:0098827;GO:0098852
+skin_melanoma,B cell,MF,Imputed_Xenium,8,8,7,0.875,0.777777777777778,GO:0003823;GO:0023023;GO:0023026;GO:0032395;GO:0042277;GO:0042605;GO:0044877
+skin_melanoma,CAF,BP,Imputed_Xenium,35,42,21,0.6,0.375,GO:0001501;GO:0001944;GO:0007167;GO:0007275;GO:0008283;GO:0009653;GO:0009719;GO:0009887;GO:0009888;GO:0030199;GO:0032502;GO:0042476;GO:0048513;GO:0048646;GO:0048731;GO:0048856;GO:0061448;GO:0070848;GO:0071363;GO:0071495;GO:0072359
+skin_melanoma,CAF,CC,Imputed_Xenium,18,9,6,0.333333333333333,0.285714285714286,GO:0005576;GO:0005615;GO:0005796;GO:0030312;GO:0031012;GO:0062023
+skin_melanoma,CAF,MF,Imputed_Xenium,6,1,1,0.166666666666667,0.166666666666667,GO:0005201
+skin_melanoma,Endothelial,BP,Imputed_Xenium,21,63,18,0.857142857142857,0.272727272727273,GO:0001525;GO:0001568;GO:0001944;GO:0007275;GO:0009653;GO:0009790;GO:0009887;GO:0032502;GO:0035239;GO:0035295;GO:0048513;GO:0048514;GO:0048646;GO:0048729;GO:0048731;GO:0048856;GO:0050673;GO:0072359
+skin_melanoma,Macrophage,BP,Imputed_Xenium,177,174,111,0.627118644067797,0.4625,GO:0001816;GO:0001817;GO:0002221;GO:0002237;GO:0002252;GO:0002253;GO:0002263;GO:0002275;GO:0002366;GO:0002376;GO:0002396;GO:0002399;GO:0002444;GO:0002478;GO:0002495;GO:0002501;GO:0002503;GO:0002504;GO:0002548;GO:0002682;GO:0002683;GO:0002684;GO:0002697;GO:0002699;GO:0002752;GO:0002757;GO:0002831;GO:0002832;GO:0002886;GO:0006897;GO:0006898;GO:0006909;GO:0006935;GO:0006950;GO:0006952;GO:0006954;GO:0006955;GO:0006959;GO:0009605;GO:0009607;GO:0009617;GO:0009966;GO:0010646;GO:0010647;GO:0016032;GO:0016192;GO:0017157;GO:0019058;GO:0019882;GO:0019884;GO:0019886;GO:0022603;GO:0023051;GO:0023056;GO:0030099;GO:0030595;GO:0031347;GO:0031348;GO:0032101;GO:0032102;GO:0032103;GO:0032496;GO:0032879;GO:0036230;GO:0042221;GO:0042330;GO:0042742;GO:0043123;GO:0043207;GO:0044403;GO:0044409;GO:0044419;GO:0045087;GO:0045088;GO:0045785;GO:0045824;GO:0046718;GO:0048002;GO:0048518;GO:0048522;GO:0048583;GO:0048584;GO:0048585;GO:0050776;GO:0050777;GO:0050778;GO:0050792;GO:0050793;GO:0050896;GO:0051046;GO:0051047;GO:0051049;GO:0051050;GO:0051235;GO:0051239;GO:0051240;GO:0051241;GO:0051707;GO:0060284;GO:0060627;GO:0065008;GO:0080134;GO:0090066;GO:0097242;GO:0098542;GO:0098657;GO:0140546;GO:0140895;GO:1903039;GO:1903530;GO:1903900
+skin_melanoma,Macrophage,CC,Imputed_Xenium,86,72,71,0.825581395348837,0.816091954022989,GO:0000139;GO:0000323;GO:0001726;GO:0001891;GO:0005576;GO:0005615;GO:0005737;GO:0005764;GO:0005765;GO:0005766;GO:0005768;GO:0005770;GO:0005773;GO:0005774;GO:0005783;GO:0005789;GO:0005802;GO:0005886;GO:0010008;GO:0012505;GO:0012506;GO:0012507;GO:0016020;GO:0030134;GO:0030135;GO:0030136;GO:0030139;GO:0030141;GO:0030658;GO:0030659;GO:0030662;GO:0030665;GO:0030666;GO:0030667;GO:0030669;GO:0030670;GO:0031090;GO:0031252;GO:0031410;GO:0031901;GO:0031902;GO:0031982;GO:0031984;GO:0032588;GO:0034774;GO:0035579;GO:0042175;GO:0042581;GO:0042582;GO:0042611;GO:0042613;GO:0043227;GO:0043230;GO:0043231;GO:0045334;GO:0045335;GO:0065010;GO:0070062;GO:0070820;GO:0071944;GO:0097708;GO:0098553;GO:0098576;GO:0098588;GO:0098791;GO:0098796;GO:0098797;GO:0098827;GO:0098852;GO:0099503;GO:1903561
+skin_melanoma,Macrophage,MF,Imputed_Xenium,8,7,6,0.75,0.666666666666667,GO:0003823;GO:0023023;GO:0023026;GO:0042277;GO:0042605;GO:0044877
+skin_melanoma,Malignant,BP,Imputed_Xenium,46,0,0,0,0,""
+skin_melanoma,Malignant,CC,Imputed_Xenium,46,2,2,0.0434782608695652,0.0434782608695652,GO:0140535;GO:1902494
+skin_melanoma,Malignant,MF,Imputed_Xenium,17,0,0,0,0,""
+skin_melanoma,NK cell,BP,Imputed_Xenium,45,0,0,0,0,""
+skin_melanoma,NK cell,CC,Imputed_Xenium,3,0,0,0,0,""
+skin_melanoma,Non-malignant,BP,Imputed_Xenium,51,32,15,0.294117647058824,0.220588235294118,GO:0001775;GO:0002250;GO:0002694;GO:0007159;GO:0022407;GO:0030098;GO:0032943;GO:0042110;GO:0045321;GO:0046649;GO:0050863;GO:0050865;GO:0051249;GO:0098609;GO:1903037
+skin_melanoma,Non-malignant,CC,Imputed_Xenium,47,0,0,0,0,""
+skin_melanoma,Non-malignant,MF,Imputed_Xenium,9,0,0,0,0,""
+skin_melanoma,T cell,BP,Imputed_Xenium,34,0,0,0,0,""
+skin_melanoma,T cell,MF,Imputed_Xenium,1,0,0,0,0,""
+skin_melanoma,Unresolved,BP,Imputed_Xenium,77,0,0,0,0,""
+skin_melanoma,Unresolved,CC,Imputed_Xenium,34,0,0,0,0,""
+skin_melanoma,Unresolved,MF,Imputed_Xenium,17,0,0,0,0,""
+skin_melanoma,Endothelial,MF,Imputed_Xenium,0,4,0,,0,""
+skin_melanoma,Endothelial,CC,Imputed_Xenium,0,33,0,,0,""
+ovarian_cancer,CAF-2,BP,Imputed_Xenium,0,24,0,,0,""
+ovarian_cancer,CAF-2,MF,Imputed_Xenium,0,5,0,,0,""
+ovarian_cancer,EOC_C10,BP,Imputed_Xenium,0,16,0,,0,""
+ovarian_cancer,EOC_C10,MF,Imputed_Xenium,0,7,0,,0,""
+ovarian_cancer,EOC_C12,BP,Imputed_Xenium,0,8,0,,0,""
+ovarian_cancer,EOC_C12,MF,Imputed_Xenium,0,5,0,,0,""
+ovarian_cancer,EOC_C4,BP,Imputed_Xenium,0,3,0,,0,""
+ovarian_cancer,EOC_C5,BP,Imputed_Xenium,0,116,0,,0,""
+ovarian_cancer,EOC_C5,MF,Imputed_Xenium,0,25,0,,0,""
+ovarian_cancer,EOC_C5,CC,Imputed_Xenium,0,19,0,,0,""
+ovarian_cancer,Endothelial,MF,Imputed_Xenium,0,4,0,,0,""
+ovarian_cancer,Mesothelial,BP,Imputed_Xenium,0,13,0,,0,""
+ovarian_cancer,Mesothelial,MF,Imputed_Xenium,0,5,0,,0,""
+ovarian_cancer,Plasma-cells,MF,Imputed_Xenium,0,3,0,,0,""
+colorectal_cancer,CD4+ T cells,BP,Imputed_Xenium,0,21,0,,0,""
+colorectal_cancer,CD8+ T cells,BP,Imputed_Xenium,0,53,0,,0,""
+colorectal_cancer,CD8+ T cells,MF,Imputed_Xenium,0,4,0,,0,""
+colorectal_cancer,CD8+ T cells,CC,Imputed_Xenium,0,2,0,,0,""
+colorectal_cancer,CMS1,BP,Imputed_Xenium,0,7,0,,0,""
+colorectal_cancer,CMS2,BP,Imputed_Xenium,0,20,0,,0,""
+colorectal_cancer,CMS3,BP,Imputed_Xenium,0,2,0,,0,""
+colorectal_cancer,CMS3,CC,Imputed_Xenium,0,5,0,,0,""
+colorectal_cancer,Pro-inflammatory,BP,Imputed_Xenium,0,50,0,,0,""
+colorectal_cancer,Regulatory T cells,BP,Imputed_Xenium,0,25,0,,0,""
+colorectal_cancer,Regulatory T cells,CC,Imputed_Xenium,0,2,0,,0,""
+colorectal_cancer,T helper 17 cells,BP,Imputed_Xenium,0,2,0,,0,""
+colorectal_cancer,Unknown,BP,Imputed_Xenium,0,152,0,,0,""
+colorectal_cancer,Unknown,MF,Imputed_Xenium,0,4,0,,0,""
+colorectal_cancer,Unknown,CC,Imputed_Xenium,0,23,0,,0,""

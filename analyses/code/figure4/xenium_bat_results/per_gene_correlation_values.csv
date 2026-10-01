@@ -1,0 +1,1871 @@
+"tissue","model","gene","level","corr"
+"Brain Normal","SpaGE","capn3","per_gene",0.0803857199009502
+"Brain Normal","SpaGE","ermn","per_gene",0.678257848280493
+"Brain Normal","SpaGE","olig2","per_gene",0.184736474549985
+"Brain Normal","Graph ST","gja1","per_gene",0.261307084559841
+"Brain Normal","Graph ST","sox4","per_gene",0.483554271824326
+"Brain Normal","Graph ST","meis2","per_gene",0.559575779374183
+"Brain Normal","Graph ST","dner","per_gene",0.311784959937195
+"Brain Normal","Graph ST","erbb3","per_gene",0.105313301711115
+"Brain Normal","Graph ST","arhgap24","per_gene",0.51558959380697
+"Brain Normal","Graph ST","st18","per_gene",0.349390582806181
+"Brain Normal","Graph ST","pcsk6","per_gene",0.239960853211275
+"Brain Normal","Graph ST","mog","per_gene",0.132620411178667
+"Brain Normal","Graph ST","ptprz1","per_gene",0.692527477215996
+"Brain Normal","Graph ST","ermn","per_gene",0.0491058669398217
+"Brain Normal","Graph ST","mobp","per_gene",0.0767203880496968
+"Brain Normal","Graph ST","apoe","per_gene",0.483137429594282
+"Brain Normal","Graph ST","ctnna3","per_gene",0.214778721350811
+"Brain Normal","Seurat","erbb3","per_gene",0.382293264259876
+"Brain Normal","Seurat","ifitm3","per_gene",0.417715617966772
+"Brain Normal","Seurat","mag","per_gene",0.679622549669677
+"Brain Normal","Seurat","mal","per_gene",0.628591782813711
+"Brain Normal","Seurat","slc17a7","per_gene",0.453917775134427
+"Brain Normal","Tangram","arhgap24","per_gene",0.563314130145544
+"Brain Normal","Tangram","capn3","per_gene",0.200173552561642
+"Brain Normal","Tangram","gja1","per_gene",0.35654239906788
+"Brain Normal","Tangram","myrf","per_gene",0.413379051408177
+"Brain Normal","Tangram","nnat","per_gene",0.465166411658802
+"Brain Normal","Tangram","olig1","per_gene",0.413288990871209
+"Brain Normal","Tangram","ptprc","per_gene",0.371677985931869
+"Brain Normal","Tangram","serpina3","per_gene",0.0641407868261585
+"Brain Normal","Tangram","ugt8","per_gene",0.697641623147962
+"Brain Normal","Tangram","vcan","per_gene",0.233048446804042
+"Brain Normal","stPlus","apoe","per_gene",0.557147717274669
+"Brain Normal","stPlus","ptprz1","per_gene",0.824800562839663
+"Brain Normal","stPlus","psen1","per_gene",0.518235587182579
+"Brain Normal","stPlus","cldn11","per_gene",0.74693463135116
+"Brain Normal","stPlus","cndp1","per_gene",0.799968871032078
+"Brain Normal","stPlus","mobp","per_gene",0.836910704377664
+"Brain Normal","stPlus","cntn2","per_gene",0.790990790555442
+"Brain Normal","stPlus","sox10","per_gene",0.439612950255474
+"Brain Normal","stPlus","gja1","per_gene",0.577431092657364
+"Brain Normal","stPlus","slc17a7","per_gene",0.850179339359379
+"Brain Normal","stPlus","serpina3","per_gene",-0.00928420411813725
+"Brain Normal","stPlus","olig2","per_gene",0.394301188537021
+"Brain Normal","stPlus","ctnna3","per_gene",0.417138304712818
+"Brain Normal","stPlus","aqp4","per_gene",0.518238790702256
+"Brain Normal","stPlus","ttyh1","per_gene",0.658326654366828
+"Brain Normal","stPlus","opalin","per_gene",0.598102290576749
+"Brain Normal","stPlus","stat3","per_gene",0.268332363466357
+"Brain Normal","stPlus","dner","per_gene",0.583011426984323
+"Brain Normal","stPlus","efhd1","per_gene",0.63940084793621
+"Brain Normal","stPlus","olig1","per_gene",0.620093542230855
+"Brain Normal","stPlus","fgfr2","per_gene",0.697310241345221
+"Brain Normal","stPlus","pcsk6","per_gene",0.623361601326103
+"Brain Normal","stPlus","mog","per_gene",0.803273214409434
+"Brain Normal","stPlus","idh2","per_gene",0.474847797543235
+"Brain Normal","stPlus","ermn","per_gene",0.801681622954595
+"Brain Normal","stPlus","mal","per_gene",0.7268658517461
+"Brain Normal","stPlus","app","per_gene",0.693097836707313
+"Brain Normal","stPlus","mag","per_gene",0.767269486005747
+"Brain Normal","stPlus","hhatl","per_gene",0.327070664381434
+"Brain Normal","stPlus","erbb3","per_gene",0.558593162643881
+"Brain Normal","PASTA","gja1","per_gene",0.260109293277239
+"Brain Normal","TransGCN","anxa1","per_gene",0.363680302181405
+"Brain Normal","TransGCN","mgst1","per_gene",0.800460791242033
+"Brain Normal","TransGCN","lama2","per_gene",0.458165862154019
+"Brain Normal","TransGCN","cldn11","per_gene",0.547309735203124
+"Brain Normal","TransGCN","sntb2","per_gene",0.395513549750971
+"Brain Normal","TransGCN","arhgap24","per_gene",0.47962892117798
+"Brain Normal","TransGCN","cntnap3b","per_gene",0.735590259795611
+"Brain Normal","TransGCN","lrrk1","per_gene",0.428458638833668
+"Brain Normal","TransGCN","aif1","per_gene",0.648153857003228
+"Brain Normal","TransGCN","mog","per_gene",0.714770699414285
+"Brain Normal","TransGCN","prox1","per_gene",0.587161098031457
+"Brain Normal","TransGCN","opalin","per_gene",0.534086116570695
+"Brain Normal","TransGCN","plch1","per_gene",0.320162054278925
+"Brain Normal","TransGCN","idh1","per_gene",0.214060143411677
+"Brain Normal","TransGCN","vip","per_gene",0.393236391533422
+"Brain Normal","TransGCN","vcan","per_gene",0.774806122671661
+"Brain Normal","TransGCN","sema5a","per_gene",0.521052959282282
+"Brain Normal","TransGCN","sox9","per_gene",0.726384289315861
+"Brain Normal","TransGCN","plce1","per_gene",0.392791299925798
+"Brain Normal","TransGCN","idh2","per_gene",0.47715660883957
+"Brain Normal","TransGCN","flt1","per_gene",0.834143453095173
+"Brain Normal","TransGCN","tril","per_gene",0.687370203978572
+"Skin Cancer","SpaGE","apcdd1","per_gene",-0.0831781717722884
+"Skin Cancer","SpaGE","cd68","per_gene",-0.0247361739324405
+"Skin Cancer","SpaGE","cpvl","per_gene",0.0211631617675747
+"Skin Cancer","SpaGE","cryab","per_gene",0.113715599869537
+"Skin Cancer","SpaGE","fbxo7","per_gene",-0.487580319085156
+"Skin Cancer","SpaGE","hmgb2","per_gene",0.206896170201961
+"Skin Cancer","SpaGE","kit","per_gene",0.0759382699565489
+"Skin Cancer","SpaGE","mmp2","per_gene",-0.134353940072153
+"Skin Cancer","SpaGE","pbxip1","per_gene",0.0123102555157113
+"Skin Cancer","SpaGE","postn","per_gene",-0.132846563733692
+"Skin Cancer","SpaGE","sfrp1","per_gene",-0.0821597347502935
+"Skin Cancer","SpaGE","snca","per_gene",0.0178682036591753
+"Skin Cancer","SpaGE","thbs2","per_gene",-0.162487615527184
+"Skin Cancer","SpaGE","vim","per_gene",-0.338504296370583
+"Skin Cancer","Graph ST","myc","per_gene",0.201073191985652
+"Skin Cancer","Graph ST","arhgdib","per_gene",0.221826505701293
+"Skin Cancer","Graph ST","hmgb2","per_gene",0.234133699992012
+"Skin Cancer","Graph ST","gypc","per_gene",0.429067295224318
+"Skin Cancer","Graph ST","irf4","per_gene",0.237665023878559
+"Skin Cancer","Graph ST","marcksl1","per_gene",0.257257943808916
+"Skin Cancer","Graph ST","hist1h4c","per_gene",0.301075500745713
+"Skin Cancer","Graph ST","lyz","per_gene",0.550761595943609
+"Skin Cancer","Graph ST","bhlhe41","per_gene",0.118295614818583
+"Skin Cancer","Graph ST","dct","per_gene",0.205086061071845
+"Skin Cancer","Graph ST","fam210b","per_gene",0.320559959926808
+"Skin Cancer","Graph ST","cryab","per_gene",0.185826805683383
+"Skin Cancer","Graph ST","pmel","per_gene",0.19011847564185
+"Skin Cancer","Graph ST","ednrb","per_gene",0.367248138983498
+"Skin Cancer","Graph ST","qpct","per_gene",0.316657382604597
+"Skin Cancer","Graph ST","mlana","per_gene",0.245642883242556
+"Skin Cancer","Seurat","col6a1","per_gene",0.0348905125338693
+"Skin Cancer","Seurat","cpvl","per_gene",0.0605897436430641
+"Skin Cancer","Seurat","dct","per_gene",0.40309400372003
+"Skin Cancer","Seurat","ednrb","per_gene",0.645560553830431
+"Skin Cancer","Seurat","fscn1","per_gene",-0.12624035538298
+"Skin Cancer","Seurat","htra1","per_gene",0.0685403238897675
+"Skin Cancer","Seurat","ifitm1","per_gene",0.223976124320758
+"Skin Cancer","Seurat","itga6","per_gene",0.283471456269638
+"Skin Cancer","Seurat","kit","per_gene",0.162065637786335
+"Skin Cancer","Seurat","plp1","per_gene",0.358927475772924
+"Skin Cancer","Seurat","thbs2","per_gene",0.147737474258063
+"Skin Cancer","Tangram","azgp1","per_gene",0.275257747100207
+"Skin Cancer","Tangram","enah","per_gene",0.277942098799509
+"Skin Cancer","Tangram","fscn1","per_gene",0.133988252867773
+"Skin Cancer","Tangram","gypc","per_gene",0.263790266397883
+"Skin Cancer","Tangram","hmgb2","per_gene",0.270892016774796
+"Skin Cancer","Tangram","id4","per_gene",-0.00853548543306729
+"Skin Cancer","Tangram","ifitm1","per_gene",0.344244279917448
+"Skin Cancer","Tangram","igfbp7","per_gene",0.143606544545733
+"Skin Cancer","Tangram","plp1","per_gene",0.451781494747335
+"Skin Cancer","Tangram","pmel","per_gene",0.42610052360942
+"Skin Cancer","Tangram","rassf8","per_gene",0.0298004464221983
+"Skin Cancer","Tangram","tfap2a","per_gene",0.379831547252095
+"Skin Cancer","Tangram","tyms","per_gene",0.324733635193384
+"Skin Cancer","stPlus","tfap2a","per_gene",0.509952506020657
+"Skin Cancer","stPlus","sod3","per_gene",0.34893610049511
+"Skin Cancer","stPlus","itga6","per_gene",0.598489983595532
+"Skin Cancer","stPlus","nr4a2","per_gene",0.272423147020523
+"Skin Cancer","stPlus","postn","per_gene",0.181494873288331
+"Skin Cancer","stPlus","htra1","per_gene",0.209721552108144
+"Skin Cancer","stPlus","snca","per_gene",0.534595783757613
+"Skin Cancer","stPlus","s100b","per_gene",0.927775355745472
+"Skin Cancer","stPlus","tsc22d1","per_gene",0.78946270064467
+"Skin Cancer","stPlus","axl","per_gene",0.142921741869774
+"Skin Cancer","stPlus","mmp2","per_gene",0.379142671464882
+"Skin Cancer","stPlus","azgp1","per_gene",0.451510172886787
+"Skin Cancer","stPlus","dst","per_gene",0.543995788052342
+"Skin Cancer","stPlus","hmgb2","per_gene",0.530362026699479
+"Skin Cancer","stPlus","col6a1","per_gene",0.492029737931597
+"Skin Cancer","stPlus","sparcl1","per_gene",0.40170130929663
+"Skin Cancer","stPlus","fkbp8","per_gene",0.127155422858768
+"Skin Cancer","stPlus","tyrp1","per_gene",0.455516615915464
+"Skin Cancer","stPlus","cd68","per_gene",0.452999323306763
+"Skin Cancer","stPlus","id4","per_gene",0.144750448529699
+"Skin Cancer","stPlus","vim","per_gene",0.365031013783223
+"Skin Cancer","stPlus","fbxo7","per_gene",0.791631514930599
+"Skin Cancer","stPlus","tm4sf1","per_gene",0.387144190761241
+"Skin Cancer","stPlus","fcer1g","per_gene",0.386663544047369
+"Skin Cancer","stPlus","ifitm1","per_gene",0.537224856312189
+"Skin Cancer","stPlus","rgs5","per_gene",0.0690535687741264
+"Skin Cancer","stPlus","arhgdib","per_gene",0.325512793372091
+"Skin Cancer","stPlus","cldn1","per_gene",0.172516951034928
+"Skin Cancer","stPlus","lyz","per_gene",0.443596047334477
+"Skin Cancer","stPlus","igfbp5","per_gene",0.233082964973653
+"Skin Cancer","stPlus","col6a2","per_gene",0.418424486778729
+"Skin Cancer","stPlus","mgp","per_gene",0.574391707426528
+"Skin Cancer","stPlus","tyr","per_gene",0.771745134715086
+"Skin Cancer","stPlus","leng8","per_gene",0.45120803081399
+"Skin Cancer","stPlus","stmn1","per_gene",0.661486642151386
+"Skin Cancer","stPlus","ifi27","per_gene",0.42697256422337
+"Skin Cancer","stPlus","slc25a37","per_gene",0.0923093403208733
+"Skin Cancer","stPlus","hes1","per_gene",0.397008964200561
+"Skin Cancer","stPlus","rgs1","per_gene",0.136879560290608
+"Skin Cancer","stPlus","s100a13","per_gene",0.422901415943642
+"Skin Cancer","stPlus","apcdd1","per_gene",0.327761522644076
+"Skin Cancer","stPlus","cald1","per_gene",0.82439210153864
+"Skin Cancer","stPlus","ptgr1","per_gene",0.199402392540717
+"Skin Cancer","stPlus","cryab","per_gene",0.484340385379547
+"Skin Cancer","stPlus","ccnd1","per_gene",0.585209318196716
+"Skin Cancer","stPlus","cpvl","per_gene",0.390936171960752
+"Skin Cancer","stPlus","igfbp7","per_gene",0.311779425403473
+"Skin Cancer","stPlus","perp","per_gene",0.196779837611712
+"Skin Cancer","stPlus","cotl1","per_gene",0.627954604566759
+"Skin Cancer","stPlus","pmel","per_gene",0.734657239846419
+"Skin Cancer","stPlus","col5a2","per_gene",0.448658539864563
+"Skin Cancer","stPlus","fscn1","per_gene",0.239861597768193
+"Skin Cancer","stPlus","pcdh7","per_gene",0.448865232034898
+"Skin Cancer","stPlus","pttg1","per_gene",0.487721676791753
+"Skin Cancer","stPlus","kit","per_gene",0.316858352969587
+"Skin Cancer","stPlus","mt1x","per_gene",0.167995512637828
+"Skin Cancer","stPlus","dct","per_gene",0.609866760121857
+"Skin Cancer","stPlus","thbs2","per_gene",0.235016451187348
+"Skin Cancer","stPlus","myc","per_gene",0.528488646965556
+"Skin Cancer","stPlus","slc25a39","per_gene",0.40520871183209
+"Skin Cancer","stPlus","plp1","per_gene",0.735787081849598
+"Skin Cancer","stPlus","slc2a3","per_gene",0.377577536337191
+"Skin Cancer","PASTA","fscn1","per_gene",0.112525054544495
+"Skin Cancer","PASTA","gypc","per_gene",0.193248282911259
+"Skin Cancer","PASTA","hmgb2","per_gene",0.255373147833794
+"Skin Cancer","PASTA","ifitm1","per_gene",0.260007472385446
+"Skin Cancer","PASTA","igfbp7","per_gene",0.243784453939476
+"Skin Cancer","PASTA","il32","per_gene",0.392751584179242
+"Skin Cancer","TransGCN","aqp3","per_gene",0.330972934683513
+"Skin Cancer","TransGCN","krt16","per_gene",0.194872072139236
+"Skin Cancer","TransGCN","ctsz","per_gene",0.451670491778677
+"Skin Cancer","TransGCN","cdh5","per_gene",0.76682204903571
+"Skin Cancer","TransGCN","s100a14","per_gene",0.576135515197396
+"Skin Cancer","TransGCN","birc5","per_gene",0.799039044387168
+"Skin Cancer","TransGCN","cldn1","per_gene",0.398423342938265
+"Skin Cancer","TransGCN","lum","per_gene",0.774207921778985
+"Skin Cancer","TransGCN","krt5","per_gene",0.386490269889918
+"Skin Cancer","TransGCN","cd93","per_gene",0.643667318137076
+"Skin Cancer","TransGCN","notch3","per_gene",0.590660951290444
+"Skin Cancer","TransGCN","mki67","per_gene",0.808079767758623
+"Skin Cancer","TransGCN","krt15","per_gene",0.271485619297749
+"Skin Cancer","TransGCN","hapln1","per_gene",0.221433689310063
+"Skin Cancer","TransGCN","tyrp1","per_gene",0.665397261872465
+"Skin Cancer","TransGCN","ramp2","per_gene",0.433314047231781
+"Skin Cancer","TransGCN","sfrp1","per_gene",0.195106728567797
+"Skin Cancer","TransGCN","plp1","per_gene",0.689028895488053
+"Skin Cancer","TransGCN","qpct","per_gene",0.64526162745148
+"Skin Cancer","TransGCN","myl9","per_gene",0.43995978270115
+"Skin Cancer","TransGCN","tacstd2","per_gene",0.378836656858535
+"Skin Cancer","TransGCN","tp63","per_gene",0.407933511414864
+"Skin Cancer","TransGCN","plvap","per_gene",0.809629748425877
+"Breast Cancer","SpaGE","acta2","per_gene",0.479276794761596
+"Breast Cancer","SpaGE","adam9","per_gene",0.0752718012508644
+"Breast Cancer","SpaGE","aqp3","per_gene",0.0214458445591882
+"Breast Cancer","SpaGE","ccnd1","per_gene",-0.167374408283959
+"Breast Cancer","SpaGE","cxcr4","per_gene",0.0541576158151603
+"Breast Cancer","SpaGE","ern1","per_gene",0.0887081047447542
+"Breast Cancer","SpaGE","foxa1","per_gene",-0.253616941147614
+"Breast Cancer","SpaGE","igf1r","per_gene",-0.231840037024437
+"Breast Cancer","SpaGE","lyz","per_gene",0.646954415867467
+"Breast Cancer","SpaGE","scd","per_gene",-0.0750169160230516
+"Breast Cancer","SpaGE","sfrp4","per_gene",0.534612613895316
+"Breast Cancer","SpaGE","tgfbr1","per_gene",0.00557373917480683
+"Breast Cancer","SpaGE","tomm7","per_gene",0.102656971783587
+"Breast Cancer","Graph ST","cd68","per_gene",0.515253554088451
+"Breast Cancer","Graph ST","sec11c","per_gene",0.354111447536097
+"Breast Cancer","Graph ST","gnly","per_gene",0.119058532656292
+"Breast Cancer","Graph ST","cd3g","per_gene",0.398503669165247
+"Breast Cancer","Graph ST","trappc3","per_gene",0.431317446252636
+"Breast Cancer","Graph ST","mylk","per_gene",0.376072200754944
+"Breast Cancer","Graph ST","mmp11","per_gene",0.0999058746222187
+"Breast Cancer","Graph ST","jup","per_gene",0.372300348098156
+"Breast Cancer","Graph ST","cd9","per_gene",0.451003481005486
+"Breast Cancer","Graph ST","cdc42ep1","per_gene",0.275363772188453
+"Breast Cancer","Graph ST","lgals9","per_gene",0.207624308170263
+"Breast Cancer","Graph ST","rab30","per_gene",0.111865971763961
+"Breast Cancer","Graph ST","s100a14","per_gene",0.394301314448309
+"Breast Cancer","Graph ST","mfap4","per_gene",0.276889427472351
+"Breast Cancer","Graph ST","krt14","per_gene",0.0568980431279289
+"Breast Cancer","Graph ST","smap2","per_gene",0.493363510794209
+"Breast Cancer","Graph ST","fasn","per_gene",0.178518540256412
+"Breast Cancer","Graph ST","runx1","per_gene",0.136227019443093
+"Breast Cancer","Graph ST","cxcr4","per_gene",0.41368871500463
+"Breast Cancer","Graph ST","ar","per_gene",0.375565495227368
+"Breast Cancer","Graph ST","cd3e","per_gene",0.504413575166471
+"Breast Cancer","Graph ST","c1qc","per_gene",0.542632094450305
+"Breast Cancer","Graph ST","glipr1","per_gene",0.492397291148273
+"Breast Cancer","Graph ST","lag3","per_gene",0.0853664619103449
+"Breast Cancer","Graph ST","lyz","per_gene",0.584769487051433
+"Breast Cancer","Graph ST","eif4ebp1","per_gene",0.311375031096883
+"Breast Cancer","Graph ST","ccpg1","per_gene",0.473512617696895
+"Breast Cancer","Graph ST","agr3","per_gene",0.507349740797304
+"Breast Cancer","Graph ST","bace2","per_gene",0.486979673444025
+"Breast Cancer","Graph ST","ramp2","per_gene",0.477272061109192
+"Breast Cancer","Graph ST","acta2","per_gene",0.498343063884914
+"Breast Cancer","Graph ST","ankrd30a","per_gene",0.429097260400135
+"Breast Cancer","Graph ST","pdk4","per_gene",0.295096913499397
+"Breast Cancer","Graph ST","thy1","per_gene",0.581323363515999
+"Breast Cancer","Graph ST","ackr1","per_gene",0.437089605258709
+"Breast Cancer","Graph ST","islr","per_gene",0.520113653108475
+"Breast Cancer","Graph ST","zeb2","per_gene",0.594920152772251
+"Breast Cancer","Graph ST","cxcl16","per_gene",0.463897314566192
+"Breast Cancer","Graph ST","cav1","per_gene",0.518806955564527
+"Breast Cancer","Graph ST","gata3","per_gene",0.260682073108131
+"Breast Cancer","Graph ST","c1qa","per_gene",0.525817211306382
+"Breast Cancer","Seurat","adam9","per_gene",0.299309128370032
+"Breast Cancer","Seurat","ccdc6","per_gene",0.274340014379046
+"Breast Cancer","Seurat","cd9","per_gene",0.185069428446484
+"Breast Cancer","Seurat","cttn","per_gene",0.248679458735263
+"Breast Cancer","Seurat","dsp","per_gene",0.63919626237893
+"Breast Cancer","Seurat","fasn","per_gene",0.577931373050693
+"Breast Cancer","Seurat","foxa1","per_gene",0.544205294512337
+"Breast Cancer","Seurat","mlph","per_gene",0.660504028247549
+"Breast Cancer","Seurat","nars","per_gene",-0.0490901162032159
+"Breast Cancer","Seurat","postn","per_gene",0.760945097626827
+"Breast Cancer","Seurat","qars","per_gene",0.153685364598785
+"Breast Cancer","Seurat","tbx3","per_gene",0.286073233983068
+"Breast Cancer","Tangram","aebp1","per_gene",0.532805468379234
+"Breast Cancer","Tangram","ankrd30a","per_gene",0.658092935147502
+"Breast Cancer","Tangram","cilp","per_gene",0.20666466409183
+"Breast Cancer","Tangram","cthrc1","per_gene",0.527187088243813
+"Breast Cancer","Tangram","cttn","per_gene",0.383633424136909
+"Breast Cancer","Tangram","elovl5","per_gene",0.360040925362412
+"Breast Cancer","Tangram","erbb2","per_gene",0.495966505748097
+"Breast Cancer","Tangram","fam107b","per_gene",0.295783611522115
+"Breast Cancer","Tangram","ldhb","per_gene",0.305471922520967
+"Breast Cancer","Tangram","mdm2","per_gene",0.227946494881857
+"Breast Cancer","Tangram","myo5b","per_gene",0.158595589570443
+"Breast Cancer","Tangram","ptprc","per_gene",0.598480872065593
+"Breast Cancer","Tangram","sec11c","per_gene",0.244288541695268
+"Breast Cancer","Tangram","sfrp4","per_gene",0.226114697273416
+"Breast Cancer","stPlus","krt14","per_gene",0.602241937993346
+"Breast Cancer","stPlus","tfap2a","per_gene",0.374307592782574
+"Breast Cancer","stPlus","znf562","per_gene",0.453521423367776
+"Breast Cancer","stPlus","thy1","per_gene",0.971228587751165
+"Breast Cancer","stPlus","hmga1","per_gene",0.439929307131703
+"Breast Cancer","stPlus","sfrp1","per_gene",0.195995779748275
+"Breast Cancer","stPlus","srpk1","per_gene",0.445290662232902
+"Breast Cancer","stPlus","krt23","per_gene",0.132704446851776
+"Breast Cancer","stPlus","mzb1","per_gene",0.872181424488525
+"Breast Cancer","stPlus","myo5b","per_gene",0.451003433533995
+"Breast Cancer","stPlus","scd","per_gene",0.365259832607487
+"Breast Cancer","stPlus","clic6","per_gene",0.793881990597786
+"Breast Cancer","stPlus","cd14","per_gene",0.636894435145571
+"Breast Cancer","stPlus","tgfbr1","per_gene",0.598901534303232
+"Breast Cancer","stPlus","epcam","per_gene",0.952770323522173
+"Breast Cancer","stPlus","pdk4","per_gene",0.290899277022476
+"Breast Cancer","stPlus","mdm2","per_gene",0.492850935159772
+"Breast Cancer","stPlus","tap1","per_gene",0.404388699253806
+"Breast Cancer","stPlus","erbb2","per_gene",0.756625523829709
+"Breast Cancer","stPlus","fcer1g","per_gene",0.978878508272536
+"Breast Cancer","stPlus","nnmt","per_gene",0.621818349063715
+"Breast Cancer","stPlus","cebpb","per_gene",0.582777442895092
+"Breast Cancer","stPlus","srgn","per_gene",0.985900114439137
+"Breast Cancer","stPlus","ankrd30a","per_gene",0.984701369788248
+"Breast Cancer","stPlus","cilp","per_gene",0.65090981419163
+"Breast Cancer","stPlus","traf4","per_gene",0.628265437139781
+"Breast Cancer","stPlus","hook2","per_gene",0.537003549058622
+"Breast Cancer","stPlus","ociad2","per_gene",0.522705182618217
+"Breast Cancer","stPlus","ccdc6","per_gene",0.526981466202676
+"Breast Cancer","stPlus","nars","per_gene",0.515546053455252
+"Breast Cancer","stPlus","rab30","per_gene",0.409364609379559
+"Breast Cancer","stPlus","ankrd28","per_gene",0.150985981855764
+"Breast Cancer","stPlus","trib1","per_gene",0.544764343506775
+"Breast Cancer","stPlus","dst","per_gene",0.590575280799846
+"Breast Cancer","stPlus","bace2","per_gene",0.124655526043871
+"Breast Cancer","stPlus","elovl5","per_gene",0.894112801578246
+"Breast Cancer","stPlus","ackr1","per_gene",0.554313151482865
+"Breast Cancer","stPlus","tbx3","per_gene",0.468596659896916
+"Breast Cancer","stPlus","esr1","per_gene",0.801192796724353
+"Breast Cancer","stPlus","sfrp4","per_gene",0.787881015685949
+"Breast Cancer","stPlus","ccpg1","per_gene",0.452424746133209
+"Breast Cancer","stPlus","cxcl16","per_gene",0.515900508593524
+"Breast Cancer","stPlus","runx1","per_gene",0.709529052004965
+"Breast Cancer","stPlus","s100a14","per_gene",0.951521310845561
+"Breast Cancer","stPlus","dsp","per_gene",0.898181708830635
+"Breast Cancer","stPlus","s100a4","per_gene",0.885686890533147
+"Breast Cancer","stPlus","ern1","per_gene",0.271561804308405
+"Breast Cancer","stPlus","gata3","per_gene",0.962041633363469
+"Breast Cancer","stPlus","pgr","per_gene",0.844128173131965
+"Breast Cancer","stPlus","dusp5","per_gene",0.0396944643212387
+"Breast Cancer","stPlus","cxcl12","per_gene",0.856196274917602
+"Breast Cancer","stPlus","aebp1","per_gene",0.967664360784149
+"Breast Cancer","stPlus","ccnd1","per_gene",0.693111608784906
+"Breast Cancer","stPlus","eif4ebp1","per_gene",0.198665432772613
+"Breast Cancer","stPlus","lars","per_gene",0.557492824905078
+"Breast Cancer","stPlus","inhba","per_gene",0.767114915159887
+"Breast Cancer","stPlus","zeb2","per_gene",0.667325400494761
+"Breast Cancer","stPlus","cxcr4","per_gene",0.92012278717273
+"Breast Cancer","stPlus","krt7","per_gene",0.734645460360572
+"Breast Cancer","stPlus","tcf4","per_gene",0.87649844585487
+"Breast Cancer","stPlus","slc5a6","per_gene",0.515596881163882
+"Breast Cancer","stPlus","lum","per_gene",0.869653239225503
+"Breast Cancer","stPlus","qars","per_gene",0.434105278221241
+"Breast Cancer","stPlus","ptrhd1","per_gene",0.230898781566396
+"Breast Cancer","stPlus","tapbp","per_gene",0.436186371529572
+"Breast Cancer","stPlus","itm2c","per_gene",0.459334855087365
+"Breast Cancer","stPlus","tomm7","per_gene",0.513850394756836
+"Breast Cancer","stPlus","cd68","per_gene",0.946988948187347
+"Breast Cancer","stPlus","sqle","per_gene",0.0694153935690392
+"Breast Cancer","stPlus","fgfr1","per_gene",0.668345601114274
+"Breast Cancer","stPlus","c1qa","per_gene",0.99274814310081
+"Breast Cancer","stPlus","ccdc80","per_gene",0.971181594341362
+"Breast Cancer","stPlus","mfap5","per_gene",0.262446664267282
+"Breast Cancer","stPlus","serping1","per_gene",0.882062004718305
+"Breast Cancer","stPlus","aqp3","per_gene",0.731460819872792
+"Breast Cancer","stPlus","glipr1","per_gene",0.334090686613196
+"Breast Cancer","stPlus","postn","per_gene",0.856598429049037
+"Breast Cancer","stPlus","cthrc1","per_gene",0.964359253204559
+"Breast Cancer","stPlus","mylk","per_gene",0.57838003873457
+"Breast Cancer","stPlus","tpd52","per_gene",0.846331862750556
+"Breast Cancer","stPlus","agr3","per_gene",0.915751377527112
+"Breast Cancer","stPlus","cd83","per_gene",0.681026524520927
+"Breast Cancer","stPlus","foxa1","per_gene",0.791653370529735
+"Breast Cancer","stPlus","acta2","per_gene",0.741463784540579
+"Breast Cancer","stPlus","fam107b","per_gene",0.536529626640014
+"Breast Cancer","stPlus","il32","per_gene",0.494367122698139
+"Breast Cancer","stPlus","thbs2","per_gene",0.954041788775038
+"Breast Cancer","stPlus","cd52","per_gene",0.900387672469417
+"Breast Cancer","stPlus","cav1","per_gene",0.900550881186064
+"Breast Cancer","stPlus","trappc3","per_gene",0.464702278771206
+"Breast Cancer","stPlus","c15orf48","per_gene",0.208197315693124
+"Breast Cancer","stPlus","wars","per_gene",0.0729255811590332
+"Breast Cancer","stPlus","enah","per_gene",0.635517246257581
+"Breast Cancer","stPlus","svil","per_gene",0.168080040144081
+"Breast Cancer","stPlus","aif1","per_gene",0.91896437662646
+"Breast Cancer","stPlus","sec11c","per_gene",0.518526562238881
+"Breast Cancer","stPlus","tmem147","per_gene",0.749132573117456
+"Breast Cancer","stPlus","stc2","per_gene",0.505686003577173
+"Breast Cancer","PASTA","aebp1","per_gene",0.438396721187952
+"Breast Cancer","PASTA","cthrc1","per_gene",0.417101304497209
+"Breast Cancer","PASTA","cttn","per_gene",0.307997415383605
+"Breast Cancer","PASTA","elovl5","per_gene",0.13707020569107
+"Breast Cancer","PASTA","erbb2","per_gene",0.446967720773145
+"Breast Cancer","PASTA","sfrp4","per_gene",0.166782205938094
+"Breast Cancer","TransGCN","fgl2","per_gene",0.886632158598175
+"Breast Cancer","TransGCN","cd83","per_gene",0.785352029388684
+"Breast Cancer","TransGCN","ccpg1","per_gene",0.583475142912045
+"Breast Cancer","TransGCN","trappc3","per_gene",0.444046119809468
+"Breast Cancer","TransGCN","ccdc6","per_gene",0.414450572537958
+"Breast Cancer","TransGCN","slc5a6","per_gene",0.636252585654407
+"Breast Cancer","TransGCN","mdm2","per_gene",0.325886595210867
+"Breast Cancer","TransGCN","ccl19","per_gene",0.902046098191474
+"Breast Cancer","TransGCN","dsp","per_gene",0.813350911003125
+"Breast Cancer","TransGCN","sparcl1","per_gene",0.911890227913458
+"Breast Cancer","TransGCN","sdc4","per_gene",0.137085176762464
+"Breast Cancer","TransGCN","cxcr4","per_gene",0.704315594895521
+"Breast Cancer","TransGCN","thy1","per_gene",0.954133486795021
+"Breast Cancer","TransGCN","wars","per_gene",0.511586358116218
+"Breast Cancer","TransGCN","dst","per_gene",0.711325474341191
+"Breast Cancer","TransGCN","muc1","per_gene",0.841376572238181
+"Breast Cancer","TransGCN","actg2","per_gene",0.930621003504934
+"Breast Cancer","TransGCN","ceacam6","per_gene",0.77447467456272
+"Breast Cancer","TransGCN","dsc2","per_gene",0.603650505861638
+"Breast Cancer","TransGCN","krt23","per_gene",0.630168283149991
+"Breast Cancer","TransGCN","ccl5","per_gene",0.71022402983372
+"Breast Cancer","TransGCN","itgax","per_gene",0.72438319784213
+"Breast Cancer","TransGCN","fbln1","per_gene",0.960458874181853
+"Breast Cancer","TransGCN","apoc1","per_gene",0.812429947570078
+"Breast Cancer","TransGCN","myo5b","per_gene",0.667297545062602
+"Breast Cancer","TransGCN","cd4","per_gene",0.836532395420296
+"Breast Cancer","TransGCN","krt14","per_gene",0.939421184566833
+"Breast Cancer","TransGCN","s100a14","per_gene",0.791086521172246
+"Breast Cancer","TransGCN","gjb2","per_gene",0.958719003152125
+"Breast Cancer","TransGCN","tap1","per_gene",0.57505296433379
+"Breast Cancer","TransGCN","jup","per_gene",0.153924035091612
+"Breast Cancer","TransGCN","sfrp1","per_gene",0.832035831974854
+"Colon Cancer","SpaGE","cd24","per_gene",-0.461325601410527
+"Colon Cancer","SpaGE","ctsb","per_gene",-0.012765354724176
+"Colon Cancer","SpaGE","cybb","per_gene",-0.0644885483628271
+"Colon Cancer","SpaGE","ephb3","per_gene",-0.159969336091968
+"Colon Cancer","SpaGE","hmgb2","per_gene",0.0853830579578241
+"Colon Cancer","SpaGE","igfbp7","per_gene",-0.0217597544209559
+"Colon Cancer","SpaGE","rrm2","per_gene",-0.178018359455278
+"Colon Cancer","SpaGE","slc12a2","per_gene",-0.269147196550483
+"Colon Cancer","SpaGE","tubb","per_gene",0.114198777637105
+"Colon Cancer","Graph ST","akr1c3","per_gene",0.0438025392443631
+"Colon Cancer","Graph ST","rgmb","per_gene",0.00535025182149541
+"Colon Cancer","Graph ST","ephb3","per_gene",0.3154569267047
+"Colon Cancer","Graph ST","cd3e","per_gene",0.0955420377456243
+"Colon Cancer","Graph ST","ube2c","per_gene",0.0752606977863595
+"Colon Cancer","Graph ST","sfxn1","per_gene",0.112533821339094
+"Colon Cancer","Graph ST","pttg1","per_gene",0.191061003222035
+"Colon Cancer","Graph ST","c1qa","per_gene",0.0132926404701403
+"Colon Cancer","Graph ST","ceacam6","per_gene",0.225892803187179
+"Colon Cancer","Graph ST","fermt1","per_gene",0.369527269445436
+"Colon Cancer","Graph ST","ces2","per_gene",0.238720716512356
+"Colon Cancer","Graph ST","rnf43","per_gene",0.43123382931332
+"Colon Cancer","Graph ST","anxa1","per_gene",0.601156929975999
+"Colon Cancer","Graph ST","krtcap3","per_gene",0.203375944131971
+"Colon Cancer","Graph ST","gimap7","per_gene",0.133514500800455
+"Colon Cancer","Graph ST","sox9","per_gene",0.661181796765765
+"Colon Cancer","Graph ST","impdh2","per_gene",0.318713751293981
+"Colon Cancer","Graph ST","cybb","per_gene",0.0249746958908932
+"Colon Cancer","Graph ST","rps4y1","per_gene",0.296292450847216
+"Colon Cancer","Graph ST","ca2","per_gene",0.525960813646111
+"Colon Cancer","Graph ST","nxpe4","per_gene",0.0207806455466002
+"Colon Cancer","Graph ST","fabp2","per_gene",0.0415166350152393
+"Colon Cancer","Graph ST","apoe","per_gene",-0.00134922718832572
+"Colon Cancer","Graph ST","muc12","per_gene",0.332645767307131
+"Colon Cancer","Graph ST","cd79a","per_gene",0.289110560268483
+"Colon Cancer","Graph ST","olfm4","per_gene",0.197004866048249
+"Colon Cancer","Graph ST","trbc1","per_gene",0.166026860578799
+"Colon Cancer","Graph ST","cmbl","per_gene",0.212197563574541
+"Colon Cancer","Graph ST","sult1b1","per_gene",0.0180225816125848
+"Colon Cancer","Seurat","egfr","per_gene",0.426934479582266
+"Colon Cancer","Seurat","fermt1","per_gene",0.690167370232806
+"Colon Cancer","Seurat","olfm4","per_gene",0.111004979508771
+"Colon Cancer","Seurat","reg4","per_gene",0.477315050509958
+"Colon Cancer","Seurat","rnase1","per_gene",0.299137568989462
+"Colon Cancer","Seurat","sec11c","per_gene",0.385080455801937
+"Colon Cancer","Seurat","sfxn1","per_gene",0.487185052157013
+"Colon Cancer","Seurat","tubb","per_gene",0.645781494667148
+"Colon Cancer","Tangram","aqp1","per_gene",0.0537591264461415
+"Colon Cancer","Tangram","ephb3","per_gene",0.3315969354818
+"Colon Cancer","Tangram","igfbp7","per_gene",0.550709705404163
+"Colon Cancer","Tangram","maf","per_gene",0.0126539164528936
+"Colon Cancer","Tangram","ppp1r1b","per_gene",0.65275168996836
+"Colon Cancer","Tangram","slc26a2","per_gene",0.21263793622738
+"Colon Cancer","Tangram","smoc2","per_gene",0.198583724273746
+"Colon Cancer","stPlus","cxcl3","per_gene",0.212227274420877
+"Colon Cancer","stPlus","cdca7","per_gene",0.934593110892494
+"Colon Cancer","stPlus","dpysl3","per_gene",0.406869686236108
+"Colon Cancer","stPlus","ifitm1","per_gene",0.141426916626838
+"Colon Cancer","stPlus","leprotl1","per_gene",0.366459427857903
+"Colon Cancer","stPlus","pbk","per_gene",0.146268881326123
+"Colon Cancer","stPlus","egfr","per_gene",0.68958236950653
+"Colon Cancer","stPlus","rnase1","per_gene",0.452303789052722
+"Colon Cancer","stPlus","ckap4","per_gene",0.40518312230062
+"Colon Cancer","stPlus","socs3","per_gene",0.104004990372856
+"Colon Cancer","stPlus","aldh1b1","per_gene",0.0619862385584822
+"Colon Cancer","stPlus","tubb","per_gene",0.850090173638222
+"Colon Cancer","stPlus","myh14","per_gene",0.264717195344093
+"Colon Cancer","stPlus","gprin3","per_gene",0.501028488336123
+"Colon Cancer","stPlus","cd24","per_gene",0.922251734549155
+"Colon Cancer","stPlus","tk1","per_gene",0.616433423477163
+"Colon Cancer","stPlus","igfbp7","per_gene",0.524628332518694
+"Colon Cancer","stPlus","selenbp1","per_gene",0.13007435717673
+"Colon Cancer","stPlus","anxa1","per_gene",0.615730892343506
+"Colon Cancer","stPlus","il32","per_gene",0.224748727568244
+"Colon Cancer","stPlus","ctsb","per_gene",0.577027800273337
+"Colon Cancer","stPlus","lcn2","per_gene",0.114023082495587
+"Colon Cancer","stPlus","cdk6","per_gene",0.426245424865464
+"Colon Cancer","stPlus","timp3","per_gene",0.241063698549396
+"Colon Cancer","stPlus","ephb3","per_gene",0.756572615096857
+"Colon Cancer","stPlus","creb3l1","per_gene",0.649713761947937
+"Colon Cancer","stPlus","sec11c","per_gene",0.615875059685342
+"Colon Cancer","stPlus","fkbp11","per_gene",0.469862014527194
+"Colon Cancer","stPlus","tuba1a","per_gene",0.213583338226785
+"Colon Cancer","stPlus","smim14","per_gene",0.0471586852127757
+"Colon Cancer","stPlus","prdx4","per_gene",0.710361398888009
+"Colon Cancer","stPlus","pttg1","per_gene",0.811847680987849
+"Colon Cancer","stPlus","hmgb2","per_gene",0.930658774769894
+"Colon Cancer","stPlus","cxcr4","per_gene",0.115827972112536
+"Colon Cancer","stPlus","ceacam5","per_gene",0.794060115436996
+"Colon Cancer","stPlus","sfxn1","per_gene",0.587606234502464
+"Colon Cancer","stPlus","ube2c","per_gene",0.823592377236095
+"Colon Cancer","stPlus","ppp1r1b","per_gene",0.93058840865395
+"Colon Cancer","stPlus","thbs1","per_gene",0.431252014897461
+"Colon Cancer","stPlus","krtcap3","per_gene",0.783182940716895
+"Colon Cancer","stPlus","rgmb","per_gene",0.188601131117744
+"Colon Cancer","stPlus","stmn1","per_gene",0.953126113249792
+"Colon Cancer","stPlus","rnf43","per_gene",0.659215121475491
+"Colon Cancer","stPlus","slc12a2","per_gene",0.967512420213165
+"Colon Cancer","stPlus","cmbl","per_gene",0.746928629786211
+"Colon Cancer","stPlus","olfm4","per_gene",0.367802211128674
+"Colon Cancer","stPlus","sox9","per_gene",0.919407875680795
+"Colon Cancer","stPlus","ccl5","per_gene",0.708086810274489
+"Colon Cancer","stPlus","id2","per_gene",0.65140476017784
+"Colon Cancer","stPlus","fermt1","per_gene",0.896747177062837
+"Colon Cancer","PASTA","prdx4","per_gene",0.292204253588579
+"Colon Cancer","TransGCN","cd79a","per_gene",0.892482399842602
+"Colon Cancer","TransGCN","apoe","per_gene",0.936073340442627
+"Colon Cancer","TransGCN","gimap7","per_gene",0.413488048024743
+"Colon Cancer","TransGCN","cd3g","per_gene",0.851002577640397
+"Colon Cancer","TransGCN","timp3","per_gene",0.922676624144096
+"Colon Cancer","TransGCN","arhgap24","per_gene",0.714193936795639
+"Colon Cancer","TransGCN","aqp1","per_gene",0.476881684739825
+"Colon Cancer","TransGCN","prdx4","per_gene",0.716201297583245
+"Colon Cancer","TransGCN","clu","per_gene",0.671938354537333
+"Colon Cancer","TransGCN","leprotl1","per_gene",0.655255212238136
+"Colon Cancer","TransGCN","lef1","per_gene",0.505712596501173
+"Colon Cancer","TransGCN","muc12","per_gene",0.518547899985167
+"Colon Cancer","TransGCN","cd24","per_gene",0.882506421329206
+"Colon Cancer","TransGCN","lgr5","per_gene",0.770839946610308
+"Colon Cancer","TransGCN","tbc1d4","per_gene",0.513620946791036
+"Colon Cancer","TransGCN","tyms","per_gene",0.811934588851191
+"Colon Cancer","TransGCN","derl3","per_gene",0.84791164079694
+"Lung Normal","SpaGE","actr3","per_gene",0.373165707333438
+"Lung Normal","SpaGE","arf1","per_gene",0.360372724586331
+"Lung Normal","SpaGE","grina","per_gene",0.444569656530882
+"Lung Normal","SpaGE","hsd17b11","per_gene",0.107393397952258
+"Lung Normal","SpaGE","il7r","per_gene",0.0618079223994634
+"Lung Normal","SpaGE","iscu","per_gene",0.296421349042882
+"Lung Normal","SpaGE","myo6","per_gene",-0.086004331547671
+"Lung Normal","SpaGE","papola","per_gene",0.327734810088447
+"Lung Normal","SpaGE","rbm8a","per_gene",0.225973508630046
+"Lung Normal","Graph ST","hnrnpc","per_gene",0.412120644491476
+"Lung Normal","Graph ST","vwf","per_gene",0.507549186673291
+"Lung Normal","Graph ST","cd24","per_gene",0.28973897101059
+"Lung Normal","Graph ST","trmt112","per_gene",0.335839025006273
+"Lung Normal","Graph ST","sf3b5","per_gene",0.235197554414529
+"Lung Normal","Graph ST","lgmn","per_gene",0.362745368918618
+"Lung Normal","Graph ST","ace","per_gene",0.124954487688487
+"Lung Normal","Graph ST","cd4","per_gene",0.0734834851311266
+"Lung Normal","Graph ST","rad23a","per_gene",0.422067916467905
+"Lung Normal","Graph ST","slc16a3","per_gene",0.286315055420264
+"Lung Normal","Graph ST","sec62","per_gene",0.472117796344126
+"Lung Normal","Graph ST","csta","per_gene",0.157504635506008
+"Lung Normal","Graph ST","ncoa7","per_gene",0.257330512715304
+"Lung Normal","Graph ST","tmc5","per_gene",0.359021569398302
+"Lung Normal","Graph ST","retn","per_gene",0.156115697522227
+"Lung Normal","Graph ST","nfkb1","per_gene",0.00982765863863039
+"Lung Normal","Graph ST","alox5","per_gene",0.127882816039341
+"Lung Normal","Graph ST","ndrg2","per_gene",0.0558725312982355
+"Lung Normal","Graph ST","hsd17b11","per_gene",0.425585330887451
+"Lung Normal","Graph ST","ackr1","per_gene",0.164606276037665
+"Lung Normal","Graph ST","ltbp2","per_gene",0.110539579624748
+"Lung Normal","Graph ST","glipr2","per_gene",0.367418229692776
+"Lung Normal","Graph ST","rarres1","per_gene",0.200590320179866
+"Lung Normal","Graph ST","apod","per_gene",0.182663201512794
+"Lung Normal","Graph ST","scd","per_gene",0.148024426622753
+"Lung Normal","Graph ST","cnbp","per_gene",0.351014179844664
+"Lung Normal","Graph ST","sftpd","per_gene",0.211193091857889
+"Lung Normal","Graph ST","actr3","per_gene",0.476452348447814
+"Lung Normal","Graph ST","eif3a","per_gene",0.452152512220503
+"Lung Normal","Graph ST","anpep","per_gene",0.0369363212422833
+"Lung Normal","Graph ST","mcemp1","per_gene",0.390584203675177
+"Lung Normal","Graph ST","agr3","per_gene",0.267648839215117
+"Lung Normal","Graph ST","adgre5","per_gene",0.489599740593657
+"Lung Normal","Graph ST","ak1","per_gene",0.139306859511327
+"Lung Normal","Seurat","arf1","per_gene",0.378744677742675
+"Lung Normal","Seurat","cd34","per_gene",0.46234960526894
+"Lung Normal","Seurat","eif3a","per_gene",0.367163647936892
+"Lung Normal","Seurat","eif3h","per_gene",0.361494279022871
+"Lung Normal","Seurat","lgmn","per_gene",0.331231399832066
+"Lung Normal","Seurat","ost4","per_gene",0.396489071779431
+"Lung Normal","Seurat","rad23a","per_gene",0.246169294594381
+"Lung Normal","Seurat","srsf2","per_gene",0.30451231517119
+"Lung Normal","Seurat","srsf7","per_gene",0.205665654435442
+"Lung Normal","Seurat","tgm2","per_gene",0.270090172180471
+"Lung Normal","Seurat","ube2d3","per_gene",0.271645441519046
+"Lung Normal","Tangram","ager","per_gene",0.415626209547369
+"Lung Normal","Tangram","anapc16","per_gene",0.445737876903134
+"Lung Normal","Tangram","eif3a","per_gene",0.360537415182134
+"Lung Normal","Tangram","eif3e","per_gene",0.393189272544025
+"Lung Normal","Tangram","gng11","per_gene",0.373819552843482
+"Lung Normal","Tangram","hexa","per_gene",0.391397005905664
+"Lung Normal","Tangram","hnrnpc","per_gene",0.411779515498763
+"Lung Normal","Tangram","ndufa1","per_gene",0.336419021286793
+"Lung Normal","Tangram","rad23a","per_gene",0.349910430925529
+"Lung Normal","Tangram","slit3","per_gene",0.136794641275398
+"Lung Normal","Tangram","snx2","per_gene",0.424521485452108
+"Lung Normal","stPlus","rnf145","per_gene",0.706264139754556
+"Lung Normal","stPlus","ssr2","per_gene",0.618283024659929
+"Lung Normal","stPlus","tomm7","per_gene",0.721572192862747
+"Lung Normal","stPlus","sec11c","per_gene",0.288465451777423
+"Lung Normal","stPlus","alox5","per_gene",0.196772608153528
+"Lung Normal","stPlus","lamp2","per_gene",0.579504032976106
+"Lung Normal","stPlus","wdr83os","per_gene",0.420238822839523
+"Lung Normal","stPlus","fasn","per_gene",0.607065011381154
+"Lung Normal","stPlus","tmem258","per_gene",0.347913792766808
+"Lung Normal","stPlus","agr3","per_gene",0.566278734127878
+"Lung Normal","stPlus","srsf7","per_gene",0.406991201892693
+"Lung Normal","stPlus","reep5","per_gene",0.50300568903754
+"Lung Normal","stPlus","marco","per_gene",0.910004604984218
+"Lung Normal","stPlus","myo6","per_gene",0.441088014522115
+"Lung Normal","stPlus","ndufa1","per_gene",0.503770064434896
+"Lung Normal","stPlus","nkg7","per_gene",0.302871493409556
+"Lung Normal","stPlus","commd6","per_gene",0.513026413806219
+"Lung Normal","stPlus","smdt1","per_gene",0.480991271068455
+"Lung Normal","stPlus","tmem123","per_gene",0.496257973198617
+"Lung Normal","stPlus","tgm2","per_gene",0.52128669055316
+"Lung Normal","stPlus","eif3h","per_gene",0.522611593553147
+"Lung Normal","stPlus","c19orf53","per_gene",0.392847014688028
+"Lung Normal","stPlus","slit3","per_gene",0.485017257015993
+"Lung Normal","stPlus","sec61g","per_gene",0.407760937481537
+"Lung Normal","stPlus","eif3a","per_gene",0.413735796814308
+"Lung Normal","stPlus","c16orf89","per_gene",0.878126764416106
+"Lung Normal","stPlus","krt7","per_gene",0.667994071640881
+"Lung Normal","stPlus","hif1a","per_gene",0.165884338312148
+"Lung Normal","stPlus","wsb1","per_gene",0.601318436391115
+"Lung Normal","stPlus","sec62","per_gene",0.603362841564692
+"Lung Normal","stPlus","ager","per_gene",0.510311801789186
+"Lung Normal","stPlus","rad23a","per_gene",0.332399665454419
+"Lung Normal","stPlus","hsd17b11","per_gene",0.316217737995758
+"Lung Normal","stPlus","ssr3","per_gene",0.51567451235847
+"Lung Normal","stPlus","atp1b1","per_gene",0.75293820031204
+"Lung Normal","stPlus","tmem100","per_gene",0.60714856522995
+"Lung Normal","stPlus","tomm5","per_gene",0.354405727684536
+"Lung Normal","stPlus","tmem219","per_gene",0.515322745370224
+"Lung Normal","stPlus","cd4","per_gene",0.408858982307813
+"Lung Normal","stPlus","ctsa","per_gene",0.450566954353587
+"Lung Normal","stPlus","trmt112","per_gene",0.414385767897508
+"Lung Normal","stPlus","epcam","per_gene",0.727356085218384
+"Lung Normal","stPlus","lgmn","per_gene",0.563493902403124
+"Lung Normal","stPlus","papola","per_gene",0.501942133712816
+"Lung Normal","stPlus","pebp4","per_gene",0.875340600665773
+"Lung Normal","stPlus","cd3e","per_gene",0.457956671034586
+"Lung Normal","stPlus","tacstd2","per_gene",0.601022113150014
+"Lung Normal","stPlus","hexa","per_gene",0.554042153240519
+"Lung Normal","stPlus","pcbp2","per_gene",0.792310879697333
+"Lung Normal","stPlus","cmtm6","per_gene",0.361748247482258
+"Lung Normal","stPlus","hnmt","per_gene",0.102158816714424
+"Lung Normal","stPlus","gng11","per_gene",0.603923269636199
+"Lung Normal","stPlus","gpsm3","per_gene",0.53293791877655
+"Lung Normal","stPlus","grina","per_gene",0.627965179532472
+"Lung Normal","stPlus","mtus1","per_gene",0.179140185062434
+"Lung Normal","stPlus","tmc5","per_gene",0.0816970126679916
+"Lung Normal","stPlus","serp1","per_gene",0.67161423393771
+"Lung Normal","stPlus","arf1","per_gene",0.645721193940804
+"Lung Normal","stPlus","cldn5","per_gene",0.315486074660998
+"Lung Normal","stPlus","ost4","per_gene",0.594846446297692
+"Lung Normal","stPlus","actr3","per_gene",0.588259625589952
+"Lung Normal","stPlus","ube2d3","per_gene",0.5753890391078
+"Lung Normal","stPlus","cd68","per_gene",0.928055511254378
+"Lung Normal","stPlus","il7r","per_gene",0.517210316766791
+"Lung Normal","stPlus","vwf","per_gene",0.662095287910583
+"Lung Normal","stPlus","uxt","per_gene",0.264557701688162
+"Lung Normal","stPlus","gpi","per_gene",0.218517621927466
+"Lung Normal","stPlus","cd34","per_gene",0.611847076230603
+"Lung Normal","stPlus","ephx1","per_gene",0.661673616750142
+"Lung Normal","stPlus","srsf2","per_gene",0.42897536559597
+"Lung Normal","stPlus","shank3","per_gene",0.606099615919017
+"Lung Normal","stPlus","iscu","per_gene",0.522028285803637
+"Lung Normal","stPlus","kdr","per_gene",0.155491605662258
+"Lung Normal","stPlus","aif1","per_gene",0.870895717081906
+"Lung Normal","stPlus","cttn","per_gene",0.500829160135649
+"Lung Normal","stPlus","ltbp2","per_gene",0.490691349335647
+"Lung Normal","PASTA","ager","per_gene",0.283682315862141
+"Lung Normal","PASTA","cttn","per_gene",0.22305532399201
+"Lung Normal","PASTA","eif3a","per_gene",0.31586007531098
+"Lung Normal","PASTA","hnrnpc","per_gene",0.368381636853282
+"Lung Normal","PASTA","slit3","per_gene",0.11312246038938
+"Lung Normal","TransGCN","srsf2","per_gene",0.497912683770648
+"Lung Normal","TransGCN","cd68","per_gene",0.814455049139462
+"Lung Normal","TransGCN","ak1","per_gene",0.762141270645656
+"Lung Normal","TransGCN","wsb1","per_gene",0.614797199734936
+"Lung Normal","TransGCN","fasn","per_gene",0.937153738086886
+"Lung Normal","TransGCN","wfs1","per_gene",0.877387294095632
+"Lung Normal","TransGCN","cd3d","per_gene",0.928853949623859
+"Lung Normal","TransGCN","tmc5","per_gene",0.565389861936575
+"Lung Normal","TransGCN","rbm3","per_gene",0.51813805669332
+"Lung Normal","TransGCN","cd2","per_gene",0.947845835015541
+"Lung Normal","TransGCN","sema3b","per_gene",0.921486497028566
+"Lung Normal","TransGCN","anapc16","per_gene",0.542502151807453
+"Lung Normal","TransGCN","alox5","per_gene",0.871310167136356
+"Lung Normal","TransGCN","eif3a","per_gene",0.510798770311932
+"Lung Normal","TransGCN","f3","per_gene",0.83460604051525
+"Lung Normal","TransGCN","pdgfrb","per_gene",0.967148802465784
+"Lung Normal","TransGCN","sfta2","per_gene",0.794413708002339
+"Lung Normal","TransGCN","akr1c1","per_gene",0.461707771982198
+"Lung Normal","TransGCN","rnf145","per_gene",0.751307290890317
+"Lung Normal","TransGCN","des","per_gene",0.96603832293152
+"Lung Normal","TransGCN","tspan8","per_gene",0.514690741220445
+"Lung Normal","TransGCN","tomm7","per_gene",0.525650259803247
+"Lung Normal","TransGCN","eif3e","per_gene",0.497246550126944
+"Lung Normal","TransGCN","mtus1","per_gene",0.747627906730793
+"Lung Normal","TransGCN","selp","per_gene",0.887925959076656
+"Lung Normal","TransGCN","gkn2","per_gene",0.874515411894216
+"Lung Normal","TransGCN","actr3","per_gene",0.499518952041395
+"Lung Normal","TransGCN","irf1","per_gene",0.627256154094364
+"Lung Normal","TransGCN","col5a2","per_gene",0.891947218756744
+"Lung Normal","TransGCN","il7r","per_gene",0.674184138638354
+"Lung Normal","TransGCN","lamtor4","per_gene",0.17076842875535
+"Lung Normal","TransGCN","iscu","per_gene",0.411357132775074
+"Lung Normal","TransGCN","sfta3","per_gene",0.879812829419503
+"Lung Normal","TransGCN","arf1","per_gene",0.562093105714754
+"Lung Normal","TransGCN","psma1","per_gene",0.438773043733838
+"Lung Normal","TransGCN","cd8a","per_gene",0.933323450582379
+"Lung Normal","TransGCN","lamp2","per_gene",0.562497997772509
+"Lung Normal","TransGCN","cd163","per_gene",0.678024804801603
+"Lung Normal","TransGCN","reep5","per_gene",0.521772059200398
+"Lung Normal","TransGCN","gpsm3","per_gene",0.771605444641508
+"Lung Normal","TransGCN","klrd1","per_gene",0.908013070103401
+"Lung Normal","TransGCN","scel","per_gene",0.963233171189191
+"Ovarian Cancer","SpaGE","acta2","per_gene",0.00860785357980211
+"Ovarian Cancer","SpaGE","kras","per_gene",0.0121969354955686
+"Ovarian Cancer","Graph ST","acta2","per_gene",0.199969184340186
+"Ovarian Cancer","Graph ST","il15ra","per_gene",0.178018462119259
+"Ovarian Cancer","Graph ST","col5a2","per_gene",0.0599846389619938
+"Ovarian Cancer","Graph ST","cd74","per_gene",0.270921009681265
+"Ovarian Cancer","Graph ST","tp53","per_gene",0.381938751660238
+"Ovarian Cancer","Graph ST","fos","per_gene",0.211495687924943
+"Ovarian Cancer","Graph ST","il1rap","per_gene",0.405553739712097
+"Ovarian Cancer","Graph ST","cdkn1a","per_gene",0.0506087156108856
+"Ovarian Cancer","Graph ST","akt1","per_gene",0.5031325345186
+"Ovarian Cancer","Graph ST","nosip","per_gene",0.195939068901337
+"Ovarian Cancer","Graph ST","fkbp11","per_gene",0.353124525030489
+"Ovarian Cancer","Graph ST","igkc","per_gene",0.219794102783183
+"Ovarian Cancer","Graph ST","vegfa","per_gene",0.368419556604668
+"Ovarian Cancer","Graph ST","anxa1","per_gene",0.313954179724649
+"Ovarian Cancer","Graph ST","lum","per_gene",0.0719448504575094
+"Ovarian Cancer","Graph ST","esr1","per_gene",0.469103868109262
+"Ovarian Cancer","Graph ST","mx1","per_gene",0.273917631227487
+"Ovarian Cancer","Graph ST","tubb","per_gene",0.435369739903036
+"Ovarian Cancer","Graph ST","stat3","per_gene",0.409892462093523
+"Ovarian Cancer","Graph ST","ube2c","per_gene",0.33554346400301
+"Ovarian Cancer","Graph ST","stmn1","per_gene",0.415259519447963
+"Ovarian Cancer","Seurat","akt1","per_gene",0.292604848181249
+"Ovarian Cancer","Seurat","cd47","per_gene",0.331609612554395
+"Ovarian Cancer","Seurat","ctnnb1","per_gene",0.253702485673718
+"Ovarian Cancer","Seurat","mki67","per_gene",0.286823276635841
+"Ovarian Cancer","Tangram","fn1","per_gene",0.144844648752457
+"Ovarian Cancer","Tangram","ifnar1","per_gene",0.391148925868629
+"Ovarian Cancer","Tangram","junb","per_gene",0.1693365615703
+"Ovarian Cancer","Tangram","mki67","per_gene",0.313873844168356
+"Ovarian Cancer","Tangram","notch3","per_gene",0.304037324837204
+"Ovarian Cancer","Tangram","tp53","per_gene",0.368501714301354
+"Ovarian Cancer","Tangram","tubb","per_gene",0.0854620650023079
+"Ovarian Cancer","stPlus","stmn1","per_gene",0.0694182550796338
+"Ovarian Cancer","stPlus","igfbp7","per_gene",0.806244286820279
+"Ovarian Cancer","stPlus","cd68","per_gene",0.302792152210269
+"Ovarian Cancer","stPlus","lamp2","per_gene",0.179100956551378
+"Ovarian Cancer","stPlus","hla-b","per_gene",0.445058369839814
+"Ovarian Cancer","stPlus","notch3","per_gene",0.4087744508969
+"Ovarian Cancer","stPlus","il1r1","per_gene",0.357691417548779
+"Ovarian Cancer","stPlus","ifnar1","per_gene",0.551701748763083
+"Ovarian Cancer","stPlus","epcam","per_gene",0.698489045217541
+"Ovarian Cancer","stPlus","erbb2","per_gene",0.563926506592822
+"Ovarian Cancer","stPlus","akt1","per_gene",0.583510280342946
+"Ovarian Cancer","stPlus","erbb3","per_gene",0.613431039955052
+"Ovarian Cancer","stPlus","mx1","per_gene",0.0972277752418057
+"Ovarian Cancer","stPlus","stat3","per_gene",0.324487629173406
+"Ovarian Cancer","stPlus","mki67","per_gene",0.533553026263353
+"Ovarian Cancer","stPlus","esr1","per_gene",0.454323050295285
+"Ovarian Cancer","stPlus","xbp1","per_gene",0.525738463222312
+"Ovarian Cancer","stPlus","cd74","per_gene",0.538445081980707
+"Ovarian Cancer","stPlus","vegfa","per_gene",0.488447775280241
+"Ovarian Cancer","stPlus","ptgs1","per_gene",0.505431327432065
+"Ovarian Cancer","stPlus","kras","per_gene",0.634261590466072
+"Ovarian Cancer","stPlus","tubb","per_gene",0.508701596857179
+"Ovarian Cancer","stPlus","acta2","per_gene",0.39369335527849
+"Ovarian Cancer","stPlus","jun","per_gene",0.351279530623691
+"Ovarian Cancer","PASTA","ifnar1","per_gene",0.281570632190126
+"Ovarian Cancer","TransGCN","pecam1","per_gene",0.793529946184902
+"Ovarian Cancer","TransGCN","ctnnb1","per_gene",0.338155973708265
+"Ovarian Cancer","TransGCN","col5a2","per_gene",0.721884565119086
+"Ovarian Cancer","TransGCN","cenpf","per_gene",0.859630008264987
+"Ovarian Cancer","TransGCN","mgp","per_gene",0.651435023434578
+"Ovarian Cancer","TransGCN","ube2c","per_gene",0.631506557744741
+"Ovarian Cancer","TransGCN","atm","per_gene",0.178795002844754
+"Ovarian Cancer","TransGCN","vcan","per_gene",0.846368713808107
+"Ovarian Cancer","TransGCN","notch1","per_gene",0.730776471323645
+"Ovarian Cancer","TransGCN","lamp2","per_gene",0.19338567342467
+"Ovarian Cancer","TransGCN","mx1","per_gene",0.396224137844912
+"Ovarian Cancer","TransGCN","flt1","per_gene",0.85228963847003
+"Ovarian Cancer","TransGCN","acta2","per_gene",0.41997735366306
+"Prostate Normal","SpaGE","acaa2","per_gene",0.281035679109912
+"Prostate Normal","SpaGE","aldh2","per_gene",0.610982185483846
+"Prostate Normal","SpaGE","ar","per_gene",0.308818277648718
+"Prostate Normal","SpaGE","arg2","per_gene",0.180504017246355
+"Prostate Normal","SpaGE","atrx","per_gene",0.180559441110833
+"Prostate Normal","SpaGE","bccip","per_gene",0.629333011424784
+"Prostate Normal","SpaGE","bcl2l1","per_gene",0.477441006814589
+"Prostate Normal","SpaGE","bex2","per_gene",0.199993874735258
+"Prostate Normal","SpaGE","braf","per_gene",0.0615806037571053
+"Prostate Normal","SpaGE","cct2","per_gene",0.683613452622957
+"Prostate Normal","SpaGE","cd151","per_gene",0.567920361382057
+"Prostate Normal","SpaGE","cdk1","per_gene",0.222033272991011
+"Prostate Normal","SpaGE","cenpf","per_gene",0.106261432030346
+"Prostate Normal","SpaGE","ctcf","per_gene",0.331517686248888
+"Prostate Normal","SpaGE","ctnna1","per_gene",0.726658507083015
+"Prostate Normal","SpaGE","cul5","per_gene",0.363839329508977
+"Prostate Normal","SpaGE","dctn1","per_gene",0.623549423128523
+"Prostate Normal","SpaGE","ddr1","per_gene",0.63224509766807
+"Prostate Normal","SpaGE","diablo","per_gene",0.0779744339447821
+"Prostate Normal","SpaGE","dkc1","per_gene",0.651387012503615
+"Prostate Normal","SpaGE","eloc","per_gene",0.415462768739393
+"Prostate Normal","SpaGE","erbb2","per_gene",0.553047897224929
+"Prostate Normal","SpaGE","ercc1","per_gene",0.0560682293436285
+"Prostate Normal","SpaGE","faf2","per_gene",0.394756587169161
+"Prostate Normal","SpaGE","fdps","per_gene",0.339810006109135
+"Prostate Normal","SpaGE","flii","per_gene",0.647730155501902
+"Prostate Normal","SpaGE","foxo3","per_gene",0.0393007121941409
+"Prostate Normal","SpaGE","gipc1","per_gene",0.498892627340573
+"Prostate Normal","SpaGE","hdac1","per_gene",0.56776959060339
+"Prostate Normal","SpaGE","hdac2","per_gene",0.603188383095595
+"Prostate Normal","SpaGE","hif1a","per_gene",0.559986388497919
+"Prostate Normal","SpaGE","hsf1","per_gene",0.406694706732679
+"Prostate Normal","SpaGE","idh1","per_gene",0.484246247890968
+"Prostate Normal","SpaGE","idh2","per_gene",0.567509187346064
+"Prostate Normal","SpaGE","ilk","per_gene",0.474202202705237
+"Prostate Normal","SpaGE","immt","per_gene",0.45350143708633
+"Prostate Normal","SpaGE","itch","per_gene",0.430573711109194
+"Prostate Normal","SpaGE","kcnma1","per_gene",0.420749578235846
+"Prostate Normal","SpaGE","lancl1","per_gene",0.389958309564336
+"Prostate Normal","SpaGE","laptm4b","per_gene",0.551856918345026
+"Prostate Normal","SpaGE","lmnb1","per_gene",0.278789992271836
+"Prostate Normal","SpaGE","lpcat1","per_gene",0.497850255953451
+"Prostate Normal","SpaGE","map2k1","per_gene",0.0396467012955131
+"Prostate Normal","SpaGE","mdm4","per_gene",0.167363433518734
+"Prostate Normal","SpaGE","mre11","per_gene",0.0302772610950456
+"Prostate Normal","SpaGE","mybl2","per_gene",0.167425825745951
+"Prostate Normal","SpaGE","myo6","per_gene",0.685622081222366
+"Prostate Normal","SpaGE","ncbp1","per_gene",0.274039542796545
+"Prostate Normal","SpaGE","ncor2","per_gene",0.562327831739676
+"Prostate Normal","SpaGE","ncstn","per_gene",0.464442287086891
+"Prostate Normal","SpaGE","nedd4l","per_gene",0.184526120392403
+"Prostate Normal","SpaGE","nkx3-1","per_gene",0.478763020063587
+"Prostate Normal","SpaGE","parp1","per_gene",0.534758090313931
+"Prostate Normal","SpaGE","pdhb","per_gene",0.416227209631261
+"Prostate Normal","SpaGE","phgdh","per_gene",0.752981051518047
+"Prostate Normal","SpaGE","polr2g","per_gene",0.734859250051394
+"Prostate Normal","SpaGE","ppp2ca","per_gene",0.608348837081149
+"Prostate Normal","SpaGE","ppp2r1a","per_gene",0.571246307500761
+"Prostate Normal","SpaGE","prkcd","per_gene",0.464116307735597
+"Prostate Normal","SpaGE","prpf3","per_gene",0.221043061377702
+"Prostate Normal","SpaGE","psma6","per_gene",0.742524244860376
+"Prostate Normal","SpaGE","psmd2","per_gene",0.777322267790541
+"Prostate Normal","SpaGE","psmd3","per_gene",0.739882924389333
+"Prostate Normal","SpaGE","ptpn11","per_gene",0.681786262476115
+"Prostate Normal","SpaGE","rab11a","per_gene",0.540790204444307
+"Prostate Normal","SpaGE","rassf1","per_gene",0.037397182165106
+"Prostate Normal","SpaGE","sigmar1","per_gene",0.47809148545166
+"Prostate Normal","SpaGE","sirt2","per_gene",0.0273921221717178
+"Prostate Normal","SpaGE","slc25a1","per_gene",0.675249260259716
+"Prostate Normal","SpaGE","slc25a4","per_gene",0.224018776509318
+"Prostate Normal","SpaGE","smarca5","per_gene",0.407423068709602
+"Prostate Normal","SpaGE","smc3","per_gene",0.0350317016409228
+"Prostate Normal","SpaGE","srebf1","per_gene",0.61149071611762
+"Prostate Normal","SpaGE","srf","per_gene",0.170471444320749
+"Prostate Normal","SpaGE","ss18","per_gene",0.169567884798075
+"Prostate Normal","SpaGE","strn3","per_gene",0.216257791479457
+"Prostate Normal","SpaGE","stub1","per_gene",0.587891095748724
+"Prostate Normal","SpaGE","tbx3","per_gene",0.0769462407206675
+"Prostate Normal","SpaGE","trrap","per_gene",0.379022385595124
+"Prostate Normal","SpaGE","tspan14","per_gene",0.550154256387928
+"Prostate Normal","SpaGE","ube2d1","per_gene",0.235216385746284
+"Prostate Normal","SpaGE","ube3a","per_gene",0.534571233777817
+"Prostate Normal","SpaGE","vdac2","per_gene",0.750746820875645
+"Prostate Normal","SpaGE","vps4a","per_gene",0.354149063647209
+"Prostate Normal","SpaGE","wasl","per_gene",0.62418257116559
+"Prostate Normal","SpaGE","wdr5","per_gene",0.335825537529764
+"Prostate Normal","SpaGE","yes1","per_gene",0.500011366439975
+"Prostate Normal","Graph ST","tmem192","per_gene",0.455767222163457
+"Prostate Normal","Graph ST","ehmt1","per_gene",0.230781005425679
+"Prostate Normal","Graph ST","ppp1ca","per_gene",0.341918352301837
+"Prostate Normal","Graph ST","tkt","per_gene",0.346257464551078
+"Prostate Normal","Graph ST","dhx9","per_gene",0.506074959830047
+"Prostate Normal","Graph ST","polr2c","per_gene",0.415417669103197
+"Prostate Normal","Graph ST","nqo1","per_gene",0.398442938934197
+"Prostate Normal","Graph ST","tsg101","per_gene",0.297234376631111
+"Prostate Normal","Graph ST","csnk2a2","per_gene",0.456660787373128
+"Prostate Normal","Graph ST","foxm1","per_gene",0.308419976526095
+"Prostate Normal","Graph ST","rptor","per_gene",0.249766534855439
+"Prostate Normal","Graph ST","ogdh","per_gene",0.399014248988998
+"Prostate Normal","Graph ST","entpd2","per_gene",0.22497857677511
+"Prostate Normal","Graph ST","alkbh5","per_gene",0.493909330805661
+"Prostate Normal","Graph ST","map4k4","per_gene",0.198580254713461
+"Prostate Normal","Graph ST","ppif","per_gene",0.44359689941996
+"Prostate Normal","Graph ST","fbxw11","per_gene",0.302947378520537
+"Prostate Normal","Graph ST","prame","per_gene",0.0566212057944351
+"Prostate Normal","Graph ST","slc25a17","per_gene",0.348159711452094
+"Prostate Normal","Graph ST","prkacb","per_gene",0.264286541418961
+"Prostate Normal","Graph ST","ncor2","per_gene",0.325413380532468
+"Prostate Normal","Graph ST","ctnna1","per_gene",0.161189283753412
+"Prostate Normal","Graph ST","bcl2l2","per_gene",0.367146766589013
+"Prostate Normal","Graph ST","runx1","per_gene",0.167984719761112
+"Prostate Normal","Graph ST","trap1","per_gene",0.41219184387477
+"Prostate Normal","Graph ST","ncstn","per_gene",0.42157734095178
+"Prostate Normal","Graph ST","diablo","per_gene",0.101179060860571
+"Prostate Normal","Graph ST","syvn1","per_gene",0.329644319316169
+"Prostate Normal","Graph ST","prkdc","per_gene",0.156257604435177
+"Prostate Normal","Graph ST","lgmn","per_gene",0.278727480291732
+"Prostate Normal","Graph ST","arf1","per_gene",0.345859189103217
+"Prostate Normal","Graph ST","cct2","per_gene",0.303702813788743
+"Prostate Normal","Graph ST","sel1l","per_gene",0.26422356433678
+"Prostate Normal","Graph ST","hdac2","per_gene",0.342441146601384
+"Prostate Normal","Graph ST","adar","per_gene",0.194030097623159
+"Prostate Normal","Graph ST","hras","per_gene",0.408150697553419
+"Prostate Normal","Graph ST","rfc3","per_gene",0.299364135039178
+"Prostate Normal","Graph ST","rad50","per_gene",0.338241597217477
+"Prostate Normal","Graph ST","snrnp200","per_gene",0.382913900837323
+"Prostate Normal","Graph ST","cbfb","per_gene",0.421720818040839
+"Prostate Normal","Graph ST","prkar1a","per_gene",0.329958055254885
+"Prostate Normal","Graph ST","hspa9","per_gene",0.288693659508983
+"Prostate Normal","Graph ST","rela","per_gene",0.3125516044153
+"Prostate Normal","Graph ST","immt","per_gene",0.47626642819701
+"Prostate Normal","Graph ST","hdac1","per_gene",0.452194426321228
+"Prostate Normal","Graph ST","numa1","per_gene",0.301868362893569
+"Prostate Normal","Graph ST","rxra","per_gene",0.426368368334419
+"Prostate Normal","Graph ST","smarce1","per_gene",0.155099727776339
+"Prostate Normal","Graph ST","maoa","per_gene",0.0839340660693987
+"Prostate Normal","Graph ST","spon2","per_gene",0.0492632605324362
+"Prostate Normal","Graph ST","ap3d1","per_gene",0.441790273471362
+"Prostate Normal","Graph ST","pkm","per_gene",0.244988063305474
+"Prostate Normal","Graph ST","arg2","per_gene",0.101238257480156
+"Prostate Normal","Graph ST","prnp","per_gene",0.43546894108194
+"Prostate Normal","Graph ST","ap2a1","per_gene",0.451715514842014
+"Prostate Normal","Graph ST","nme1","per_gene",0.335262171593111
+"Prostate Normal","Graph ST","psmc5","per_gene",0.197086991563054
+"Prostate Normal","Graph ST","sec23b","per_gene",0.327628471590822
+"Prostate Normal","Graph ST","foxa1","per_gene",0.437370988848148
+"Prostate Normal","Graph ST","ap1b1","per_gene",0.485492909400708
+"Prostate Normal","Graph ST","huwe1","per_gene",0.391544255731973
+"Prostate Normal","Graph ST","ctsh","per_gene",0.117059857981082
+"Prostate Normal","Graph ST","atg7","per_gene",0.144559033122969
+"Prostate Normal","Graph ST","pc","per_gene",0.285855011765205
+"Prostate Normal","Graph ST","kpna2","per_gene",0.404183902621003
+"Prostate Normal","Graph ST","ctnnb1","per_gene",0.454665368395902
+"Prostate Normal","Graph ST","lad1","per_gene",0.376686682054019
+"Prostate Normal","Graph ST","srd5a3","per_gene",0.446554469878574
+"Prostate Normal","Graph ST","wwp1","per_gene",0.194711095174684
+"Prostate Normal","Graph ST","fasn","per_gene",0.278363775701099
+"Prostate Normal","Graph ST","sharpin","per_gene",0.283936082202467
+"Prostate Normal","Graph ST","ppp1r9b","per_gene",0.454689356402392
+"Prostate Normal","Graph ST","npc1","per_gene",0.410320192870246
+"Prostate Normal","Graph ST","cul2","per_gene",0.249377180644222
+"Prostate Normal","Graph ST","gbe1","per_gene",0.317636325384969
+"Prostate Normal","Graph ST","cdc20","per_gene",0.345353725041927
+"Prostate Normal","Graph ST","fez1","per_gene",0.0274780905416201
+"Prostate Normal","Graph ST","oxsr1","per_gene",0.436670585643705
+"Prostate Normal","Graph ST","fbxo25","per_gene",0.230601609559049
+"Prostate Normal","Graph ST","erg","per_gene",0.0586847286020886
+"Prostate Normal","Graph ST","adra2b","per_gene",0.0594536143101752
+"Prostate Normal","Graph ST","slmap","per_gene",0.305223919170514
+"Prostate Normal","Graph ST","ube2l3","per_gene",0.400769571289103
+"Prostate Normal","Graph ST","sfrp1","per_gene",0.186884699050363
+"Prostate Normal","Graph ST","epha3","per_gene",0.0435866380122119
+"Prostate Normal","Graph ST","canx","per_gene",0.307293189913542
+"Prostate Normal","Graph ST","sh3glb2","per_gene",0.314876160435223
+"Prostate Normal","Graph ST","polr2a","per_gene",0.414889380522419
+"Prostate Normal","Graph ST","map7","per_gene",0.337976710061254
+"Prostate Normal","Graph ST","kcnma1","per_gene",0.255757311287876
+"Prostate Normal","Graph ST","calm3","per_gene",0.413063747003703
+"Prostate Normal","Graph ST","fh","per_gene",0.438255078507231
+"Prostate Normal","Graph ST","bmpr2","per_gene",0.453186028797057
+"Prostate Normal","Graph ST","bckdk","per_gene",0.37590113131274
+"Prostate Normal","Graph ST","gnaq","per_gene",0.257764989889844
+"Prostate Normal","Graph ST","dkc1","per_gene",0.315815660190979
+"Prostate Normal","Graph ST","bcl6","per_gene",0.143340482144156
+"Prostate Normal","Graph ST","smad2","per_gene",0.464751229694882
+"Prostate Normal","Graph ST","itga6","per_gene",0.155041054900729
+"Prostate Normal","Graph ST","mme","per_gene",0.122779383389399
+"Prostate Normal","Graph ST","akt2","per_gene",0.327796100265089
+"Prostate Normal","Graph ST","cr2","per_gene",0.0371591537279331
+"Prostate Normal","Graph ST","eif1ay","per_gene",0.107050075598222
+"Prostate Normal","Graph ST","cd320","per_gene",0.108573944747966
+"Prostate Normal","Graph ST","ruvbl1","per_gene",0.318269674345212
+"Prostate Normal","Graph ST","pygb","per_gene",0.50460568486216
+"Prostate Normal","Graph ST","lyar","per_gene",0.189144017755627
+"Prostate Normal","Graph ST","bmi1","per_gene",0.479804641495893
+"Prostate Normal","Graph ST","map2k5","per_gene",0.279122630307105
+"Prostate Normal","Graph ST","tnfrsf1a","per_gene",0.286011582005328
+"Prostate Normal","Graph ST","psmb5","per_gene",0.373018206497648
+"Prostate Normal","Graph ST","lpar3","per_gene",0.0700936367167075
+"Prostate Normal","Graph ST","ldha","per_gene",0.219530988265607
+"Prostate Normal","Graph ST","phf6","per_gene",0.292617588929324
+"Prostate Normal","Graph ST","kpna3","per_gene",0.353713735168031
+"Prostate Normal","Graph ST","gusb","per_gene",0.2301431388922
+"Prostate Normal","Graph ST","cdh1","per_gene",0.133759154026955
+"Prostate Normal","Graph ST","cd59","per_gene",0.303497922908425
+"Prostate Normal","Graph ST","emd","per_gene",0.399084062910228
+"Prostate Normal","Graph ST","stk3","per_gene",0.224263905780057
+"Prostate Normal","Graph ST","rbx1","per_gene",0.379913363164934
+"Prostate Normal","Graph ST","capn1","per_gene",0.437363047868243
+"Prostate Normal","Graph ST","mpi","per_gene",0.244124606782808
+"Prostate Normal","Graph ST","tomm40","per_gene",0.0886235361895738
+"Prostate Normal","Graph ST","arf6","per_gene",0.336047512302894
+"Prostate Normal","Graph ST","ghitm","per_gene",0.252426393926233
+"Prostate Normal","Graph ST","sdha","per_gene",0.466143932232201
+"Prostate Normal","Graph ST","folh1","per_gene",0.208815009025219
+"Prostate Normal","Graph ST","itgb5","per_gene",0.458318801150322
+"Prostate Normal","Graph ST","atf3","per_gene",0.138884737273825
+"Prostate Normal","Graph ST","cd99","per_gene",0.374772171680263
+"Prostate Normal","Graph ST","gnpat","per_gene",0.289540738015643
+"Prostate Normal","Graph ST","phb2","per_gene",0.378230995860439
+"Prostate Normal","Graph ST","foxo3","per_gene",0.313928671061152
+"Prostate Normal","Graph ST","wdr5","per_gene",0.41108018124997
+"Prostate Normal","Graph ST","pak2","per_gene",0.388954726964403
+"Prostate Normal","Graph ST","idh2","per_gene",0.37917167266308
+"Prostate Normal","Graph ST","kdm6a","per_gene",0.26051885026153
+"Prostate Normal","Graph ST","psmd2","per_gene",0.389410542029142
+"Prostate Normal","Graph ST","magea12","per_gene",0.184809240145577
+"Prostate Normal","Graph ST","bcor","per_gene",0.322382190377835
+"Prostate Normal","Graph ST","mad2l1","per_gene",0.237328792280839
+"Prostate Normal","Graph ST","tubd1","per_gene",0.0877498889977622
+"Prostate Normal","Graph ST","sdc2","per_gene",0.122849483413507
+"Prostate Normal","Graph ST","e2f1","per_gene",0.228527443131158
+"Prostate Normal","Graph ST","cand1","per_gene",0.47252626979143
+"Prostate Normal","Graph ST","brd4","per_gene",0.390291493388357
+"Prostate Normal","Graph ST","trim28","per_gene",0.245785812262542
+"Prostate Normal","Graph ST","orc6","per_gene",0.29957207959057
+"Prostate Normal","Graph ST","pou2f1","per_gene",0.315254908906461
+"Prostate Normal","Graph ST","map2k1","per_gene",0.283160877620811
+"Prostate Normal","Graph ST","psen1","per_gene",0.284501166154109
+"Prostate Normal","Graph ST","sec13","per_gene",0.376893698551985
+"Prostate Normal","Graph ST","ifrd1","per_gene",0.354661883405183
+"Prostate Normal","Graph ST","hspd1","per_gene",0.248340835149163
+"Prostate Normal","Graph ST","gls","per_gene",0.339795060362995
+"Prostate Normal","Graph ST","cebpa","per_gene",0.0820884063042288
+"Prostate Normal","Graph ST","galr1","per_gene",0.00975157400208858
+"Prostate Normal","Graph ST","rhbdd2","per_gene",0.500799613050975
+"Prostate Normal","Graph ST","gns","per_gene",0.491651331399935
+"Prostate Normal","Graph ST","pdia4","per_gene",0.424501425974399
+"Prostate Normal","Graph ST","aamp","per_gene",0.419895465259405
+"Prostate Normal","Graph ST","ephx2","per_gene",0.1984568497167
+"Prostate Normal","Graph ST","errfi1","per_gene",0.252461875582537
+"Prostate Normal","Graph ST","crk","per_gene",0.355158042966825
+"Prostate Normal","Graph ST","ckap5","per_gene",0.505920713744918
+"Prostate Normal","Graph ST","cat","per_gene",0.31979608651601
+"Prostate Normal","Graph ST","trim25","per_gene",0.268781904973936
+"Prostate Normal","Graph ST","bche","per_gene",0.0528583870578676
+"Prostate Normal","Graph ST","itpr1","per_gene",0.138854342181203
+"Prostate Normal","Graph ST","wdr77","per_gene",0.431788750553585
+"Prostate Normal","Graph ST","eif2s1","per_gene",0.439024925226512
+"Prostate Normal","Graph ST","mcph1","per_gene",0.277558575889688
+"Prostate Normal","Graph ST","tpcn1","per_gene",0.264029201464087
+"Prostate Normal","Seurat","aamp","per_gene",0.430782003656363
+"Prostate Normal","Seurat","anxa5","per_gene",0.425968980881421
+"Prostate Normal","Seurat","atf4","per_gene",0.671786110108769
+"Prostate Normal","Seurat","atp2a2","per_gene",0.470635354855102
+"Prostate Normal","Seurat","atp5f1c","per_gene",0.399992145121576
+"Prostate Normal","Seurat","atxn3","per_gene",0.111684254025647
+"Prostate Normal","Seurat","aurka","per_gene",0.199269235124102
+"Prostate Normal","Seurat","bag6","per_gene",0.343916396091911
+"Prostate Normal","Seurat","bcl2l2","per_gene",0.288473771186522
+"Prostate Normal","Seurat","bmpr2","per_gene",0.394928336929731
+"Prostate Normal","Seurat","bnip3","per_gene",0.513556014750299
+"Prostate Normal","Seurat","calm3","per_gene",0.313958563803413
+"Prostate Normal","Seurat","capn1","per_gene",0.493540157003549
+"Prostate Normal","Seurat","cct8","per_gene",0.766106411174911
+"Prostate Normal","Seurat","cd55","per_gene",0.355109094246919
+"Prostate Normal","Seurat","cdk1","per_gene",0.954115265436141
+"Prostate Normal","Seurat","cdk16","per_gene",0.539347842750845
+"Prostate Normal","Seurat","cenpf","per_gene",0.545602806097601
+"Prostate Normal","Seurat","csnk1e","per_gene",0.409275253175439
+"Prostate Normal","Seurat","ctbp1","per_gene",0.252889923344959
+"Prostate Normal","Seurat","diablo","per_gene",0.15858443307098
+"Prostate Normal","Seurat","dkc1","per_gene",0.541405999402777
+"Prostate Normal","Seurat","eif4e","per_gene",0.358184055110586
+"Prostate Normal","Seurat","errfi1","per_gene",0.37348861537854
+"Prostate Normal","Seurat","far1","per_gene",0.243577004283762
+"Prostate Normal","Seurat","fdft1","per_gene",0.648041705700194
+"Prostate Normal","Seurat","folh1","per_gene",0.481787112225494
+"Prostate Normal","Seurat","foxm1","per_gene",0.66081481839841
+"Prostate Normal","Seurat","gfpt1","per_gene",0.416383196983726
+"Prostate Normal","Seurat","gns","per_gene",0.549022472369082
+"Prostate Normal","Seurat","got1","per_gene",0.554177844175824
+"Prostate Normal","Seurat","hadha","per_gene",0.831913852148407
+"Prostate Normal","Seurat","hdac1","per_gene",0.208330923848618
+"Prostate Normal","Seurat","hmgb2","per_gene",0.181219719309871
+"Prostate Normal","Seurat","idh2","per_gene",0.422606129202504
+"Prostate Normal","Seurat","ifrd1","per_gene",0.322414021586803
+"Prostate Normal","Seurat","il6st","per_gene",0.229352684073665
+"Prostate Normal","Seurat","kcnma1","per_gene",0.418360827517214
+"Prostate Normal","Seurat","lpin1","per_gene",0.116579312465175
+"Prostate Normal","Seurat","lrba","per_gene",0.416750753607639
+"Prostate Normal","Seurat","ltbr","per_gene",0.57172161927379
+"Prostate Normal","Seurat","maf","per_gene",0.0865396822700632
+"Prostate Normal","Seurat","map1b","per_gene",0.131507363630994
+"Prostate Normal","Seurat","mcm7","per_gene",0.455755103555626
+"Prostate Normal","Seurat","mlh1","per_gene",0.0903541004533288
+"Prostate Normal","Seurat","mta1","per_gene",0.396505416913302
+"Prostate Normal","Seurat","ncbp1","per_gene",0.225023199178026
+"Prostate Normal","Seurat","nkx3.1","per_gene",0.332785176418016
+"Prostate Normal","Seurat","nono","per_gene",0.706622899780699
+"Prostate Normal","Seurat","npc1","per_gene",0.34252395013916
+"Prostate Normal","Seurat","park7","per_gene",0.713242139600664
+"Prostate Normal","Seurat","pccb","per_gene",0.599990527858732
+"Prostate Normal","Seurat","phb2","per_gene",0.738921653387998
+"Prostate Normal","Seurat","polr2a","per_gene",0.280229904636152
+"Prostate Normal","Seurat","polr2e","per_gene",0.295317023833711
+"Prostate Normal","Seurat","ppp1ca","per_gene",0.620237294274732
+"Prostate Normal","Seurat","ppp2r1a","per_gene",0.40749653476411
+"Prostate Normal","Seurat","ppp3ca","per_gene",0.444893933903475
+"Prostate Normal","Seurat","prame","per_gene",0.0447405394147673
+"Prostate Normal","Seurat","psmc2","per_gene",0.704159722978599
+"Prostate Normal","Seurat","psmd10","per_gene",0.267189367268316
+"Prostate Normal","Seurat","psmd3","per_gene",0.678239888940524
+"Prostate Normal","Seurat","ptpn11","per_gene",0.536987033592511
+"Prostate Normal","Seurat","rbck1","per_gene",0.49619659633661
+"Prostate Normal","Seurat","rpa3","per_gene",0.716675336339053
+"Prostate Normal","Seurat","rpn1","per_gene",0.541931886533717
+"Prostate Normal","Seurat","ruvbl1","per_gene",0.172762349401968
+"Prostate Normal","Seurat","scpep1","per_gene",0.0775580970376285
+"Prostate Normal","Seurat","sdha","per_gene",0.483697811365586
+"Prostate Normal","Seurat","sfpq","per_gene",0.420279616219848
+"Prostate Normal","Seurat","sh3glb2","per_gene",0.0166621677473836
+"Prostate Normal","Seurat","smarca4","per_gene",0.386256481222751
+"Prostate Normal","Seurat","smarce1","per_gene",0.700308840118989
+"Prostate Normal","Seurat","sod1","per_gene",0.806186804919957
+"Prostate Normal","Seurat","srebf2","per_gene",0.588864762071934
+"Prostate Normal","Seurat","sri","per_gene",0.694002743771704
+"Prostate Normal","Seurat","srpk1","per_gene",0.378902162063593
+"Prostate Normal","Seurat","stub1","per_gene",0.31082848685495
+"Prostate Normal","Seurat","tcf3","per_gene",0.418884743040618
+"Prostate Normal","Seurat","tspan14","per_gene",0.488440233250396
+"Prostate Normal","Seurat","washc3","per_gene",0.250427784055892
+"Prostate Normal","Seurat","wdr5","per_gene",0.263901473153571
+"Prostate Normal","Seurat","xrcc6","per_gene",0.697809064294617
+"Prostate Normal","Seurat","yes1","per_gene",0.339575401885588
+"Prostate Normal","Seurat","ywhaq","per_gene",0.782932925239875
+"Prostate Normal","Seurat","ywhaz","per_gene",0.633125992215902
+"Prostate Normal","Tangram","abcg1","per_gene",0.179124825642026
+"Prostate Normal","Tangram","adar","per_gene",0.615651931993657
+"Prostate Normal","Tangram","aip","per_gene",0.406558398816183
+"Prostate Normal","Tangram","akt2","per_gene",0.353688512743282
+"Prostate Normal","Tangram","ap2a2","per_gene",0.561913174516222
+"Prostate Normal","Tangram","ap3d1","per_gene",0.644000859312732
+"Prostate Normal","Tangram","arrb2","per_gene",0.442030385578371
+"Prostate Normal","Tangram","atf3","per_gene",0.112565621337319
+"Prostate Normal","Tangram","atp6v1h","per_gene",0.63069246575007
+"Prostate Normal","Tangram","bccip","per_gene",0.5270365297975
+"Prostate Normal","Tangram","bmi1","per_gene",0.439594153976494
+"Prostate Normal","Tangram","cat","per_gene",0.460506152833335
+"Prostate Normal","Tangram","ccdc50","per_gene",0.416628073000954
+"Prostate Normal","Tangram","ccr1","per_gene",0.0562648060747481
+"Prostate Normal","Tangram","cct2","per_gene",0.722027326184531
+"Prostate Normal","Tangram","cct6a","per_gene",0.719841963318016
+"Prostate Normal","Tangram","cdc37","per_gene",0.669888165812941
+"Prostate Normal","Tangram","cops5","per_gene",0.40801438126697
+"Prostate Normal","Tangram","cpt1a","per_gene",0.497707699511465
+"Prostate Normal","Tangram","creb1","per_gene",0.343409195694869
+"Prostate Normal","Tangram","csnk2a2","per_gene",0.445355344090874
+"Prostate Normal","Tangram","ctnna1","per_gene",0.636155813740943
+"Prostate Normal","Tangram","cul5","per_gene",0.386458031625091
+"Prostate Normal","Tangram","dnajb12","per_gene",0.273722893685456
+"Prostate Normal","Tangram","eda","per_gene",0.128100096566459
+"Prostate Normal","Tangram","eif1ay","per_gene",0.0577224121451388
+"Prostate Normal","Tangram","eif4ebp2","per_gene",0.457080435701674
+"Prostate Normal","Tangram","faf2","per_gene",0.348930243402725
+"Prostate Normal","Tangram","fam3a","per_gene",0.327057504876012
+"Prostate Normal","Tangram","fdx1","per_gene",0.375885371493264
+"Prostate Normal","Tangram","foxa1","per_gene",0.579168739828027
+"Prostate Normal","Tangram","gphn","per_gene",0.285708209046151
+"Prostate Normal","Tangram","hadha","per_gene",0.755573235381227
+"Prostate Normal","Tangram","hmga1","per_gene",0.735171885266913
+"Prostate Normal","Tangram","idh1","per_gene",0.635785716791384
+"Prostate Normal","Tangram","il6r","per_gene",0.132632637542662
+"Prostate Normal","Tangram","itch","per_gene",0.359484110818855
+"Prostate Normal","Tangram","kdm6a","per_gene",0.198019283693046
+"Prostate Normal","Tangram","laptm4b","per_gene",0.498251157587181
+"Prostate Normal","Tangram","lipa","per_gene",0.281460944625969
+"Prostate Normal","Tangram","lpar3","per_gene",0.16455905895705
+"Prostate Normal","Tangram","lpcat1","per_gene",0.474285697470159
+"Prostate Normal","Tangram","lyar","per_gene",0.0763604910942272
+"Prostate Normal","Tangram","man1b1","per_gene",0.523686023045355
+"Prostate Normal","Tangram","maoa","per_gene",0.114924267723958
+"Prostate Normal","Tangram","map2k4","per_gene",0.0935980169709602
+"Prostate Normal","Tangram","mapk11","per_gene",0.104039618321338
+"Prostate Normal","Tangram","mdc1","per_gene",0.0652737400270102
+"Prostate Normal","Tangram","myo1d","per_gene",0.201329357133222
+"Prostate Normal","Tangram","myo6","per_gene",0.629351233952172
+"Prostate Normal","Tangram","pak2","per_gene",0.496800704027412
+"Prostate Normal","Tangram","parp1","per_gene",0.507843086125486
+"Prostate Normal","Tangram","pdcd4","per_gene",0.586068187527462
+"Prostate Normal","Tangram","pdia3","per_gene",0.685182247428416
+"Prostate Normal","Tangram","pfkp","per_gene",0.379482195597101
+"Prostate Normal","Tangram","phb2","per_gene",0.743326722275545
+"Prostate Normal","Tangram","pi4ka","per_gene",0.293994940167327
+"Prostate Normal","Tangram","pin1","per_gene",0.228029623368577
+"Prostate Normal","Tangram","ppm1a","per_gene",0.379745296313366
+"Prostate Normal","Tangram","ppp1r7","per_gene",0.0876371265640128
+"Prostate Normal","Tangram","ppp2ca","per_gene",0.523708691851151
+"Prostate Normal","Tangram","ppp2r3a","per_gene",0.126970712802932
+"Prostate Normal","Tangram","prkdc","per_gene",0.600057624886589
+"Prostate Normal","Tangram","psip1","per_gene",0.0666992906325884
+"Prostate Normal","Tangram","psmc2","per_gene",0.702157660213523
+"Prostate Normal","Tangram","ptdss1","per_gene",0.406396246947634
+"Prostate Normal","Tangram","rad50","per_gene",0.278567598126811
+"Prostate Normal","Tangram","rbbp4","per_gene",0.448112948117552
+"Prostate Normal","Tangram","rbck1","per_gene",0.576845151219749
+"Prostate Normal","Tangram","rfc3","per_gene",0.60950652557487
+"Prostate Normal","Tangram","rfc5","per_gene",0.111123988141788
+"Prostate Normal","Tangram","rfx1","per_gene",0.0460518464452174
+"Prostate Normal","Tangram","rpa3","per_gene",0.677123458618395
+"Prostate Normal","Tangram","rptor","per_gene",0.251348225350646
+"Prostate Normal","Tangram","ruvbl1","per_gene",0.346849218120932
+"Prostate Normal","Tangram","rxra","per_gene",0.396877145719566
+"Prostate Normal","Tangram","sesn2","per_gene",0.133366222354863
+"Prostate Normal","Tangram","sirpa","per_gene",0.084574374885436
+"Prostate Normal","Tangram","slc25a1","per_gene",0.679024033222448
+"Prostate Normal","Tangram","slc25a11","per_gene",0.179481946936639
+"Prostate Normal","Tangram","slc9a3r1","per_gene",0.510577358314048
+"Prostate Normal","Tangram","smarce1","per_gene",0.646320520851259
+"Prostate Normal","Tangram","snrnp200","per_gene",0.554058091387585
+"Prostate Normal","Tangram","snx4","per_gene",0.167549147936051
+"Prostate Normal","Tangram","sod1","per_gene",0.726713629784027
+"Prostate Normal","Tangram","spon2","per_gene",0.0918000743211779
+"Prostate Normal","Tangram","sqle","per_gene",0.454966228230788
+"Prostate Normal","Tangram","sqstm1","per_gene",0.617467052660834
+"Prostate Normal","Tangram","srpk1","per_gene",0.497913984629463
+"Prostate Normal","Tangram","stau1","per_gene",0.690755536076885
+"Prostate Normal","Tangram","stmn1","per_gene",0.754694851335938
+"Prostate Normal","Tangram","tcf3","per_gene",0.48613243198111
+"Prostate Normal","Tangram","thra","per_gene",0.167013066202533
+"Prostate Normal","Tangram","tkt","per_gene",0.769524017636233
+"Prostate Normal","Tangram","tmem192","per_gene",0.447531159575536
+"Prostate Normal","Tangram","tnfrsf10b","per_gene",0.466003433022658
+"Prostate Normal","Tangram","trib3","per_gene",0.7409918919746
+"Prostate Normal","Tangram","tspan14","per_gene",0.453801311857594
+"Prostate Normal","Tangram","vipr1","per_gene",0.32841270901632
+"Prostate Normal","Tangram","vps35","per_gene",0.461801441336264
+"Prostate Normal","Tangram","washc3","per_gene",0.34843660095334
+"Prostate Normal","Tangram","wasl","per_gene",0.541475143730735
+"Prostate Normal","Tangram","wfs1","per_gene",0.103328213927407
+"Prostate Normal","Tangram","xrcc5","per_gene",0.467587523101176
+"Prostate Normal","Tangram","zyx","per_gene",0.4365049071122
+"Prostate Normal","stPlus","cbr1","per_gene",0.27365663975275
+"Prostate Normal","stPlus","sharpin","per_gene",0.340572839322745
+"Prostate Normal","stPlus","rwdd1","per_gene",0.382447395344499
+"Prostate Normal","stPlus","mre11","per_gene",0.163359603974912
+"Prostate Normal","stPlus","tkt","per_gene",0.535840513399617
+"Prostate Normal","stPlus","stk11","per_gene",0.0619812953327522
+"Prostate Normal","stPlus","nucb2","per_gene",0.426718275175219
+"Prostate Normal","stPlus","sart1","per_gene",0.121011786307703
+"Prostate Normal","stPlus","ctnnb1","per_gene",0.435429044194653
+"Prostate Normal","stPlus","nf2","per_gene",0.176956590230954
+"Prostate Normal","stPlus","map1b","per_gene",0.0865353413062108
+"Prostate Normal","stPlus","rhbdd2","per_gene",0.434711297650695
+"Prostate Normal","stPlus","prpf3","per_gene",0.242946218287078
+"Prostate Normal","stPlus","fbxw11","per_gene",0.0288445269141838
+"Prostate Normal","stPlus","fdx1","per_gene",0.306154881380599
+"Prostate Normal","stPlus","map2k4","per_gene",0.0578441093314463
+"Prostate Normal","stPlus","soat1","per_gene",0.0224371511628545
+"Prostate Normal","stPlus","ubr5","per_gene",0.249162557143119
+"Prostate Normal","stPlus","cdk9","per_gene",0.158222334160891
+"Prostate Normal","stPlus","ppp2r1a","per_gene",0.355062903632819
+"Prostate Normal","stPlus","axin1","per_gene",0.159348099788296
+"Prostate Normal","stPlus","ss18","per_gene",0.205378861184754
+"Prostate Normal","stPlus","p4hb","per_gene",0.713460187480371
+"Prostate Normal","stPlus","gfpt1","per_gene",0.449371316693841
+"Prostate Normal","stPlus","ltbr","per_gene",0.355804129836528
+"Prostate Normal","stPlus","sp1","per_gene",0.343491082420811
+"Prostate Normal","stPlus","ppp1ca","per_gene",0.669128724759974
+"Prostate Normal","stPlus","dkc1","per_gene",0.680999830046414
+"Prostate Normal","stPlus","foxo3","per_gene",0.102597166673835
+"Prostate Normal","stPlus","alg13","per_gene",0.0803143637491824
+"Prostate Normal","stPlus","sf3b1","per_gene",0.297196663503027
+"Prostate Normal","stPlus","ephx2","per_gene",0.163661699684713
+"Prostate Normal","stPlus","prmt5","per_gene",0.471876910437865
+"Prostate Normal","stPlus","lyar","per_gene",0.0239123335715223
+"Prostate Normal","stPlus","vasp","per_gene",0.30216054429437
+"Prostate Normal","stPlus","prkar1a","per_gene",0.586551151914062
+"Prostate Normal","stPlus","pygb","per_gene",0.436043278636506
+"Prostate Normal","stPlus","gphn","per_gene",0.188922193110667
+"Prostate Normal","stPlus","faf2","per_gene",0.284803373272478
+"Prostate Normal","stPlus","trim25","per_gene",0.0254595806141888
+"Prostate Normal","stPlus","hspd1","per_gene",0.308300700879579
+"Prostate Normal","stPlus","mapk1","per_gene",0.0994246828886158
+"Prostate Normal","stPlus","kpnb1","per_gene",0.596795403489823
+"Prostate Normal","stPlus","aurka","per_gene",0.290398198933489
+"Prostate Normal","stPlus","bcor","per_gene",0.213776541592583
+"Prostate Normal","stPlus","cdk1","per_gene",0.629865194530149
+"Prostate Normal","stPlus","cttn","per_gene",0.510883984552007
+"Prostate Normal","stPlus","vps35","per_gene",0.587417945990503
+"Prostate Normal","stPlus","itch","per_gene",0.271524951785206
+"Prostate Normal","stPlus","mlf1","per_gene",0.0926976150780459
+"Prostate Normal","stPlus","il6st","per_gene",0.160205265690166
+"Prostate Normal","stPlus","myc","per_gene",0.570945960712017
+"Prostate Normal","stPlus","sort1","per_gene",-0.000554766455007425
+"Prostate Normal","stPlus","prkd1","per_gene",0.0784156573502445
+"Prostate Normal","stPlus","app","per_gene",0.672999523603863
+"Prostate Normal","stPlus","grn","per_gene",0.312247764815799
+"Prostate Normal","stPlus","flii","per_gene",0.614581605847098
+"Prostate Normal","stPlus","smarca4","per_gene",0.383448874289646
+"Prostate Normal","stPlus","ccnd3","per_gene",0.29180128317815
+"Prostate Normal","stPlus","slc25a1","per_gene",0.69549034373732
+"Prostate Normal","stPlus","arrb2","per_gene",0.316408568205654
+"Prostate Normal","stPlus","psenen","per_gene",0.167181459481642
+"Prostate Normal","stPlus","atf4","per_gene",0.557960279312484
+"Prostate Normal","stPlus","csk","per_gene",0.373498211810199
+"Prostate Normal","stPlus","ckap5","per_gene",0.18956532423568
+"Prostate Normal","stPlus","mybl2","per_gene",0.339473812278126
+"Prostate Normal","stPlus","laptm4b","per_gene",0.341132697950615
+"Prostate Normal","stPlus","cacybp","per_gene",0.321776916550729
+"Prostate Normal","stPlus","hadha","per_gene",0.658950503608926
+"Prostate Normal","stPlus","fam3a","per_gene",0.0503633786385875
+"Prostate Normal","stPlus","polr2h","per_gene",0.605756596208479
+"Prostate Normal","stPlus","ilk","per_gene",0.343744659166569
+"Prostate Normal","stPlus","snx1","per_gene",0.189796426245637
+"Prostate Normal","stPlus","flnb","per_gene",0.542822805771622
+"Prostate Normal","stPlus","slc25a10","per_gene",0.558472349792754
+"Prostate Normal","stPlus","eif4g1","per_gene",0.764755959366266
+"Prostate Normal","stPlus","nup93","per_gene",0.167893078415817
+"Prostate Normal","stPlus","lpcat1","per_gene",0.417030929142359
+"Prostate Normal","stPlus","cd55","per_gene",0.368291018916076
+"Prostate Normal","stPlus","srf","per_gene",0.231021550854514
+"Prostate Normal","stPlus","myo6","per_gene",0.475828112284676
+"Prostate Normal","stPlus","xbp1","per_gene",0.583451745939004
+"Prostate Normal","stPlus","tsg101","per_gene",0.171630010394564
+"Prostate Normal","stPlus","crkl","per_gene",0.168274540102463
+"Prostate Normal","stPlus","capn1","per_gene",0.50210412653292
+"Prostate Normal","stPlus","pttg1","per_gene",0.268208776952259
+"Prostate Normal","stPlus","ackr3","per_gene",0.193414975608128
+"Prostate Normal","stPlus","ccdc50","per_gene",0.353487873463429
+"Prostate Normal","stPlus","rxra","per_gene",0.267847668483314
+"Prostate Normal","stPlus","atp2b1","per_gene",0.00433957576350597
+"Prostate Normal","stPlus","rbck1","per_gene",0.437096324894098
+"Prostate Normal","stPlus","selenbp1","per_gene",0.510199214350389
+"Prostate Normal","stPlus","slc9a3r1","per_gene",0.661281860913805
+"Prostate Normal","stPlus","cct6a","per_gene",0.68565370872495
+"Prostate Normal","stPlus","eif4a3","per_gene",0.463117409176449
+"Prostate Normal","stPlus","sri","per_gene",0.658971102399739
+"Prostate Normal","stPlus","fus","per_gene",0.566447835727273
+"Prostate Normal","stPlus","vipr1","per_gene",0.202925302292823
+"Prostate Normal","stPlus","nck1","per_gene",0.173466100385195
+"Prostate Normal","stPlus","atg5","per_gene",0.16069575694465
+"Prostate Normal","stPlus","phb2","per_gene",0.604446996534649
+"Prostate Normal","stPlus","lamp2","per_gene",0.547969193218696
+"Prostate Normal","stPlus","kpna3","per_gene",0.123317994081155
+"Prostate Normal","stPlus","creb1","per_gene",0.325122859099994
+"Prostate Normal","stPlus","srpk1","per_gene",0.46943283510498
+"Prostate Normal","stPlus","smarca5","per_gene",0.378987808839412
+"Prostate Normal","stPlus","gal","per_gene",0.158454296688965
+"Prostate Normal","stPlus","immt","per_gene",0.528237432878961
+"Prostate Normal","stPlus","atp6v1h","per_gene",0.544944288952409
+"Prostate Normal","stPlus","apex1","per_gene",0.462105513014557
+"Prostate Normal","stPlus","pdhb","per_gene",0.367903448047082
+"Prostate Normal","stPlus","cd276","per_gene",0.0517608297284237
+"Prostate Normal","stPlus","glb1","per_gene",0.0760790867293996
+"Prostate Normal","stPlus","slmap","per_gene",0.0491956743509597
+"Prostate Normal","stPlus","cops5","per_gene",0.405824724506734
+"Prostate Normal","stPlus","tjp1","per_gene",0.428516530559745
+"Prostate Normal","stPlus","gusb","per_gene",0.506192513132281
+"Prostate Normal","stPlus","gls","per_gene",0.0760181991380133
+"Prostate Normal","stPlus","becn1","per_gene",0.285964297327835
+"Prostate Normal","stPlus","kdm5b","per_gene",0.314593653564966
+"Prostate Normal","stPlus","fasn","per_gene",0.464636217890036
+"Prostate Normal","stPlus","pou2f1","per_gene",0.221203081351164
+"Prostate Normal","stPlus","trim27","per_gene",0.315639209349258
+"Prostate Normal","stPlus","acat1","per_gene",0.52683309135277
+"Prostate Normal","stPlus","trrap","per_gene",0.0349680184990295
+"Prostate Normal","stPlus","kcnma1","per_gene",0.280894846050004
+"Prostate Normal","stPlus","prmt1","per_gene",0.344519505243935
+"Prostate Normal","stPlus","hspa8","per_gene",0.514357661773439
+"Prostate Normal","stPlus","vps4a","per_gene",0.308995673370297
+"Prostate Normal","stPlus","mdm2","per_gene",0.439272929423308
+"Prostate Normal","stPlus","ywhaq","per_gene",0.655096619691643
+"Prostate Normal","stPlus","aph1b","per_gene",0.0270331480187555
+"Prostate Normal","stPlus","tspan14","per_gene",0.44934016797672
+"Prostate Normal","stPlus","sel1l","per_gene",0.441664147719905
+"Prostate Normal","stPlus","glud1","per_gene",0.342502412296242
+"Prostate Normal","stPlus","pdcd4","per_gene",0.426911423277986
+"Prostate Normal","stPlus","bckdk","per_gene",0.0562604215791804
+"Prostate Normal","stPlus","prnp","per_gene",0.634800980858981
+"Prostate Normal","stPlus","ap2a1","per_gene",0.333842642770819
+"Prostate Normal","stPlus","pcna","per_gene",0.500178385244568
+"Prostate Normal","stPlus","nono","per_gene",0.784495290679829
+"Prostate Normal","stPlus","cenpf","per_gene",0.189994217261414
+"Prostate Normal","stPlus","psmc2","per_gene",0.593175251697387
+"Prostate Normal","stPlus","hdac2","per_gene",0.434560771136704
+"Prostate Normal","stPlus","cadm4","per_gene",0.0963425768468615
+"Prostate Normal","stPlus","gss","per_gene",0.56143178448774
+"Prostate Normal","stPlus","ddr1","per_gene",0.529010849875538
+"Prostate Normal","stPlus","txnrd1","per_gene",0.582539316663711
+"Prostate Normal","stPlus","eif4a1","per_gene",0.352302110789467
+"Prostate Normal","stPlus","smc1a","per_gene",0.414281685450262
+"Prostate Normal","stPlus","smarce1","per_gene",0.53272137481858
+"Prostate Normal","stPlus","arf1","per_gene",0.565162269522046
+"Prostate Normal","stPlus","dnah14","per_gene",0.0280926716647927
+"Prostate Normal","stPlus","pak2","per_gene",0.352668339556552
+"Prostate Normal","stPlus","ppp1r9b","per_gene",0.387595155140307
+"Prostate Normal","stPlus","kdm6a","per_gene",0.063298273305642
+"Prostate Normal","stPlus","psmc5","per_gene",0.526836487701439
+"Prostate Normal","stPlus","aptx","per_gene",0.288686341818534
+"Prostate Normal","stPlus","ptges3","per_gene",0.775436390000568
+"Prostate Normal","stPlus","epcam","per_gene",0.668650169647685
+"Prostate Normal","stPlus","tp53","per_gene",0.667631378288082
+"Prostate Normal","stPlus","hif1a","per_gene",0.447796519244132
+"Prostate Normal","stPlus","fh","per_gene",0.428277939089208
+"Prostate Normal","stPlus","spon2","per_gene",0.0856320815024254
+"Prostate Normal","stPlus","uba1","per_gene",0.456651837060569
+"Prostate Normal","stPlus","pkm","per_gene",0.496944773091712
+"Prostate Normal","stPlus","mad2l1","per_gene",0.238264536493113
+"Prostate Normal","stPlus","sod1","per_gene",0.738322203329146
+"Prostate Normal","stPlus","mme","per_gene",0.192985749388598
+"Prostate Normal","stPlus","csnk1a1","per_gene",0.614322578428478
+"Prostate Normal","stPlus","ube2l3","per_gene",0.230630327757981
+"Prostate Normal","stPlus","add1","per_gene",0.273669803542008
+"Prostate Normal","stPlus","scarb1","per_gene",0.317497431650859
+"Prostate Normal","stPlus","sesn2","per_gene",0.10616069185079
+"Prostate Normal","stPlus","nfkb1","per_gene",0.17339565220419
+"Prostate Normal","stPlus","prkacb","per_gene",0.252025107370309
+"Prostate Normal","stPlus","acap2","per_gene",0.128132916485709
+"Prostate Normal","stPlus","mgmt","per_gene",0.274578431638198
+"Prostate Normal","stPlus","emp2","per_gene",0.614802245046441
+"Prostate Normal","stPlus","ap1b1","per_gene",0.404626956777253
+"Prostate Normal","stPlus","il6r","per_gene",0.0797610685530672
+"Prostate Normal","stPlus","lrpprc","per_gene",0.630010064755221
+"Prostate Normal","stPlus","stk39","per_gene",0.119726058536401
+"Prostate Normal","stPlus","gdf15","per_gene",0.260776168855265
+"Prostate Normal","stPlus","psmb5","per_gene",0.567892593395204
+"Prostate Normal","stPlus","pdcd10","per_gene",0.381882419735908
+"Prostate Normal","stPlus","terf1","per_gene",0.440479696289652
+"Prostate Normal","stPlus","fads1","per_gene",0.087331644427788
+"Prostate Normal","stPlus","dvl3","per_gene",0.274253175433894
+"Prostate Normal","stPlus","park7","per_gene",0.360296975429805
+"Prostate Normal","stPlus","diablo","per_gene",0.0993017639985986
+"Prostate Normal","stPlus","gpr158","per_gene",0.0173464513685634
+"Prostate Normal","stPlus","psen2","per_gene",0.0196278413582791
+"Prostate Normal","stPlus","ifnb1","per_gene",0.0393497934524413
+"Prostate Normal","stPlus","cct2","per_gene",0.598381196711598
+"Prostate Normal","stPlus","nek6","per_gene",0.508941596363663
+"Prostate Normal","stPlus","atp2a2","per_gene",0.430259148808429
+"Prostate Normal","stPlus","kdm6b","per_gene",0.0262707963325775
+"Prostate Normal","stPlus","mapk9","per_gene",0.0997447422219314
+"Prostate Normal","stPlus","nme1","per_gene",0.424454432493187
+"Prostate Normal","stPlus","dnaja1","per_gene",0.576645548164959
+"Prostate Normal","stPlus","map7","per_gene",0.502322449599486
+"Prostate Normal","stPlus","smarca2","per_gene",0.0824732361589478
+"Prostate Normal","stPlus","sec23b","per_gene",0.41281314852155
+"Prostate Normal","stPlus","csnk2a2","per_gene",0.432767607043355
+"Prostate Normal","stPlus","sfpq","per_gene",0.563600744917299
+"Prostate Normal","stPlus","xrcc5","per_gene",0.48174520389365
+"Prostate Normal","stPlus","pnpla2","per_gene",0.455888596323319
+"Prostate Normal","stPlus","ctcf","per_gene",0.312049657305342
+"Prostate Normal","stPlus","erbb3","per_gene",0.558052799845295
+"Prostate Normal","stPlus","ctnna1","per_gene",0.606977688291801
+"Prostate Normal","stPlus","bag3","per_gene",0.100076918093763
+"Prostate Normal","stPlus","folh1","per_gene",0.306956803341137
+"Prostate Normal","stPlus","bag6","per_gene",0.320143012073678
+"Prostate Normal","stPlus","tcf3","per_gene",0.340663165032854
+"Prostate Normal","stPlus","thrb","per_gene",0.186314747528323
+"Prostate Normal","stPlus","dync1h1","per_gene",0.439949914115298
+"Prostate Normal","stPlus","actl6a","per_gene",0.291817663457987
+"Prostate Normal","stPlus","slc25a4","per_gene",0.371825267832395
+"Prostate Normal","stPlus","nedd4l","per_gene",0.218074275521628
+"Prostate Normal","stPlus","lpar3","per_gene",0.0851198995551624
+"Prostate Normal","stPlus","cct8","per_gene",0.678829392002081
+"Prostate Normal","stPlus","pgk1","per_gene",0.464464571702562
+"Prostate Normal","stPlus","hspa4","per_gene",0.466355847323504
+"Prostate Normal","stPlus","psmd10","per_gene",0.418648249979682
+"Prostate Normal","stPlus","trap1","per_gene",0.493203920521078
+"Prostate Normal","stPlus","rad50","per_gene",0.0404196468738127
+"Prostate Normal","stPlus","ccne1","per_gene",0.0331779443604973
+"Prostate Normal","stPlus","adar","per_gene",0.560454420604135
+"Prostate Normal","stPlus","kpna2","per_gene",0.52831541286397
+"Prostate Normal","stPlus","timp2","per_gene",0.455930555001458
+"Prostate Normal","stPlus","shmt2","per_gene",0.628004165694495
+"Prostate Normal","stPlus","slc25a17","per_gene",0.0264643853539013
+"Prostate Normal","stPlus","akt1","per_gene",0.30740153550893
+"Prostate Normal","stPlus","trim28","per_gene",0.518578243156947
+"Prostate Normal","stPlus","cd99","per_gene",0.419986448841728
+"Prostate Normal","stPlus","dctn1","per_gene",0.527192849479275
+"Prostate Normal","stPlus","polr2a","per_gene",0.370775070202918
+"Prostate Normal","stPlus","mafb","per_gene",0.0773932389900061
+"Prostate Normal","stPlus","prep","per_gene",0.271136827945735
+"Prostate Normal","stPlus","srebf2","per_gene",0.61204282822636
+"Prostate Normal","stPlus","pdcd6ip","per_gene",0.598100132729621
+"Prostate Normal","stPlus","dhcr24","per_gene",0.385693552524852
+"Prostate Normal","stPlus","ccnd1","per_gene",0.453339387271038
+"Prostate Normal","stPlus","grk2","per_gene",0.562178332167913
+"Prostate Normal","stPlus","vegfb","per_gene",0.215806964779551
+"Prostate Normal","stPlus","aldoa","per_gene",0.503211754128278
+"Prostate Normal","stPlus","atp1a1","per_gene",0.649211344274989
+"Prostate Normal","stPlus","alkbh5","per_gene",0.460984598411614
+"Prostate Normal","stPlus","u2af2","per_gene",0.428906338817107
+"Prostate Normal","stPlus","syvn1","per_gene",0.189346488762687
+"Prostate Normal","stPlus","pon2","per_gene",0.497215013820179
+"Prostate Normal","stPlus","kat2a","per_gene",0.223456085192134
+"Prostate Normal","stPlus","picalm","per_gene",0.221104806709369
+"Prostate Normal","stPlus","alcam","per_gene",0.447304543596223
+"Prostate Normal","stPlus","kif2a","per_gene",0.337780971207198
+"Prostate Normal","stPlus","mcm7","per_gene",0.504145371998159
+"Prostate Normal","stPlus","foxa1","per_gene",0.503451693346588
+"Prostate Normal","stPlus","tmeff2","per_gene",0.186473802243763
+"Prostate Normal","stPlus","rfc4","per_gene",0.112802870960387
+"Prostate Normal","stPlus","ehmt1","per_gene",0.0129759221826337
+"Prostate Normal","stPlus","agap3","per_gene",0.141122953937292
+"Prostate Normal","stPlus","max","per_gene",0.412882372230003
+"Prostate Normal","stPlus","sqstm1","per_gene",0.510816415725767
+"Prostate Normal","stPlus","smc3","per_gene",0.211103366205687
+"Prostate Normal","stPlus","ptpn11","per_gene",0.401262188348461
+"Prostate Normal","stPlus","echs1","per_gene",0.385031160901127
+"Prostate Normal","stPlus","bmi1","per_gene",0.27592243777596
+"Prostate Normal","stPlus","mapk3","per_gene",0.276535075736817
+"Prostate Normal","stPlus","ldha","per_gene",0.507944711613653
+"Prostate Normal","stPlus","sqle","per_gene",0.351259068377148
+"Prostate Normal","stPlus","pbx1","per_gene",0.227393166077032
+"Prostate Normal","stPlus","hras","per_gene",0.289901664257486
+"Prostate Normal","stPlus","sdha","per_gene",0.511369446973522
+"Prostate Normal","stPlus","cat","per_gene",0.370205603998578
+"Prostate Normal","stPlus","ddx6","per_gene",0.66165350633645
+"Prostate Normal","stPlus","lad1","per_gene",0.510783490964174
+"Prostate Normal","stPlus","cand1","per_gene",0.369894811988154
+"Prostate Normal","stPlus","wwp1","per_gene",0.560760067534208
+"Prostate Normal","stPlus","cd59","per_gene",0.390630855307078
+"Prostate Normal","stPlus","hmga1","per_gene",0.66883935049269
+"Prostate Normal","stPlus","strn3","per_gene",0.178143664017636
+"Prostate Normal","stPlus","gsto1","per_gene",0.0710707712008819
+"Prostate Normal","stPlus","itgb5","per_gene",0.125126260151153
+"Prostate Normal","stPlus","ctsh","per_gene",0.160471540298669
+"Prostate Normal","stPlus","c1qbp","per_gene",0.500689948961652
+"Prostate Normal","stPlus","dnajc10","per_gene",0.411266897999961
+"Prostate Normal","stPlus","sfxn1","per_gene",0.55368694413115
+"Prostate Normal","stPlus","epm2aip1","per_gene",0.152162253710654
+"Prostate Normal","stPlus","eloc","per_gene",0.386504762384312
+"Prostate Normal","stPlus","prkdc","per_gene",0.438245988392224
+"Prostate Normal","stPlus","calm3","per_gene",0.119559626425415
+"Prostate Normal","stPlus","srebf1","per_gene",0.544741222347401
+"Prostate Normal","stPlus","lgmn","per_gene",0.415468103590129
+"Prostate Normal","stPlus","hmga2","per_gene",0.0750413921489952
+"Prostate Normal","stPlus","atxn3","per_gene",0.107519002100533
+"Prostate Normal","stPlus","bche","per_gene",0.0269724761052345
+"Prostate Normal","stPlus","rest","per_gene",0.346804709727704
+"Prostate Normal","stPlus","rbmx","per_gene",0.549028207922936
+"Prostate Normal","stPlus","cdk16","per_gene",0.575266672453957
+"Prostate Normal","stPlus","adra2b","per_gene",0.031093406036943
+"Prostate Normal","stPlus","canx","per_gene",0.567861868246286
+"Prostate Normal","stPlus","nras","per_gene",0.154376375562873
+"Prostate Normal","stPlus","pdia4","per_gene",0.622777993227042
+"Prostate Normal","stPlus","me1","per_gene",0.313850793878497
+"Prostate Normal","stPlus","cul2","per_gene",0.0282515957241904
+"Prostate Normal","stPlus","bmpr2","per_gene",0.335354873299192
+"Prostate Normal","stPlus","pdpk1","per_gene",0.168017109994867
+"Prostate Normal","stPlus","sbno2","per_gene",0.0292482680160228
+"Prostate Normal","stPlus","stau1","per_gene",0.682969361871398
+"Prostate Normal","stPlus","fez1","per_gene",0.0355548341550153
+"Prostate Normal","stPlus","rbbp5","per_gene",0.118988272167935
+"Prostate Normal","stPlus","tmem192","per_gene",0.476662505013839
+"Prostate Normal","stPlus","gtf2i","per_gene",0.691751909127374
+"Prostate Normal","stPlus","huwe1","per_gene",0.655171627048571
+"Prostate Normal","stPlus","cul5","per_gene",0.269446839762431
+"Prostate Normal","stPlus","foxm1","per_gene",0.11940346712549
+"Prostate Normal","stPlus","rac1","per_gene",0.556995314764189
+"Prostate Normal","stPlus","crk","per_gene",0.3173018165236
+"Prostate Normal","stPlus","cd46","per_gene",0.628934489745458
+"Prostate Normal","stPlus","ep300","per_gene",0.434869510577443
+"Prostate Normal","stPlus","sigirr","per_gene",0.00662611369685159
+"Prostate Normal","stPlus","ube2d1","per_gene",0.151265117464749
+"Prostate Normal","stPlus","maf","per_gene",0.0595221921612116
+"Prostate Normal","stPlus","wdr77","per_gene",0.311727184018257
+"Prostate Normal","stPlus","atf3","per_gene",0.0227748337693079
+"Prostate Normal","stPlus","got1","per_gene",0.549388268961776
+"Prostate Normal","stPlus","cdc20","per_gene",0.30838174949076
+"Prostate Normal","stPlus","src","per_gene",0.0550030171130511
+"Prostate Normal","stPlus","lpin1","per_gene",0.254435449560545
+"Prostate Normal","stPlus","ncstn","per_gene",0.550987717581965
+"Prostate Normal","stPlus","snrnp200","per_gene",0.371038405827767
+"Prostate Normal","stPlus","tubb","per_gene",0.51104999891445
+"Prostate Normal","stPlus","rab7a","per_gene",0.64728525653352
+"Prostate Normal","stPlus","magea12","per_gene",0.0469345054383458
+"Prostate Normal","stPlus","ifrd1","per_gene",0.124273659798074
+"Prostate Normal","stPlus","man1b1","per_gene",0.40650305064395
+"Prostate Normal","stPlus","prame","per_gene",0.127414373195298
+"Prostate Normal","stPlus","pc","per_gene",0.113365641623911
+"Prostate Normal","stPlus","atp5f1c","per_gene",0.250243443853635
+"Prostate Normal","stPlus","mlh1","per_gene",0.233390924913236
+"Prostate Normal","stPlus","cdkn3","per_gene",0.11487027022732
+"Prostate Normal","stPlus","pxn","per_gene",0.0159744943316835
+"Prostate Normal","stPlus","jup","per_gene",0.678604365980634
+"Prostate Normal","stPlus","oxsr1","per_gene",0.410235066854007
+"Prostate Normal","stPlus","pi4ka","per_gene",0.0869505686505024
+"Prostate Normal","stPlus","mlph","per_gene",0.643635012979595
+"Prostate Normal","stPlus","errfi1","per_gene",0.190255413127453
+"Prostate Normal","stPlus","ctbp2","per_gene",0.299033824724291
+"Prostate Normal","stPlus","cdc37","per_gene",0.545439310933707
+"Prostate Normal","stPlus","rpn1","per_gene",0.545813338225112
+"Prostate Normal","stPlus","lmnb1","per_gene",0.575442190950698
+"Prostate Normal","stPlus","prpf8","per_gene",0.280725582857997
+"Prostate Normal","stPlus","acaa2","per_gene",0.275592494281619
+"Prostate Normal","stPlus","sesn3","per_gene",0.0302711328289794
+"Prostate Normal","stPlus","slc7a11","per_gene",0.386769838690619
+"Prostate Normal","stPlus","tmprss2","per_gene",0.492853737473541
+"Prostate Normal","stPlus","rfc5","per_gene",0.0459550168148127
+"Prostate Normal","stPlus","cd151","per_gene",0.639233770865378
+"Prostate Normal","stPlus","clic4","per_gene",0.609291578082323
+"Prostate Normal","stPlus","wfs1","per_gene",0.0223067587512078
+"Prostate Normal","stPlus","ncor1","per_gene",0.0659369730359546
+"Prostate Normal","stPlus","adipor2","per_gene",0.0413718757165274
+"Prostate Normal","stPlus","erbb2","per_gene",0.538464396268883
+"Prostate Normal","stPlus","atrx","per_gene",0.261429843052172
+"Prostate Normal","stPlus","comt","per_gene",0.720342749705825
+"Prostate Normal","stPlus","parp1","per_gene",0.36307369497364
+"Prostate Normal","stPlus","cldn7","per_gene",0.608898594985226
+"Prostate Normal","stPlus","cdh1","per_gene",0.095930435211917
+"Prostate Normal","stPlus","ruvbl1","per_gene",0.253127997722312
+"Prostate Normal","stPlus","ebp","per_gene",0.452819345078118
+"Prostate Normal","stPlus","ptprf","per_gene",0.446454506650189
+"Prostate Normal","stPlus","stmn1","per_gene",0.587641539766914
+"Prostate Normal","stPlus","eif4ebp1","per_gene",0.432618069235383
+"Prostate Normal","stPlus","eif4ebp3","per_gene",0.0818543310441698
+"Prostate Normal","stPlus","fdft1","per_gene",0.526762473360639
+"Prostate Normal","stPlus","pdk1","per_gene",0.27031906107807
+"Prostate Normal","stPlus","rpa3","per_gene",0.619787302020876
+"Prostate Normal","stPlus","ganab","per_gene",0.744256531901555
+"Prostate Normal","stPlus","ctbp1","per_gene",0.166060666460864
+"Prostate Normal","stPlus","ogt","per_gene",0.397115251474219
+"Prostate Normal","stPlus","eif4e","per_gene",0.343684532046139
+"Prostate Normal","stPlus","mta1","per_gene",0.477219386700408
+"Prostate Normal","stPlus","bax","per_gene",0.0580294226123851
+"Prostate Normal","stPlus","htra2","per_gene",0.0342735026415507
+"Prostate Normal","stPlus","fads2","per_gene",0.159444671729968
+"Prostate Normal","stPlus","aldh3a2","per_gene",0.452672087634611
+"Prostate Normal","stPlus","smarcc1","per_gene",0.220325646508952
+"Prostate Normal","stPlus","vegfa","per_gene",0.43085475480977
+"Prostate Normal","stPlus","cnp","per_gene",0.212194267983463
+"Prostate Normal","stPlus","ppm1a","per_gene",0.332685250776048
+"Prostate Normal","stPlus","slc16a1","per_gene",0.0309604192320107
+"Prostate Normal","stPlus","bcl2l1","per_gene",0.303253781087374
+"Prostate Normal","stPlus","hsf1","per_gene",0.523369435103386
+"Prostate Normal","stPlus","gns","per_gene",0.413573058937482
+"Prostate Normal","stPlus","ar","per_gene",0.201454763860274
+"Prostate Normal","stPlus","hexb","per_gene",0.27344798004752
+"Prostate Normal","stPlus","rap1a","per_gene",0.441482247990161
+"Prostate Normal","stPlus","prkci","per_gene",0.365779529500542
+"Prostate Normal","stPlus","pik3cb","per_gene",0.281636833681311
+"Prostate Normal","stPlus","map2k1","per_gene",0.0687355263298717
+"Prostate Normal","stPlus","cbfb","per_gene",0.367243443942079
+"Prostate Normal","stPlus","tnfrsf10b","per_gene",0.358923840713482
+"Prostate Normal","stPlus","hnrnpm","per_gene",0.614694564028237
+"Prostate Normal","stPlus","rab11a","per_gene",0.472313975076475
+"Prostate Normal","stPlus","casp3","per_gene",0.0951803591979534
+"Prostate Normal","stPlus","rassf1","per_gene",0.365744364077181
+"Prostate Normal","stPlus","elob","per_gene",0.0789038487077206
+"Prostate Normal","stPlus","mapk11","per_gene",0.0381508837238459
+"Prostate Normal","stPlus","rptor","per_gene",0.109405083696061
+"Prostate Normal","stPlus","sdf2l1","per_gene",0.114885026710476
+"Prostate Normal","stPlus","sf3b3","per_gene",0.495554395307751
+"Prostate Normal","stPlus","pdia3","per_gene",0.629261767847466
+"Prostate Normal","stPlus","rbbp4","per_gene",0.447061148564746
+"Prostate Normal","stPlus","slc12a2","per_gene",0.0652796377721239
+"Prostate Normal","stPlus","impdh2","per_gene",0.575921689992359
+"Prostate Normal","stPlus","xrcc6","per_gene",0.542179295785512
+"Prostate Normal","stPlus","eif4ebp2","per_gene",0.403205225313703
+"Prostate Normal","stPlus","ap2m1","per_gene",0.754671658708317
+"Prostate Normal","stPlus","mpi","per_gene",0.0273128398644809
+"Prostate Normal","stPlus","snx4","per_gene",0.0234650817778568
+"Prostate Normal","stPlus","pccb","per_gene",0.412758192250277
+"Prostate Normal","stPlus","gipc1","per_gene",0.26488728285595
+"Prostate Normal","stPlus","skp1","per_gene",0.304313162057358
+"Prostate Normal","stPlus","ogdh","per_gene",0.619969500251267
+"Prostate Normal","stPlus","stub1","per_gene",0.46644893620929
+"Prostate Normal","stPlus","iqgap1","per_gene",0.39431740131393
+"Prostate Normal","stPlus","traf3","per_gene",0.032510551074493
+"Prostate Normal","stPlus","myh9","per_gene",0.625509115231565
+"Prostate Normal","stPlus","chd3","per_gene",0.348787492039313
+"Prostate Normal","stPlus","f11r","per_gene",0.451845387873795
+"Prostate Normal","stPlus","elavl1","per_gene",0.640422228177505
+"Prostate Normal","stPlus","shc1","per_gene",0.540487871651308
+"Prostate Normal","stPlus","hmmr","per_gene",0.208687644303794
+"Prostate Normal","stPlus","ilf3","per_gene",0.592929214874575
+"Prostate Normal","stPlus","tfrc","per_gene",0.717399016908055
+"Prostate Normal","stPlus","psma6","per_gene",0.607652289199011
+"Prostate Normal","stPlus","fdps","per_gene",0.50052870889173
+"Prostate Normal","stPlus","yes1","per_gene",0.257697013318814
+"Prostate Normal","stPlus","mpzl1","per_gene",0.759780489766339
+"Prostate Normal","stPlus","ghitm","per_gene",0.514949863746938
+"Prostate Normal","stPlus","tubg1","per_gene",0.318997567369685
+"Prostate Normal","stPlus","sigmar1","per_gene",0.409090461242022
+"Prostate Normal","stPlus","nf1","per_gene",0.0152617345269217
+"Prostate Normal","stPlus","zbtb16","per_gene",0.0217241714044694
+"Prostate Normal","stPlus","csnk2b","per_gene",0.519959472332919
+"Prostate Normal","stPlus","ercc1","per_gene",0.0976966823736932
+"Prostate Normal","stPlus","tpcn1","per_gene",0.189386226736599
+"Prostate Normal","stPlus","hcfc1","per_gene",0.231068282001348
+"Prostate Normal","stPlus","gtf3c1","per_gene",0.417075517081783
+"Prostate Normal","stPlus","tomm40","per_gene",0.0373640416684706
+"Prostate Normal","stPlus","ckap4","per_gene",0.515054105147175
+"Prostate Normal","stPlus","rbx1","per_gene",0.336347721472319
+"Prostate Normal","stPlus","api5","per_gene",0.200397403089947
+"Prostate Normal","stPlus","hdac1","per_gene",0.321622271726797
+"Prostate Normal","stPlus","lrba","per_gene",0.183201469276474
+"Prostate Normal","stPlus","polr2g","per_gene",0.490610405621803
+"Prostate Normal","stPlus","nxf1","per_gene",0.273822199095209
+"Prostate Normal","stPlus","aip","per_gene",0.189332654230035
+"Prostate Normal","stPlus","gclm","per_gene",0.376454133454088
+"Prostate Normal","stPlus","bccip","per_gene",0.461223971638712
+"Prostate Normal","stPlus","nkx3-1","per_gene",0.230370699799852
+"Prostate Normal","PASTA","adar","per_gene",0.535449386388422
+"Prostate Normal","PASTA","akt2","per_gene",0.232392134954345
+"Prostate Normal","PASTA","arrb2","per_gene",0.332580811460714
+"Prostate Normal","PASTA","atp6v1h","per_gene",0.300916438145228
+"Prostate Normal","PASTA","cat","per_gene",0.0682213995410851
+"Prostate Normal","PASTA","cct2","per_gene",0.390353809984738
+"Prostate Normal","PASTA","cct6a","per_gene",0.525443139917486
+"Prostate Normal","PASTA","cdc20","per_gene",0.233756006349834
+"Prostate Normal","PASTA","cldn7","per_gene",0.403459218637903
+"Prostate Normal","PASTA","cops5","per_gene",0.221996602837618
+"Prostate Normal","PASTA","cpt1a","per_gene",0.428790501169304
+"Prostate Normal","PASTA","csnk2a2","per_gene",0.413551476258369
+"Prostate Normal","PASTA","ctnna1","per_gene",0.491863295248309
+"Prostate Normal","PASTA","cul3","per_gene",0.183415467256635
+"Prostate Normal","PASTA","fdps","per_gene",0.25081491083392
+"Prostate Normal","PASTA","gphn","per_gene",0.173724340880016
+"Prostate Normal","PASTA","hdac1","per_gene",0.37797323400106
+"Prostate Normal","PASTA","hdac2","per_gene",0.421043759879614
+"Prostate Normal","PASTA","idh1","per_gene",0.272864382088104
+"Prostate Normal","PASTA","kpnb1","per_gene",0.45602179031756
+"Prostate Normal","PASTA","lrpprc","per_gene",0.530231949604498
+"Prostate Normal","PASTA","maoa","per_gene",0.0397855396658958
+"Prostate Normal","PASTA","p4ha1","per_gene",0.374705822372306
+"Prostate Normal","PASTA","pdcd4","per_gene",0.371841123403018
+"Prostate Normal","PASTA","pfkp","per_gene",0.309692843682634
+"Prostate Normal","PASTA","phb2","per_gene",0.507650076033927
+"Prostate Normal","PASTA","pkm","per_gene",0.644997282870921
+"Prostate Normal","PASTA","polr2e","per_gene",0.150907412000539
+"Prostate Normal","PASTA","ppif","per_gene",0.439922330351609
+"Prostate Normal","PASTA","prnp","per_gene",0.552017858981101
+"Prostate Normal","PASTA","psenen","per_gene",0.0863135043818115
+"Prostate Normal","PASTA","psmc2","per_gene",0.350865598615311
+"Prostate Normal","PASTA","rad50","per_gene",0.0175569944287755
+"Prostate Normal","PASTA","rbck1","per_gene",0.292631077407479
+"Prostate Normal","PASTA","rfc3","per_gene",0.124670236145207
+"Prostate Normal","PASTA","rpa3","per_gene",0.343150609914486
+"Prostate Normal","PASTA","rxra","per_gene",0.252201758247847
+"Prostate Normal","PASTA","slc25a1","per_gene",0.526818082975196
+"Prostate Normal","PASTA","sod1","per_gene",0.631835033002306
+"Prostate Normal","PASTA","sqle","per_gene",0.316989566044374
+"Prostate Normal","PASTA","sqstm1","per_gene",0.702482422612429
+"Prostate Normal","PASTA","srpk1","per_gene",0.250593167932742
+"Prostate Normal","PASTA","stau1","per_gene",0.552023064225419
+"Prostate Normal","PASTA","stmn1","per_gene",0.415391515186558
+"Prostate Normal","PASTA","tkt","per_gene",0.654812213302597
+"Prostate Normal","PASTA","trib3","per_gene",0.592035885995997
+"Prostate Normal","PASTA","vipr1","per_gene",0.197564413378969
+"Prostate Normal","PASTA","wasl","per_gene",0.438999764329572
+"Prostate Normal","PASTA","xrcc5","per_gene",0.364570649656214
+"Prostate Normal","PASTA","zyx","per_gene",0.319923678015281
+"Prostate Normal","TransGCN","tubb","per_gene",0.931674886629734
+"Prostate Normal","TransGCN","cdkn1a","per_gene",0.662145567562576
+"Prostate Normal","TransGCN","alg13","per_gene",0.369418315745789
+"Prostate Normal","TransGCN","gphn","per_gene",0.655626565513243
+"Prostate Normal","TransGCN","fus","per_gene",0.839552002504624
+"Prostate Normal","TransGCN","ctbp2","per_gene",0.614868677369427
+"Prostate Normal","TransGCN","cd99","per_gene",0.749201571675732
+"Prostate Normal","TransGCN","sharpin","per_gene",0.404103981373394
+"Prostate Normal","TransGCN","srpk1","per_gene",0.673119219472167
+"Prostate Normal","TransGCN","pfkp","per_gene",0.570527471295684
+"Prostate Normal","TransGCN","ap3d1","per_gene",0.717762098764079
+"Prostate Normal","TransGCN","ap2a2","per_gene",0.67234617461229
+"Prostate Normal","TransGCN","cct2","per_gene",0.805602658271426
+"Prostate Normal","TransGCN","flnb","per_gene",0.794742388998166
+"Prostate Normal","TransGCN","gfpt1","per_gene",0.747754231747559
+"Prostate Normal","TransGCN","tardbp","per_gene",0.738874306779963
+"Prostate Normal","TransGCN","anxa5","per_gene",0.753408565059197
+"Prostate Normal","TransGCN","slc3a2","per_gene",0.895351038176073
+"Prostate Normal","TransGCN","ube2l3","per_gene",0.669282071329702
+"Prostate Normal","TransGCN","xrcc5","per_gene",0.65630614292417
+"Prostate Normal","TransGCN","foxa1","per_gene",0.766358185917246
+"Prostate Normal","TransGCN","ppp1r9b","per_gene",0.652534931870226
+"Prostate Normal","TransGCN","sri","per_gene",0.814156822877898
+"Prostate Normal","TransGCN","acat1","per_gene",0.716146317433776
+"Prostate Normal","TransGCN","wwp1","per_gene",0.682753858670591
+"Prostate Normal","TransGCN","ube3a","per_gene",0.713693397084931
+"Prostate Normal","TransGCN","dhx9","per_gene",0.698991283136805
+"Prostate Normal","TransGCN","xrcc6","per_gene",0.872265961736788
+"Prostate Normal","TransGCN","ndufa3","per_gene",0.695239355611781
+"Prostate Normal","TransGCN","mfn2","per_gene",0.723440433447006
+"Prostate Normal","TransGCN","hmmr","per_gene",0.951048874979563
+"Prostate Normal","TransGCN","atf4","per_gene",0.8193692352479
+"Prostate Normal","TransGCN","prkci","per_gene",0.633647248854566
+"Prostate Normal","TransGCN","comt","per_gene",0.83906353275372
+"Prostate Normal","TransGCN","ncstn","per_gene",0.775467799554147
+"Prostate Normal","TransGCN","cand1","per_gene",0.697764697960195
+"Prostate Normal","TransGCN","skp1","per_gene",0.463677268007485
+"Prostate Normal","TransGCN","iqgap1","per_gene",0.718711594361685
+"Prostate Normal","TransGCN","tnfrsf10b","per_gene",0.414152394305749
+"Prostate Normal","TransGCN","mlh1","per_gene",0.689067179987053
+"Prostate Normal","TransGCN","atg5","per_gene",0.539611633248903
+"Prostate Normal","TransGCN","gata2","per_gene",0.628961696754269
+"Prostate Normal","TransGCN","ilk","per_gene",0.724864527907112
+"Prostate Normal","TransGCN","canx","per_gene",0.934068167786976
+"Prostate Normal","TransGCN","cd59","per_gene",0.69311990660902
+"Prostate Normal","TransGCN","ube2d1","per_gene",0.67465504271646
+"Prostate Normal","TransGCN","dnajc10","per_gene",0.721335342792287
+"Prostate Normal","TransGCN","myc","per_gene",0.827188777625954
+"Prostate Normal","TransGCN","hnrnpm","per_gene",0.784966610764311
+"Prostate Normal","TransGCN","bnip3","per_gene",0.629445581452632
+"Prostate Normal","TransGCN","sel1l","per_gene",0.769285347725381
+"Prostate Normal","TransGCN","ywhaz","per_gene",0.862564363299791
+"Prostate Normal","TransGCN","dvl3","per_gene",0.614727559340287
+"Prostate Normal","TransGCN","prmt1","per_gene",0.706385685725708
+"Prostate Normal","TransGCN","hsf1","per_gene",0.688903616072542
+"Prostate Normal","TransGCN","slc25a10","per_gene",0.697014617511584
+"Prostate Normal","TransGCN","folh1","per_gene",0.564315565389011
+"Prostate Normal","TransGCN","lonp1","per_gene",0.808267534113853
+"Prostate Normal","TransGCN","bag3","per_gene",0.685445958999905
+"Prostate Normal","TransGCN","gbe1","per_gene",0.347842536397794
+"Prostate Normal","TransGCN","lamp1","per_gene",0.822101755871556
+"Prostate Normal","TransGCN","ogt","per_gene",0.745567261771918
+"Prostate Normal","TransGCN","hnrnpul1","per_gene",0.763311512000607
+"Prostate Normal","TransGCN","bcor","per_gene",0.649362473942265
+"Prostate Normal","TransGCN","fdft1","per_gene",0.761779965347132
+"Prostate Normal","TransGCN","lad1","per_gene",0.714713726462071
+"Prostate Normal","TransGCN","fdps","per_gene",0.724728431414459
+"Prostate Normal","TransGCN","rbck1","per_gene",0.648514805929184
+"Prostate Normal","TransGCN","prkcd","per_gene",0.648946279747302
+"Prostate Normal","TransGCN","yes1","per_gene",0.718269392112375
+"Prostate Normal","TransGCN","grk2","per_gene",0.684399330301348
+"Prostate Normal","TransGCN","vegfb","per_gene",0.703485946886384
+"Prostate Normal","TransGCN","sf3b1","per_gene",0.60592079546056
+"Prostate Normal","TransGCN","hmgb2","per_gene",0.916288456436517
+"Prostate Normal","TransGCN","picalm","per_gene",0.577667187766015
+"Prostate Normal","TransGCN","nxf1","per_gene",0.643203863411329
+"Prostate Normal","TransGCN","tpx2","per_gene",0.804010709453798
+"Prostate Normal","TransGCN","stub1","per_gene",0.756621667094552
+"Prostate Normal","TransGCN","ctbp1","per_gene",0.620122804239859

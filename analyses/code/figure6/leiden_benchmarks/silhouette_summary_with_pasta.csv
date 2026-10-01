@@ -1,0 +1,9 @@
+file,n_obs,n_vars,use_rep,metric,n_neighbors,resolution,seed,cluster_key,n_clusters,silhouette_pca,KNN_overlap,umap_png
+Xenium_V1_hColon_Cancer_Base_FFPE_outs.h5ad,10000,541,X_pca,cosine,30,1.0,0,leiden,30,-0.0765055418014526,,E:\steven\transgcn\plot\leiden_benchmarks\umap_Xenium_V1_hColon_Cancer_Base_FFPE_outs__leiden_umap_original_xe.png
+X_pred_selected_genes_transgcn_extend_.._GSE205506_Xenium_V1_hColon_Cancer_Base_FFPE_outs.h5ad.h5ad,10621,583,X_pca,cosine,50,1.0,0,leiden,22,-0.1150807067751884,,leiden_benchmarks\umap_X_pred_selected_genes_transgcn_extend_.._GSE205506_Xenium_V1_hColon_Cancer_Base_FFPE_outs.h5ad__leiden_umap.png
+X_pred_hvgs_graphst.csv.conformed.h5ad,10000,583,X_pca,cosine,50,1.0,0,leiden,14,0.0266894623637199,,leiden_benchmarks\umap_X_pred_hvgs_graphst.csv.conformed__leiden_umap.png
+X_pred_hvgs_seurat.csv.conformed.h5ad,10000,583,X_pca,cosine,50,1.0,0,leiden,22,0.1433143764734268,,leiden_benchmarks\umap_X_pred_hvgs_seurat.csv.conformed__leiden_umap.png
+X_pred_hvgs_mnn.csv.conformed.h5ad,10000,583,X_pca,cosine,50,1.0,0,leiden,20,0.1106811016798019,,leiden_benchmarks\umap_X_pred_hvgs_mnn.csv.conformed__leiden_umap.png
+X_pred_hvgs_stplus.csv.conformed.h5ad,10000,583,X_pca,cosine,50,1.0,0,leiden,15,0.168145552277565,,leiden_benchmarks\umap_X_pred_hvgs_stplus.csv.conformed__leiden_umap.png
+X_pred_hvgs_tangram.csv.conformed.h5ad,10000,583,X_pca,cosine,50,1.0,0,leiden,19,-0.0481025464832782,,leiden_benchmarks\umap_X_pred_hvgs_tangram.csv.conformed__leiden_umap.png
+pred_hvgs_pasta.csv.conformed.h5ad,5000,18,X_pca,cosine,50,1.0,0,leiden,19,-0.1160290762782096,,E:\steven\transgcn\plot\leiden_benchmarks\umap_pred_hvgs_pasta.csv.conformed__leiden_umap_imputed_xe.png

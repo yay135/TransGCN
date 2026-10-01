@@ -1,0 +1,5 @@
+project <- Sys.getenv("RENV_PROJECT", unset = "")
+if (!nzchar(project)) project <- getwd()
+project <- normalizePath(project, winslash = "/", mustWork = TRUE)
+Sys.setenv(RENV_PROJECT = project)
+source(file.path(project, "renv", "activate.R"))

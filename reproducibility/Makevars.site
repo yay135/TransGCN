@@ -1,0 +1,9 @@
+# Arrow 23 requires C++20; the pinned conda R 4.4.1 build leaves this unset.
+# Use the Conda compiler wrapper explicitly: CXX expands through CXX20 in this
+# toolchain, so assigning CXX20 = $(CXX) makes GNU Make recurse indefinitely.
+CXX20 = x86_64-conda-linux-gnu-c++ -fPIC
+CXX20STD = -std=gnu++20
+
+# Conda's FreeType headers live in a subdirectory not always emitted by
+# pkg-config when R packages are compiled from source.
+CPPFLAGS += -I$(TRANSGCN_R_PREFIX)/include/freetype2

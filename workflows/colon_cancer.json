@@ -1,0 +1,10 @@
+{
+  "name": "colon_cancer",
+  "original_data_dir": "../data/original/colon_cancer",
+  "prepared_inputs": {
+    "scrna": "../data/prepared_tangram/colon_cancer/colon_scrna_tangram_coords.trim_50000_2000.h5ad",
+    "xenium": "../data/prepared_tangram/colon_cancer/colon_xenium.h5ad",
+    "visium": "../data/prepared_tangram/colon_cancer/colon_visium.h5ad"
+  },
+  "manuscript_catalogue": ["Colon Cancer scRNA-seq", "FFPE Human Colorectal Cancer Data with Human Immuno-Oncology Profiling Panel and Custom Add-on", "Human Colorectal Cancer, 11 mm Capture Area (FFPE)"]
+}

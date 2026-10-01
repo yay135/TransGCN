@@ -1,0 +1,2 @@
+file,n_obs,n_vars,use_rep,metric,n_neighbors,resolution,seed,cluster_key,n_clusters,silhouette_pca,KNN_overlap,umap_png
+pred_hvgs_pasta.csv.conformed.h5ad,5000,18,X_pca,cosine,50,1.0,0,leiden,19,-0.11602907627820969,,E:\steven\transgcn\plot\leiden_benchmarks\umap_pred_hvgs_pasta.csv.conformed__leiden_umap_imputed_xe.png

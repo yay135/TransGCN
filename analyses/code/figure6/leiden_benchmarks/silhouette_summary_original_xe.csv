@@ -1,0 +1,2 @@
+file,n_obs,n_vars,use_rep,metric,n_neighbors,resolution,seed,cluster_key,n_clusters,silhouette_pca,KNN_overlap,umap_png
+Xenium_V1_hColon_Cancer_Base_FFPE_outs.h5ad,10000,541,X_pca,cosine,30,1.0,0,leiden,30,-0.07650554180145264,,E:\steven\transgcn\plot\leiden_benchmarks\umap_Xenium_V1_hColon_Cancer_Base_FFPE_outs__leiden_umap_original_xe.png

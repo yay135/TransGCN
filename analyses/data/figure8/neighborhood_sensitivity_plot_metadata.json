@@ -1,0 +1,11 @@
+{
+  "summary_source": "/home/yguo/Steven_yan/transgcn/neighborhood_sensitivity_results",
+  "metrics": [
+    "per_gene_correlation",
+    "normalized_rmse",
+    "per_gene_recall"
+  ],
+  "average_line": "mean across tissues, calculated separately within each platform and neighborhood size",
+  "plot_width_inches": 7,
+  "plot_dpi": 300
+}

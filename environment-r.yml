@@ -1,0 +1,27 @@
+name: transgcn_r44_runtime
+channels:
+  - conda-forge
+dependencies:
+  - r-base=4.4.1
+  - c-compiler
+  - cxx-compiler
+  - fortran-compiler
+  - cmake
+  - make
+  - ninja
+  - pkg-config
+  - cairo
+  - fontconfig
+  - freetype
+  - harfbuzz
+  - libcurl
+  - libgit2
+  - libjpeg-turbo
+  - libpng
+  - zlib
+  - libtiff
+  - libuv
+  - glpk
+  - libxml2
+  - libxml2-devel
+  - openssl

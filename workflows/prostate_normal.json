@@ -1,0 +1,10 @@
+{
+  "name": "prostate_normal",
+  "original_data_dir": "../data/original/prostate_normal",
+  "prepared_inputs": {
+    "scrna": "../data/prepared_tangram/prostate_normal/prostate_cosmx.trim_50000_2000.h5ad",
+    "xenium": "../data/prepared_tangram/prostate_normal/prostate_xenium.h5ad",
+    "visium": "../data/prepared_tangram/prostate_normal/prostate_visium.h5ad"
+  },
+  "manuscript_catalogue": ["Prostate STAMP CosMx (STAMP_51)", "Prostate STAMP Xenium (STAMP_116)", "Normal Human Prostate (FFPE)"]
+}

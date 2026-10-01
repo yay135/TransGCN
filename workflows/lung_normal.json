@@ -1,0 +1,10 @@
+{
+  "name": "lung_normal",
+  "original_data_dir": "../data/original/lung_normal",
+  "prepared_inputs": {
+    "scrna": "../data/prepared_tangram/lung_normal/lung_scrna_tangram_coords.trim_50000_2000.h5ad",
+    "xenium": "../data/prepared_tangram/lung_normal/lung_xenium.h5ad",
+    "visium": "../data/prepared_tangram/lung_normal/lung_visium.h5ad"
+  },
+  "manuscript_catalogue": ["Lung Normal scRNA-seq", "Xenium Human Lung Preview", "Lung Normal Visium HD"]
+}
